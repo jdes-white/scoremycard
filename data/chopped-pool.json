@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-11-28T11:17:02.604Z",
+  "generated_at": "2026-11-28T19:28:34.829Z",
   "free_agent_count": 837,
   "free_agents": [
     {
@@ -1081,7 +1081,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Davante Adams",
@@ -1123,7 +1123,7 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Davis Mills",
@@ -2004,7 +2004,7 @@
     {
       "name": "Jack Stoll",
       "position": "TE",
-      "team": "SF",
+      "team": "LAR",
       "injury_status": null
     },
     {
@@ -3571,7 +3571,7 @@
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Mitchell Trubisky",
@@ -3937,7 +3937,7 @@
       "name": "Raheim Sanders",
       "position": "RB",
       "team": "CLE",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Rashee Rice",
@@ -4453,7 +4453,7 @@
       "name": "Tetairoa McMillan",
       "position": "WR",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tez Johnson",
@@ -4543,7 +4543,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tony Pollard",
