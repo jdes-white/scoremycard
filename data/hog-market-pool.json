@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-11-28T10:59:43.563Z",
+  "generated_at": "2026-11-28T19:12:45.099Z",
   "free_agent_count": 725,
   "free_agents": [
     {
@@ -961,7 +961,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "David Martin-Robinson",
@@ -991,7 +991,7 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Davis Mills",
@@ -1794,7 +1794,7 @@
     {
       "name": "Jack Stoll",
       "position": "TE",
-      "team": "SF",
+      "team": "LAR",
       "injury_status": null
     },
     {
@@ -3097,7 +3097,7 @@
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Mitchell Trubisky",
@@ -3949,7 +3949,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tory Horton",
