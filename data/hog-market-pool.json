@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-11-28T19:12:45.099Z",
-  "free_agent_count": 725,
+  "generated_at": "2026-11-29T01:43:19.083Z",
+  "free_agent_count": 727,
   "free_agents": [
     {
       "name": "Aaron Bailey",
@@ -133,7 +133,7 @@
       "name": "Andrei Iosivas",
       "position": "WR",
       "team": "CIN",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Andrew Armstrong",
@@ -610,6 +610,12 @@
       "injury_status": null
     },
     {
+      "name": "Cameron Ross",
+      "position": "WR",
+      "team": "KC",
+      "injury_status": null
+    },
+    {
       "name": "Carlos Washington Jr.",
       "position": "RB",
       "team": "MIA",
@@ -991,7 +997,7 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Davis Mills",
@@ -2986,6 +2992,12 @@
       "injury_status": "IR"
     },
     {
+      "name": "Matthew Wright",
+      "position": "K",
+      "team": "TEN",
+      "injury_status": null
+    },
+    {
       "name": "Max Bredeson",
       "position": "RB",
       "team": "MIN",
@@ -3427,7 +3439,7 @@
       "name": "Raheim Sanders",
       "position": "RB",
       "team": "CLE",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Rasheen Ali",
