@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-11-29T01:44:49.516Z",
-  "free_agent_count": 759,
+  "generated_at": "2026-11-29T11:12:28.088Z",
+  "free_agent_count": 758,
   "free_agents": [
     {
       "name": "Aaron Bailey",
@@ -476,12 +476,6 @@
       "position": "RB",
       "team": "ATL",
       "injury_status": "IR"
-    },
-    {
-      "name": "Brian Thomas Jr.",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null
     },
     {
       "name": "Britain Covey",
@@ -4860,6 +4854,11 @@
         {
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
+          "team": "JAX"
+        },
+        {
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
           "team": "JAX"
         },
         {
