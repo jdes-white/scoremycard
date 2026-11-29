@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-11-29T01:43:19.083Z",
+  "generated_at": "2026-11-29T11:08:15.456Z",
   "free_agent_count": 727,
   "free_agents": [
     {
@@ -2458,6 +2458,12 @@
       "injury_status": null
     },
     {
+      "name": "Juwan Johnson",
+      "position": "TE",
+      "team": "NO",
+      "injury_status": "Out"
+    },
+    {
       "name": "K.J. Osborn",
       "position": "WR",
       "team": "TEN",
@@ -2701,12 +2707,6 @@
       "name": "Kyle Juszczyk",
       "position": "FB",
       "team": "SF",
-      "injury_status": null
-    },
-    {
-      "name": "Kyle McCord",
-      "position": "QB",
-      "team": "MIA",
       "injury_status": null
     },
     {
@@ -5094,6 +5094,11 @@
           "team": "ARI"
         },
         {
+          "name": "Kyle McCord",
+          "position": "QB",
+          "team": "MIA"
+        },
+        {
           "name": "Tyler Warren",
           "position": "TE",
           "team": "IND"
@@ -5122,11 +5127,6 @@
           "name": "Devin Singletary",
           "position": "RB",
           "team": "NYG"
-        },
-        {
-          "name": "Juwan Johnson",
-          "position": "TE",
-          "team": "NO"
         },
         {
           "name": "Kyle Pitts Sr.",
