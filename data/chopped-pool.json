@@ -1,13 +1,13 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-11-28T19:28:34.829Z",
-  "free_agent_count": 837,
+  "generated_at": "2026-11-29T01:49:33.517Z",
+  "free_agent_count": 838,
   "free_agents": [
     {
       "name": "A.J. Brown",
       "position": "WR",
       "team": "NE",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Aaron Bailey",
@@ -145,7 +145,7 @@
       "name": "Andrei Iosivas",
       "position": "WR",
       "team": "CIN",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Andrew Armstrong",
@@ -682,6 +682,12 @@
       "injury_status": null
     },
     {
+      "name": "Cameron Ross",
+      "position": "WR",
+      "team": "KC",
+      "injury_status": null
+    },
+    {
       "name": "Carlos Washington Jr.",
       "position": "RB",
       "team": "MIA",
@@ -1123,7 +1129,7 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Davis Mills",
