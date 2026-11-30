@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-11-29T00:41:27.204Z)
+# id|name|pos|team  (generated 2026-11-30T01:25:10.994Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -123,7 +123,6 @@
 5012|Mark Andrews|TE|BAL
 5022|Dallas Goedert|TE|PHI
 5045|Courtland Sutton|WR|DEN
-5086|Marquez Valdes-Scantling|WR|PIT
 5095|Daniel Carlson|K|MIA
 5119|Jason Sanders|K|NYJ
 5121|Braxton Berrios|WR|NYG
@@ -191,7 +190,6 @@
 6650|Chase McLaughlin|K|TB
 6677|Joe Forson|WR|KC
 6699|Gunner Olszewski|WR|NYG
-6768|Tua Tagovailoa|QB|ATL
 6770|Joe Burrow|QB|CIN
 6783|Jerry Jeudy|WR|CLE
 6786|CeeDee Lamb|WR|DAL
@@ -221,7 +219,6 @@
 6992|Michael Warren|RB|DET
 7002|Juwan Johnson|TE|NO
 7021|Rico Dowdle|RB|PIT
-7039|Cody White|WR|LV
 7042|Tyler Bass|K|BUF
 7048|Benny LeMay|RB|CLE
 7049|Jauan Jennings|WR|MIN
@@ -476,7 +473,6 @@
 11299|Zavier Scott|RB|CHI
 11304|E.J. Jenkins|TE|ATL
 11306|Xavier Gipson|WR|NYG
-11311|Jason Brownlee|WR|TEN
 11320|Nikko Remigio|WR|HOU
 11370|Chris Brooks|RB|GB
 11371|Julian Hill|TE|NE
@@ -486,7 +482,6 @@
 11421|Ryan Miller|WR|NE
 11433|Nate Adkins|TE|DEN
 11435|Emanuel Wilson|RB|SEA
-11439|Jaleel McLaughlin|RB|CLE
 11474|Dylan Drummond|WR|ATL
 11506|Jalen Cropper|WR|NO
 11508|Princeton Fant|TE|DAL
@@ -548,7 +543,6 @@
 11637|Keon Coleman|WR|BUF
 11638|Ricky Pearsall|WR|SF
 11643|Jaylen Wright|RB|MIA
-11644|Cody Schrader|RB|DEN
 11646|Jalen Coker|WR|CAR
 11647|Kimani Vidal|RB|LAC
 11648|Kedon Slovis|QB|ARI
@@ -862,6 +856,7 @@
 13712|Hayden Large|TE|CHI
 13726|Camden Brown|WR|DAL
 13743|Joseph Manjack IV|WR|NYJ
+13744|Cameron Ross|WR|KC
 13760|Jaden Bradley|WR|WAS
 13770|J. Michael Sturdivant|WR|GB
 13779|Al-Jay Henderson|RB|NYJ
