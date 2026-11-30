@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-11-30T02:17:48.032Z",
+  "generated_at": "2026-11-30T12:30:56.120Z",
   "free_agent_count": 720,
   "free_agents": [
     {
@@ -1627,7 +1627,7 @@
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ian Wheeler",
@@ -2845,7 +2845,7 @@
       "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Malachi Fields",
