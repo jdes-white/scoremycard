@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-11-30T12:30:56.120Z",
-  "free_agent_count": 720,
+  "generated_at": "2026-12-01T05:16:09.556Z",
+  "free_agent_count": 727,
   "free_agents": [
     {
       "name": "Aaron Bailey",
@@ -796,6 +796,18 @@
       "injury_status": null
     },
     {
+      "name": "Clayton Tune",
+      "position": "QB",
+      "team": "BUF",
+      "injury_status": null
+    },
+    {
+      "name": "Cody White",
+      "position": "WR",
+      "team": "MIN",
+      "injury_status": null
+    },
+    {
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
@@ -886,6 +898,12 @@
       "injury_status": "Out"
     },
     {
+      "name": "Dameon Pierce",
+      "position": "RB",
+      "team": "CHI",
+      "injury_status": null
+    },
+    {
       "name": "Damon Bankston",
       "position": "RB",
       "team": "MIN",
@@ -913,6 +931,12 @@
       "name": "Daniel Carlson",
       "position": "K",
       "team": "MIA",
+      "injury_status": null
+    },
+    {
+      "name": "Daniel Jones",
+      "position": "QB",
+      "team": "ATL",
       "injury_status": null
     },
     {
@@ -1285,7 +1309,7 @@
       "name": "Easton Stick",
       "position": "QB",
       "team": "TB",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Eddy Pineiro",
@@ -1435,7 +1459,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Foster Moreau",
@@ -1573,7 +1597,7 @@
       "name": "Harrison Wallace III",
       "position": "WR",
       "team": "ARI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Hassan Haskins",
@@ -1597,7 +1621,7 @@
       "name": "Haynes King",
       "position": "QB",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Hendon Hooker",
@@ -1675,6 +1699,12 @@
       "name": "Isaiah Bond",
       "position": "WR",
       "team": "CLE",
+      "injury_status": null
+    },
+    {
+      "name": "Isaiah Hodgins",
+      "position": "WR",
+      "team": "PIT",
       "injury_status": null
     },
     {
@@ -1886,6 +1916,12 @@
       "position": "TE",
       "team": "SF",
       "injury_status": "IR"
+    },
+    {
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
+      "injury_status": null
     },
     {
       "name": "Jalen Brooks",
@@ -2383,6 +2419,12 @@
       "name": "Joshua Simon",
       "position": "TE",
       "team": "CAR",
+      "injury_status": null
+    },
+    {
+      "name": "Josiah Deguara",
+      "position": "TE",
+      "team": "SF",
       "injury_status": null
     },
     {
@@ -3847,7 +3889,7 @@
       "name": "Tez Johnson",
       "position": "WR",
       "team": "TB",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Theo Johnson",
