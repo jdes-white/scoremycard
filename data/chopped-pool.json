@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-11-30T12:51:21.144Z",
-  "free_agent_count": 832,
+  "generated_at": "2026-12-01T05:25:52.329Z",
+  "free_agent_count": 839,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -892,6 +892,18 @@
       "injury_status": null
     },
     {
+      "name": "Clayton Tune",
+      "position": "QB",
+      "team": "BUF",
+      "injury_status": null
+    },
+    {
+      "name": "Cody White",
+      "position": "WR",
+      "team": "MIN",
+      "injury_status": null
+    },
+    {
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
@@ -1012,6 +1024,12 @@
       "injury_status": null
     },
     {
+      "name": "Dameon Pierce",
+      "position": "RB",
+      "team": "CHI",
+      "injury_status": null
+    },
+    {
       "name": "Damon Bankston",
       "position": "RB",
       "team": "MIN",
@@ -1033,6 +1051,12 @@
       "name": "Daniel Bellinger",
       "position": "TE",
       "team": "TEN",
+      "injury_status": null
+    },
+    {
+      "name": "Daniel Jones",
+      "position": "QB",
+      "team": "ATL",
       "injury_status": null
     },
     {
@@ -1243,7 +1267,7 @@
       "name": "Deshaun Watson",
       "position": "QB",
       "team": "CLE",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Devaughn Vele",
@@ -1465,7 +1489,7 @@
       "name": "Easton Stick",
       "position": "QB",
       "team": "TB",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Efton Chism III",
@@ -1615,7 +1639,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Fernando Mendoza",
@@ -1777,7 +1801,7 @@
       "name": "Harrison Wallace III",
       "position": "WR",
       "team": "ARI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Hassan Haskins",
@@ -1801,7 +1825,7 @@
       "name": "Haynes King",
       "position": "QB",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Hendon Hooker",
@@ -1879,6 +1903,12 @@
       "name": "Isaiah Davis",
       "position": "RB",
       "team": "NYJ",
+      "injury_status": null
+    },
+    {
+      "name": "Isaiah Hodgins",
+      "position": "WR",
+      "team": "PIT",
       "injury_status": null
     },
     {
@@ -2119,6 +2149,12 @@
       "name": "Jakobi Meyers",
       "position": "WR",
       "team": "JAX",
+      "injury_status": null
+    },
+    {
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
       "injury_status": null
     },
     {
@@ -2710,6 +2746,12 @@
       "injury_status": null
     },
     {
+      "name": "Josiah Deguara",
+      "position": "TE",
+      "team": "SF",
+      "injury_status": null
+    },
+    {
       "name": "JP Richardson",
       "position": "WR",
       "team": "CHI",
@@ -2929,7 +2971,7 @@
       "name": "Kenny Gainwell",
       "position": "RB",
       "team": "TB",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Kenny Pickett",
@@ -3109,7 +3151,7 @@
       "name": "Kyren Williams",
       "position": "RB",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ladd McConkey",
@@ -4435,7 +4477,7 @@
       "name": "Tez Johnson",
       "position": "WR",
       "team": "TB",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Theo Johnson",
