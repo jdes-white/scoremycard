@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-11-30T01:25:10.994Z)
+# id|name|pos|team  (generated 2026-12-01T08:58:59.646Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -146,6 +146,7 @@
 5854|Drew Lock|QB|SEA
 5857|Noah Fant|TE|NO
 5859|A.J. Brown|WR|NE
+5870|Daniel Jones|QB|ATL
 5872|Deebo Samuel Sr.|WR|SF
 5892|David Montgomery|RB|HOU
 5906|Dawson Knox|TE|BUF
@@ -213,15 +214,18 @@
 6869|Adam Trautman|TE|DEN
 6904|Jalen Hurts|QB|PHI
 6918|Salvon Ahmed|RB|CHI
+6920|Isaiah Hodgins|WR|PIT
 6927|Quez Watkins|WR|IND
 6931|DeeJay Dallas|RB|MIN
 6964|Sean McKeon|TE|IND
 6992|Michael Warren|RB|DET
 7002|Juwan Johnson|TE|NO
 7021|Rico Dowdle|RB|PIT
+7039|Cody White|WR|MIN
 7042|Tyler Bass|K|BUF
 7048|Benny LeMay|RB|CLE
 7049|Jauan Jennings|WR|MIN
+7050|Josiah Deguara|TE|SF
 7066|K.J. Osborn|WR|TEN
 7075|Charlie Woerner|TE|ATL
 7083|Tyler Huntley|QB|BAL
@@ -306,6 +310,7 @@
 8125|Calvin Austin III|WR|NYG
 8126|Wan'Dale Robinson|WR|TEN
 8127|Charlie Kolar|TE|LAC
+8129|Dameon Pierce|RB|CHI
 8130|Trey McBride|TE|ARI
 8131|Isaiah Likely|TE|NYG
 8132|Tyler Allgeier|RB|ARI
@@ -423,6 +428,7 @@
 10213|Tre Tucker|WR|LV
 10214|Davis Allen|TE|LAR
 10215|Jake Haener|QB|NYG
+10217|Clayton Tune|QB|BUF
 10218|Xavier Hutchinson|WR|HOU
 10219|Chris Rodriguez Jr.|RB|JAX
 10220|Will Mallory|TE|IND
@@ -482,6 +488,7 @@
 11421|Ryan Miller|WR|NE
 11433|Nate Adkins|TE|DEN
 11435|Emanuel Wilson|RB|SEA
+11439|Jaleel McLaughlin|RB|LAC
 11474|Dylan Drummond|WR|ATL
 11506|Jalen Cropper|WR|NO
 11508|Princeton Fant|TE|DAL
