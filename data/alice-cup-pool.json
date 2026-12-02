@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-01T05:17:38.885Z",
-  "free_agent_count": 759,
+  "generated_at": "2026-12-02T00:40:22.044Z",
+  "free_agent_count": 760,
   "free_agents": [
     {
       "name": "Aaron Bailey",
@@ -55,12 +55,6 @@
       "name": "AJ Barner",
       "position": "TE",
       "team": "SEA",
-      "injury_status": null
-    },
-    {
-      "name": "AJ Dillon",
-      "position": "RB",
-      "team": "CAR",
       "injury_status": null
     },
     {
@@ -820,6 +814,12 @@
       "injury_status": null
     },
     {
+      "name": "Cody Schrader",
+      "position": "RB",
+      "team": "DEN",
+      "injury_status": null
+    },
+    {
       "name": "Cody White",
       "position": "WR",
       "team": "MIN",
@@ -1182,7 +1182,7 @@
     {
       "name": "Dillon Bell",
       "position": "WR",
-      "team": "MIN",
+      "team": "CLE",
       "injury_status": null
     },
     {
@@ -1267,7 +1267,7 @@
       "name": "Drew Lock",
       "position": "QB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "IR"
     },
     {
       "name": "Drew Ogletree",
@@ -2098,6 +2098,12 @@
       "injury_status": null
     },
     {
+      "name": "James Proche II",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": null
+    },
+    {
       "name": "Jared Wayne",
       "position": "WR",
       "team": "MIA",
@@ -2137,12 +2143,6 @@
       "name": "Jason Myers",
       "position": "K",
       "team": "SEA",
-      "injury_status": null
-    },
-    {
-      "name": "Jauan Jennings",
-      "position": "WR",
-      "team": "MIN",
       "injury_status": null
     },
     {
@@ -2622,7 +2622,7 @@
     {
       "name": "Ke'Shawn Williams",
       "position": "WR",
-      "team": "CIN",
+      "team": "ARI",
       "injury_status": null
     },
     {
@@ -2836,6 +2836,12 @@
       "injury_status": null
     },
     {
+      "name": "LaJohntay Wester",
+      "position": "WR",
+      "team": "NYG",
+      "injury_status": null
+    },
+    {
       "name": "Lake McRee",
       "position": "TE",
       "team": "PIT",
@@ -3010,6 +3016,12 @@
       "injury_status": null
     },
     {
+      "name": "Malik Washington",
+      "position": "WR",
+      "team": "MIA",
+      "injury_status": "IR"
+    },
+    {
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
@@ -3116,12 +3128,6 @@
       "position": "QB",
       "team": "LAR",
       "injury_status": null
-    },
-    {
-      "name": "Matthew Wright",
-      "position": "K",
-      "team": "TEN",
-      "injury_status": "Out"
     },
     {
       "name": "Max Bredeson",
@@ -5010,11 +5016,6 @@
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV"
-        },
-        {
-          "name": "Malik Washington",
-          "position": "WR",
-          "team": "MIA"
         },
         {
           "name": "Luther Burden III",
