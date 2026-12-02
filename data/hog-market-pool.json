@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-01T05:16:09.556Z",
-  "free_agent_count": 727,
+  "generated_at": "2026-12-02T00:34:40.030Z",
+  "free_agent_count": 728,
   "free_agents": [
     {
       "name": "Aaron Bailey",
@@ -55,12 +55,6 @@
       "name": "AJ Barner",
       "position": "TE",
       "team": "SEA",
-      "injury_status": null
-    },
-    {
-      "name": "AJ Dillon",
-      "position": "RB",
-      "team": "CAR",
       "injury_status": null
     },
     {
@@ -802,6 +796,12 @@
       "injury_status": null
     },
     {
+      "name": "Cody Schrader",
+      "position": "RB",
+      "team": "DEN",
+      "injury_status": null
+    },
+    {
       "name": "Cody White",
       "position": "WR",
       "team": "MIN",
@@ -1164,7 +1164,7 @@
     {
       "name": "Dillon Bell",
       "position": "WR",
-      "team": "MIN",
+      "team": "CLE",
       "injury_status": null
     },
     {
@@ -1237,7 +1237,7 @@
       "name": "Drew Lock",
       "position": "QB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "IR"
     },
     {
       "name": "Drew Ogletree",
@@ -2038,6 +2038,12 @@
       "injury_status": null
     },
     {
+      "name": "James Proche II",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": null
+    },
+    {
       "name": "Jared Wayne",
       "position": "WR",
       "team": "MIA",
@@ -2077,12 +2083,6 @@
       "name": "Jason Myers",
       "position": "K",
       "team": "SEA",
-      "injury_status": null
-    },
-    {
-      "name": "Jauan Jennings",
-      "position": "WR",
-      "team": "MIN",
       "injury_status": null
     },
     {
@@ -2544,7 +2544,7 @@
     {
       "name": "Ke'Shawn Williams",
       "position": "WR",
-      "team": "CIN",
+      "team": "ARI",
       "injury_status": null
     },
     {
@@ -2737,6 +2737,12 @@
       "name": "Kylen Granson",
       "position": "TE",
       "team": "TEN",
+      "injury_status": null
+    },
+    {
+      "name": "LaJohntay Wester",
+      "position": "WR",
+      "team": "NYG",
       "injury_status": null
     },
     {
@@ -2996,12 +3002,6 @@
       "position": "QB",
       "team": "LAR",
       "injury_status": "IR"
-    },
-    {
-      "name": "Matthew Wright",
-      "position": "K",
-      "team": "TEN",
-      "injury_status": "Out"
     },
     {
       "name": "Max Bredeson",
@@ -4069,6 +4069,12 @@
       "name": "Troy Franklin",
       "position": "WR",
       "team": "DEN",
+      "injury_status": null
+    },
+    {
+      "name": "Tutu Atwell",
+      "position": "WR",
+      "team": "LAR",
       "injury_status": null
     },
     {
@@ -5321,11 +5327,6 @@
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN"
-        },
-        {
-          "name": "Tutu Atwell",
-          "position": "WR",
-          "team": "LAR"
         },
         {
           "name": "Chase Brown",
