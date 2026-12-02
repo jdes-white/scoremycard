@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-01T08:58:59.646Z)
+# id|name|pos|team  (generated 2026-12-02T15:39:57.259Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -176,7 +176,6 @@
 6167|Jordan Scarlett|RB|MIA
 6175|Kerrith Whyte|RB|GB
 6185|Easton Stick|QB|TB
-6268|Matthew Wright|K|TEN
 6271|Olamide Zaccheaus|WR|ATL
 6290|Scotty Miller|WR|CHI
 6323|Andrew Beck|RB|NYJ
@@ -205,7 +204,6 @@
 6813|Jonathan Taylor|RB|IND
 6819|Michael Pittman Jr.|WR|PIT
 6826|Cole Kmet|TE|CHI
-6828|AJ Dillon|RB|CAR
 6847|Devin Duvernay|WR|ARI
 6850|Harrison Bryant|TE|IND
 6853|Van Jefferson|WR|WAS
@@ -217,6 +215,7 @@
 6920|Isaiah Hodgins|WR|PIT
 6927|Quez Watkins|WR|IND
 6931|DeeJay Dallas|RB|MIN
+6957|James Proche II|WR|TEN
 6964|Sean McKeon|TE|IND
 6992|Michael Warren|RB|DET
 7002|Juwan Johnson|TE|NO
@@ -224,7 +223,6 @@
 7039|Cody White|WR|MIN
 7042|Tyler Bass|K|BUF
 7048|Benny LeMay|RB|CLE
-7049|Jauan Jennings|WR|MIN
 7050|Josiah Deguara|TE|SF
 7066|K.J. Osborn|WR|TEN
 7075|Charlie Woerner|TE|ATL
@@ -550,6 +548,7 @@
 11637|Keon Coleman|WR|BUF
 11638|Ricky Pearsall|WR|SF
 11643|Jaylen Wright|RB|MIA
+11644|Cody Schrader|RB|DEN
 11646|Jalen Coker|WR|CAR
 11647|Kimani Vidal|RB|LAC
 11648|Kedon Slovis|QB|ARI
@@ -669,6 +668,7 @@
 12658|Jackson Hawes|TE|BUF
 12670|KeAndre Lambert-Smith|WR|LAC
 12688|Cam Miller|QB|GB
+12699|LaJohntay Wester|WR|NYG
 12700|Gavin Bartholomew|TE|MIN
 12705|Graham Mertz|QB|HOU
 12711|Tyler Loop|K|BAL
@@ -711,7 +711,7 @@
 12946|Dontae Fleming|WR|NYG
 12961|Ryan Fitzgerald|K|CAR
 12969|Lan Larison|RB|NE
-12971|Ke'Shawn Williams|WR|CIN
+12971|Ke'Shawn Williams|WR|ARI
 12983|Brock Lampe|FB|BUF
 12984|CJ Dippre|TE|TB
 13010|Jordan Waters|RB|LAR
@@ -852,7 +852,7 @@
 13600|Tyren Montgomery|WR|TEN
 13602|Jack Strand|QB|ATL
 13603|Gregory Desrosiers Jr.|RB|NYG
-13621|Dillon Bell|WR|MIN
+13621|Dillon Bell|WR|CLE
 13645|Michael Wortham|WR|JAX
 13658|Brady Boyd|WR|MIA
 13662|Will Pauling|WR|SF
