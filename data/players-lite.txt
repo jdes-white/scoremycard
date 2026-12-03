@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-02T15:39:57.259Z)
+# id|name|pos|team  (generated 2026-12-03T20:12:46.662Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -93,11 +93,12 @@
 4443|Pharaoh Brown|TE|IND
 4451|Isaac Whitney|WR|ARI
 4454|Kendrick Bourne|WR|ARI
-4464|Nick Mullens|QB|JAX
+4464|Nick Mullens|QB|SEA
 4490|Wyatt Houston|TE|CAR
 4602|Robert Tonyan|TE|PIT
 4663|Austin Ekeler|RB|WAS
 4683|Aaron Bailey|QB|BAL
+4718|Dare Ogunbowale|RB|HOU
 4744|Barrett Burns|TE|BAL
 4866|Saquon Barkley|RB|PHI
 4881|Lamar Jackson|QB|BAL
@@ -123,6 +124,7 @@
 5012|Mark Andrews|TE|BAL
 5022|Dallas Goedert|TE|PHI
 5045|Courtland Sutton|WR|DEN
+5086|Marquez Valdes-Scantling|WR|DAL
 5095|Daniel Carlson|K|MIA
 5119|Jason Sanders|K|NYJ
 5121|Braxton Berrios|WR|NYG
@@ -188,6 +190,7 @@
 6540|DeAndre Thompkins|WR|GB
 6588|Tom Kennedy|WR|DET
 6650|Chase McLaughlin|K|TB
+6659|Craig Reynolds|RB|TB
 6677|Joe Forson|WR|KC
 6699|Gunner Olszewski|WR|NYG
 6770|Joe Burrow|QB|CIN
@@ -200,11 +203,10 @@
 6801|Tee Higgins|WR|CIN
 6803|Brandon Aiyuk|WR|WAS
 6804|Jordan Love|QB|GB
-6806|J.K. Dobbins|RB|DEN
 6813|Jonathan Taylor|RB|IND
 6819|Michael Pittman Jr.|WR|PIT
 6826|Cole Kmet|TE|CHI
-6847|Devin Duvernay|WR|ARI
+6828|A.J. Dillon|RB|PHI
 6850|Harrison Bryant|TE|IND
 6853|Van Jefferson|WR|WAS
 6865|Colby Parkinson|TE|LAR
@@ -247,7 +249,6 @@
 7543|Travis Etienne Jr.|RB|NO
 7547|Amon-Ra St. Brown|WR|DET
 7553|Kyle Pitts Sr.|TE|ATL
-7561|Elijah Mitchell|RB|PHI
 7562|Tutu Atwell|WR|LAR
 7564|Ja'Marr Chase|WR|CIN
 7567|Kenny Gainwell|RB|TB
@@ -263,7 +264,7 @@
 7594|Chuba Hubbard|RB|CAR
 7595|Tylan Wallace|WR|CLE
 7596|Elijah Moore|WR|PHI
-7597|Kenny Yeboah|TE|ARI
+7599|Jermar Jefferson|RB|ARI
 7600|Pat Freiermuth|TE|PIT
 7602|Kylen Granson|TE|TEN
 7605|Kyle Trask|QB|DAL
@@ -400,6 +401,7 @@
 9486|Dontayvion Wicks|WR|PHI
 9487|Parker Washington|WR|JAX
 9488|Jaxon Smith-Njigba|WR|SEA
+9489|Justin Shorter|WR|PHI
 9490|Tyler Scott|WR|LAR
 9493|Puka Nacua|WR|LAR
 9494|Marvin Mims Jr.|WR|DEN
@@ -468,7 +470,6 @@
 11237|Jacob Saylors|RB|DET
 11245|Patrick Murtagh|TE|NO
 11256|Tyson Bagent|QB|CHI
-11257|Shedrick Jackson|WR|ARI
 11260|Robert Burns|FB|CHI
 11261|Andre Szmyt|K|CLE
 11273|Ben VanSumeren|RB|KC
@@ -569,10 +570,12 @@
 11806|Casey Washington|WR|CAR
 11820|Devin Culp|TE|MIN
 11834|Devaughn Vele|WR|NO
+11851|Carter Bradley|QB|JAX
 11895|Mason Tipton|WR|NO
 11911|Jeshaun Jones|WR|MIN
 11942|Colson Yankoff|TE|WAS
 11959|Bryce Oliver|WR|HOU
+11964|Dayton Wade|WR|MIN
 11994|Kameron Johnson|WR|TB
 12036|Ian Wheeler|RB|LAC
 12045|Jack Westover|TE|WAS
@@ -879,7 +882,6 @@
 13904|Jacob De Jesus|WR|SEA
 13905|Omari Evans|WR|KC
 13913|Patrick Gurd|TE|LV
-13923|Joshua Pitsenberger|RB|HOU
 13949|Damon Bankston|RB|MIN
 13957|Kenny Fletcher Jr.|TE|GB
 13963|Nick DeGennaro|WR|WAS
