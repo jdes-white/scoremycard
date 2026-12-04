@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-04T03:39:53.937Z",
+  "generated_at": "2026-12-04T14:07:21.241Z",
   "free_agent_count": 729,
   "free_agents": [
     {
@@ -3370,12 +3370,6 @@
       "injury_status": null
     },
     {
-      "name": "Philadelphia Eagles",
-      "position": "DEF",
-      "team": "PHI",
-      "injury_status": null
-    },
-    {
       "name": "Phillip Dorsett",
       "position": "WR",
       "team": "ARI",
@@ -3688,12 +3682,6 @@
       "injury_status": null
     },
     {
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
-      "injury_status": null
-    },
-    {
       "name": "Simi Fehoko",
       "position": "WR",
       "team": "ARI",
@@ -3964,6 +3952,12 @@
       "injury_status": "IR"
     },
     {
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "team": "NE",
+      "injury_status": null
+    },
+    {
       "name": "Tommy Stevens",
       "position": "TE",
       "team": "NYG",
@@ -4220,6 +4214,12 @@
       "position": "WR",
       "team": "TEN",
       "injury_status": "IR"
+    },
+    {
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "team": "WAS",
+      "injury_status": null
     },
     {
       "name": "Wendell Smallwood",
@@ -5367,14 +5367,14 @@
       "owner": "HurtsLocker79",
       "players": [
         {
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "team": "NE"
-        },
-        {
           "name": "Corey Kiner",
           "position": "RB",
           "team": "NE"
+        },
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE"
         },
         {
           "name": "Denzel Boston",
@@ -5442,9 +5442,9 @@
           "team": "BAL"
         },
         {
-          "name": "Washington Commanders",
+          "name": "Philadelphia Eagles",
           "position": "DEF",
-          "team": "WAS"
+          "team": "PHI"
         }
       ]
     }
