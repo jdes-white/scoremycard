@@ -1,13 +1,19 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-03T01:30:28.091Z",
-  "free_agent_count": 843,
+  "generated_at": "2026-12-04T03:50:53.590Z",
+  "free_agent_count": 842,
   "free_agents": [
     {
       "name": "A.J. Brown",
       "position": "WR",
       "team": "NE",
       "injury_status": "IR"
+    },
+    {
+      "name": "A.J. Dillon",
+      "position": "RB",
+      "team": "PHI",
+      "injury_status": null
     },
     {
       "name": "Aaron Bailey",
@@ -73,12 +79,6 @@
       "name": "AJ Barner",
       "position": "TE",
       "team": "SEA",
-      "injury_status": null
-    },
-    {
-      "name": "AJ Dillon",
-      "position": "RB",
-      "team": "PHI",
       "injury_status": null
     },
     {
@@ -973,7 +973,7 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Corey Kiner",
@@ -1381,7 +1381,7 @@
       "name": "DK Metcalf",
       "position": "WR",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Dohnte Meyers",
@@ -1705,7 +1705,7 @@
       "name": "Garrett Nussmeier",
       "position": "QB",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Garrett Scantling",
@@ -1978,12 +1978,6 @@
       "injury_status": null
     },
     {
-      "name": "J.K. Dobbins",
-      "position": "RB",
-      "team": "DEN",
-      "injury_status": null
-    },
-    {
       "name": "J'Mari Taylor",
       "position": "RB",
       "team": "JAX",
@@ -2107,7 +2101,7 @@
       "name": "Jadarian Price",
       "position": "RB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jaden Bradley",
@@ -2293,7 +2287,7 @@
       "name": "James Cook III",
       "position": "RB",
       "team": "BUF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "James Mitchell",
@@ -2401,6 +2395,12 @@
       "name": "Jaydn Ott",
       "position": "RB",
       "team": "KC",
+      "injury_status": null
+    },
+    {
+      "name": "Jaydon Blue",
+      "position": "RB",
+      "team": "PHI",
       "injury_status": null
     },
     {
@@ -2605,7 +2605,7 @@
       "name": "Jonnu Smith",
       "position": "TE",
       "team": "GB",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jordan Addison",
@@ -2752,12 +2752,6 @@
       "injury_status": null
     },
     {
-      "name": "Joshua Pitsenberger",
-      "position": "RB",
-      "team": "HOU",
-      "injury_status": null
-    },
-    {
       "name": "Joshua Simon",
       "position": "TE",
       "team": "CAR",
@@ -2893,7 +2887,7 @@
       "name": "KaVontae Turpin",
       "position": "WR",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Kayshon Boutte",
@@ -3559,7 +3553,7 @@
       "name": "Michael Pittman Jr.",
       "position": "WR",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Michael Trigg",
@@ -3793,7 +3787,7 @@
       "name": "Ollie Gordon II",
       "position": "RB",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Omar Cooper Jr.",
@@ -3847,7 +3841,7 @@
       "name": "Pat Freiermuth",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Patrick Gurd",
@@ -4585,7 +4579,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tony Pollard",
@@ -4753,7 +4747,7 @@
       "name": "Ty Simpson",
       "position": "QB",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Tyjae Spears",
@@ -5017,7 +5011,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Zaire Mitchell-Paden",
