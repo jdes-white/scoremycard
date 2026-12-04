@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-04T03:50:53.590Z",
+  "generated_at": "2026-12-04T14:13:57.027Z",
   "free_agent_count": 842,
   "free_agents": [
     {
@@ -3475,7 +3475,7 @@
       "name": "Matthew Stafford",
       "position": "QB",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Max Bredeson",
