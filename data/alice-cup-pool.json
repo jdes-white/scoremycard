@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-05T14:52:10.595Z",
+  "generated_at": "2026-12-05T22:04:53.940Z",
   "free_agent_count": 760,
   "free_agents": [
     {
@@ -439,7 +439,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Brennan Presley",
@@ -613,7 +613,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Cameron Dicker",
@@ -895,7 +895,7 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Corey Kiner",
@@ -1339,7 +1339,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Dylan Drummond",
@@ -1939,7 +1939,7 @@
       "name": "Jadarian Price",
       "position": "RB",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Jaden Bradley",
@@ -1987,7 +1987,7 @@
       "name": "Jake Ferguson",
       "position": "TE",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Jake Haener",
@@ -2035,7 +2035,7 @@
       "name": "Jalen McMillan",
       "position": "WR",
       "team": "TB",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Jalen Milroe",
@@ -2365,7 +2365,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Jonathon Brooks",
@@ -3691,7 +3691,7 @@
       "name": "RJ Harvey",
       "position": "RB",
       "team": "DEN",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Robbie Ouzts",
@@ -3733,7 +3733,7 @@
       "name": "Romeo Doubs",
       "position": "WR",
       "team": "NE",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Ronnie Bell",
