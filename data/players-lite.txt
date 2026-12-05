@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-03T20:12:46.662Z)
+# id|name|pos|team  (generated 2026-12-05T01:52:54.201Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -458,7 +458,6 @@
 11034|Jalen Brooks|WR|ARI
 11056|Jared Wayne|WR|MIA
 11058|Blake Grupe|K|LAR
-11065|Adrian Martinez|QB|SEA
 11068|Mitch Tinsley|WR|CIN
 11082|Ben Sims|TE|SEA
 11113|Joel Wilson|TE|TEN
