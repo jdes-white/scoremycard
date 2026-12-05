@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-05T14:48:21.365Z",
+  "generated_at": "2026-12-05T22:03:15.527Z",
   "free_agent_count": 728,
   "free_agents": [
     {
@@ -415,7 +415,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Brennan Presley",
@@ -589,7 +589,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Cameron Dicker",
@@ -859,7 +859,7 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Courtland Sutton",
@@ -1285,7 +1285,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Dylan Drummond",
@@ -1927,7 +1927,7 @@
       "name": "Jalen McMillan",
       "position": "WR",
       "team": "TB",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Jalen Milroe",
@@ -2263,7 +2263,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Jonathon Brooks",
