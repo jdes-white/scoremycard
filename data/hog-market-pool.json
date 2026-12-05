@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-04T22:13:45.923Z",
+  "generated_at": "2026-12-05T04:54:44.114Z",
   "free_agent_count": 728,
   "free_agents": [
     {
@@ -439,7 +439,7 @@
       "name": "Brevin Jordan",
       "position": "TE",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Brevyn Spann-Ford",
@@ -589,7 +589,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Cameron Dicker",
@@ -2311,7 +2311,7 @@
       "name": "Jordan Watkins",
       "position": "WR",
       "team": "SF",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jordan Whittington",
@@ -2509,7 +2509,7 @@
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kaytron Allen",
@@ -2713,7 +2713,7 @@
       "name": "LaJohntay Wester",
       "position": "WR",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Lake McRee",
@@ -3247,7 +3247,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Nikola Kalinic",
