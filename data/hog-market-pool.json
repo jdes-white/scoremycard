@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-06T04:32:22.009Z",
-  "free_agent_count": 728,
+  "generated_at": "2026-12-06T14:46:50.695Z",
+  "free_agent_count": 729,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -1384,12 +1384,6 @@
       "injury_status": "Out"
     },
     {
-      "name": "Emanuel Wilson",
-      "position": "RB",
-      "team": "SEA",
-      "injury_status": null
-    },
-    {
       "name": "Emari Demercado",
       "position": "RB",
       "team": "HOU",
@@ -1514,6 +1508,12 @@
       "position": "RB",
       "team": "SEA",
       "injury_status": "IR"
+    },
+    {
+      "name": "Germie Bernard",
+      "position": "WR",
+      "team": "PIT",
+      "injury_status": null
     },
     {
       "name": "Glen Coffee",
@@ -1840,6 +1840,12 @@
       "injury_status": null
     },
     {
+      "name": "Jadarian Price",
+      "position": "RB",
+      "team": "SEA",
+      "injury_status": "Out"
+    },
+    {
       "name": "Jaden Bradley",
       "position": "WR",
       "team": "WAS",
@@ -1873,12 +1879,6 @@
       "name": "Jake Browning",
       "position": "QB",
       "team": "LAC",
-      "injury_status": null
-    },
-    {
-      "name": "Jake Elliott",
-      "position": "K",
-      "team": "PHI",
       "injury_status": null
     },
     {
@@ -2065,6 +2065,12 @@
       "name": "Jason Myers",
       "position": "K",
       "team": "SEA",
+      "injury_status": null
+    },
+    {
+      "name": "Jason Sanders",
+      "position": "K",
+      "team": "NYJ",
       "injury_status": null
     },
     {
@@ -2584,6 +2590,12 @@
       "injury_status": null
     },
     {
+      "name": "Kenny Gainwell",
+      "position": "RB",
+      "team": "TB",
+      "injury_status": "IR"
+    },
+    {
       "name": "Kenny Pickett",
       "position": "QB",
       "team": "CAR",
@@ -2936,6 +2948,12 @@
       "position": "RB",
       "team": "GB",
       "injury_status": null
+    },
+    {
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "injury_status": "Questionable"
     },
     {
       "name": "Marvin Mims Jr.",
@@ -3718,12 +3736,6 @@
       "injury_status": null
     },
     {
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "injury_status": null
-    },
-    {
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
@@ -3944,12 +3956,6 @@
       "position": "WR",
       "team": "DET",
       "injury_status": "IR"
-    },
-    {
-      "name": "Tommy DeVito",
-      "position": "QB",
-      "team": "NE",
-      "injury_status": null
     },
     {
       "name": "Tommy Stevens",
@@ -4578,11 +4584,6 @@
           "team": "TB"
         },
         {
-          "name": "Germie Bernard",
-          "position": "WR",
-          "team": "PIT"
-        },
-        {
           "name": "KC Concepcion Jr.",
           "position": "WR",
           "team": "CLE"
@@ -4772,6 +4773,11 @@
           "team": "SF"
         },
         {
+          "name": "Jake Elliott",
+          "position": "K",
+          "team": "PHI"
+        },
+        {
           "name": "Baker Mayfield",
           "position": "QB",
           "team": "TB"
@@ -4780,11 +4786,6 @@
           "name": "Mark Andrews",
           "position": "TE",
           "team": "BAL"
-        },
-        {
-          "name": "Jason Sanders",
-          "position": "K",
-          "team": "NYJ"
         },
         {
           "name": "Jakobi Meyers",
@@ -4824,6 +4825,11 @@
       "owner": "BigBlueGiants75",
       "players": [
         {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA"
+        },
+        {
           "name": "Brandon Aubrey",
           "position": "K",
           "team": "DAL"
@@ -4852,11 +4858,6 @@
           "name": "Malachi Fields",
           "position": "WR",
           "team": "NYG"
-        },
-        {
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA"
         },
         {
           "name": "Davante Adams",
@@ -4916,6 +4917,11 @@
       "owner": "Chelsea11",
       "players": [
         {
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO"
+        },
+        {
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB"
@@ -4954,11 +4960,6 @@
           "name": "Mike Gesicki",
           "position": "TE",
           "team": "CIN"
-        },
-        {
-          "name": "Kenny Gainwell",
-          "position": "RB",
-          "team": "TB"
         },
         {
           "name": "Jake Ferguson",
@@ -5187,6 +5188,11 @@
       "owner": "rumpigrankin",
       "players": [
         {
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "team": "NE"
+        },
+        {
           "name": "Michael Penix Jr.",
           "position": "QB",
           "team": "ATL"
@@ -5200,11 +5206,6 @@
           "name": "Rome Odunze",
           "position": "WR",
           "team": "CHI"
-        },
-        {
-          "name": "Marvin Harrison Jr.",
-          "position": "WR",
-          "team": "HOU"
         },
         {
           "name": "Kirk Cousins",
