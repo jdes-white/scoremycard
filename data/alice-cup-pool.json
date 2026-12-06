@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-06T04:45:23.835Z",
-  "free_agent_count": 760,
+  "generated_at": "2026-12-06T14:50:55.594Z",
+  "free_agent_count": 759,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -2818,12 +2818,6 @@
       "injury_status": null
     },
     {
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "team": "ATL",
-      "injury_status": null
-    },
-    {
       "name": "Kyle Trask",
       "position": "QB",
       "team": "DAL",
@@ -3496,6 +3490,12 @@
       "injury_status": null
     },
     {
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "team": "PIT",
+      "injury_status": "Questionable"
+    },
+    {
       "name": "Patrick Gurd",
       "position": "TE",
       "team": "LV",
@@ -3686,12 +3686,6 @@
       "position": "K",
       "team": "BAL",
       "injury_status": null
-    },
-    {
-      "name": "RJ Harvey",
-      "position": "RB",
-      "team": "DEN",
-      "injury_status": "Questionable"
     },
     {
       "name": "Robbie Ouzts",
@@ -5028,6 +5022,11 @@
           "team": "LV"
         },
         {
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN"
+        },
+        {
           "name": "Luther Burden III",
           "position": "WR",
           "team": "CHI"
@@ -5284,14 +5283,14 @@
           "team": "JAX"
         },
         {
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL"
+        },
+        {
           "name": "Javonte Williams",
           "position": "RB",
           "team": "DAL"
-        },
-        {
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT"
         },
         {
           "name": "Drake London",
