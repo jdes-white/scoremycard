@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-07T05:03:58.302Z",
-  "free_agent_count": 759,
+  "generated_at": "2026-12-07T17:49:45.384Z",
+  "free_agent_count": 760,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -1819,6 +1819,12 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
+      "injury_status": null
+    },
+    {
+      "name": "J.K. Dobbins",
+      "position": "RB",
+      "team": "JAX",
       "injury_status": null
     },
     {
