@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-07T05:53:17.657Z",
-  "free_agent_count": 841,
+  "generated_at": "2026-12-07T18:16:04.492Z",
+  "free_agent_count": 842,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -1972,6 +1972,12 @@
       "injury_status": null
     },
     {
+      "name": "J.K. Dobbins",
+      "position": "RB",
+      "team": "JAX",
+      "injury_status": null
+    },
+    {
       "name": "J'Mari Taylor",
       "position": "RB",
       "team": "JAX",
@@ -3157,7 +3163,7 @@
       "name": "Kyren Williams",
       "position": "RB",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ladd McConkey",
