@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-07T17:49:45.384Z",
-  "free_agent_count": 760,
+  "generated_at": "2026-12-08T05:52:58.780Z",
+  "free_agent_count": 762,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -236,6 +236,12 @@
       "position": "TE",
       "team": "ATL",
       "injury_status": "Questionable"
+    },
+    {
+      "name": "Austin Reed",
+      "position": "QB",
+      "team": "BAL",
+      "injury_status": null
     },
     {
       "name": "Austin Trammell",
@@ -1165,7 +1171,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Demond Claiborne",
@@ -1195,6 +1201,12 @@
       "name": "Devin Culp",
       "position": "TE",
       "team": "MIN",
+      "injury_status": null
+    },
+    {
+      "name": "Devin Duvernay",
+      "position": "WR",
+      "team": "BAL",
       "injury_status": null
     },
     {
@@ -3373,7 +3385,7 @@
       "name": "Nick Mullens",
       "position": "QB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Nick Muse",
@@ -3649,7 +3661,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Reggie Virgil",
@@ -3835,7 +3847,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Shane Buechele",
