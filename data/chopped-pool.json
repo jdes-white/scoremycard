@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-08T06:57:48.126Z",
+  "generated_at": "2026-12-08T21:05:42.635Z",
   "free_agent_count": 844,
   "free_agents": [
     {
@@ -409,6 +409,12 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
+      "injury_status": null
+    },
+    {
+      "name": "Brandon Allen",
+      "position": "QB",
+      "team": "NE",
       "injury_status": null
     },
     {
@@ -2410,12 +2416,6 @@
       "injury_status": null
     },
     {
-      "name": "Jaydon Blue",
-      "position": "RB",
-      "team": "PHI",
-      "injury_status": null
-    },
-    {
       "name": "Jaylen Waddle",
       "position": "WR",
       "team": "DEN",
@@ -2473,12 +2473,6 @@
       "name": "Jeremy Ruckert",
       "position": "TE",
       "team": "NYJ",
-      "injury_status": null
-    },
-    {
-      "name": "Jermar Jefferson",
-      "position": "RB",
-      "team": "ARI",
       "injury_status": null
     },
     {
@@ -4861,6 +4855,12 @@
       "name": "Tyson Bagent",
       "position": "QB",
       "team": "CHI",
+      "injury_status": null
+    },
+    {
+      "name": "Ulysses Bentley IV",
+      "position": "RB",
+      "team": "CLE",
       "injury_status": null
     },
     {
