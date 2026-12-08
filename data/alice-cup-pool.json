@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-08T05:52:58.780Z",
-  "free_agent_count": 762,
+  "generated_at": "2026-12-08T17:24:32.485Z",
+  "free_agent_count": 761,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -397,6 +397,12 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
+      "injury_status": null
+    },
+    {
+      "name": "Brandon Allen",
+      "position": "QB",
+      "team": "NE",
       "injury_status": null
     },
     {
@@ -2218,12 +2224,6 @@
       "injury_status": null
     },
     {
-      "name": "Jaydon Blue",
-      "position": "RB",
-      "team": "PHI",
-      "injury_status": null
-    },
-    {
       "name": "Jaylen Wright",
       "position": "RB",
       "team": "MIA",
@@ -2263,12 +2263,6 @@
       "name": "Jeremy Ruckert",
       "position": "TE",
       "team": "NYJ",
-      "injury_status": null
-    },
-    {
-      "name": "Jermar Jefferson",
-      "position": "RB",
-      "team": "ARI",
       "injury_status": null
     },
     {
