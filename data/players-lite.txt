@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-07T01:15:40.281Z)
+# id|name|pos|team  (generated 2026-12-08T06:28:07.770Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -203,10 +203,12 @@
 6801|Tee Higgins|WR|CIN
 6803|Brandon Aiyuk|WR|WAS
 6804|Jordan Love|QB|GB
+6806|J.K. Dobbins|RB|JAX
 6813|Jonathan Taylor|RB|IND
 6819|Michael Pittman Jr.|WR|PIT
 6826|Cole Kmet|TE|CHI
 6828|A.J. Dillon|RB|PHI
+6847|Devin Duvernay|WR|BAL
 6850|Harrison Bryant|TE|IND
 6853|Van Jefferson|WR|WAS
 6865|Colby Parkinson|TE|LAR
@@ -572,6 +574,7 @@
 11851|Carter Bradley|QB|JAX
 11895|Mason Tipton|WR|NO
 11911|Jeshaun Jones|WR|MIN
+11931|Austin Reed|QB|BAL
 11942|Colson Yankoff|TE|WAS
 11959|Bryce Oliver|WR|HOU
 11964|Dayton Wade|WR|MIN
