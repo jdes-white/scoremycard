@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-08T06:28:07.770Z)
+# id|name|pos|team  (generated 2026-12-09T04:08:41.781Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -56,6 +56,7 @@
 3294|Dak Prescott|QB|DAL
 3309|Wendell Smallwood|RB|WAS
 3333|Temarrick Hemingway|TE|WAS
+3357|Brandon Allen|QB|NE
 3451|Ka'imi Fairbairn|K|HOU
 3634|Kalif Raymond|WR|CHI
 3668|Joshua Perkins|TE|NYJ
@@ -251,6 +252,7 @@
 7543|Travis Etienne Jr.|RB|NO
 7547|Amon-Ra St. Brown|WR|DET
 7553|Kyle Pitts Sr.|TE|ATL
+7559|Ihmir Smith-Marsette|WR|BAL
 7562|Tutu Atwell|WR|LAR
 7564|Ja'Marr Chase|WR|CIN
 7567|Kenny Gainwell|RB|TB
@@ -266,7 +268,6 @@
 7594|Chuba Hubbard|RB|CAR
 7595|Tylan Wallace|WR|CLE
 7596|Elijah Moore|WR|PHI
-7599|Jermar Jefferson|RB|ARI
 7600|Pat Freiermuth|TE|PIT
 7602|Kylen Granson|TE|TEN
 7605|Kyle Trask|QB|DAL
@@ -514,6 +515,7 @@
 11577|Will Shipley|RB|PHI
 11579|Audric Estime|RB|NO
 11581|MarShawn Lloyd|RB|GB
+11582|Carson Steele|RB|PHI
 11583|Jonathon Brooks|RB|CAR
 11584|Bucky Irving|RB|TB
 11586|Blake Corum|RB|LAR
@@ -595,7 +597,6 @@
 12389|Hayden Rucci|TE|PHI
 12412|Terrell Jennings|RB|NE
 12455|Brashard Smith|RB|KC
-12457|Jaydon Blue|RB|PHI
 12460|Antwane Wells Jr.|WR|ATL
 12467|Jordan James|RB|SF
 12469|Dylan Sampson|RB|CLE
@@ -695,6 +696,7 @@
 12797|Ahmani Marshall|RB|CAR
 12803|Luke Grimm|WR|LAC
 12817|Jake Briningstool|TE|KC
+12826|Ulysses Bentley IV|RB|CLE
 12829|Coleman Owen|WR|GB
 12848|Josh Kelly|WR|HOU
 12860|Theo Wease Jr.|WR|LAC
@@ -738,6 +740,7 @@
 13179|Ja'seem Reed|WR|CAR
 13199|Montorie Foster Jr.|WR|SEA
 13200|Max Hurleman|WR|PIT
+13208|Kyrese Rowan|WR|NO
 13210|Drake Dabney|TE|GB
 13213|Lucas Scott|FB|BAL
 13249|Thomas Gordon|TE|DET
@@ -858,6 +861,7 @@
 13602|Jack Strand|QB|ATL
 13603|Gregory Desrosiers Jr.|RB|NYG
 13621|Dillon Bell|WR|CLE
+13630|Evan Svoboda|TE|NO
 13645|Michael Wortham|WR|JAX
 13658|Brady Boyd|WR|MIA
 13662|Will Pauling|WR|SF
@@ -880,6 +884,7 @@
 13833|Dominic Zvada|K|NYG
 13861|Daniel Sobkowicz|WR|HOU
 13870|Quentin Moore|TE|WAS
+13879|Jameson Geers|TE|MIA
 13890|Michael Briscoe|WR|MIN
 13904|Jacob De Jesus|WR|SEA
 13905|Omari Evans|WR|KC
@@ -892,6 +897,7 @@
 13981|Kolbe Katsis|WR|DEN
 14020|Dean Patterson IV|WR|TB
 14026|DJ Herman|RB|MIA
+14058|Malick Meiga|WR|MIA
 14071|Grant Finley|FB|NYG
 ARI|Arizona Cardinals|DEF|ARI
 ATL|Atlanta Falcons|DEF|ATL
