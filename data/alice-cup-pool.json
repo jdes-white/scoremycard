@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-08T17:24:32.485Z",
-  "free_agent_count": 761,
+  "generated_at": "2026-12-09T03:00:09.713Z",
+  "free_agent_count": 770,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -49,6 +49,12 @@
       "name": "Aidan O'Connell",
       "position": "QB",
       "team": "LV",
+      "injury_status": null
+    },
+    {
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
       "injury_status": null
     },
     {
@@ -670,6 +676,12 @@
       "injury_status": "Out"
     },
     {
+      "name": "Carson Steele",
+      "position": "RB",
+      "team": "PHI",
+      "injury_status": null
+    },
+    {
       "name": "Carson Towt",
       "position": "TE",
       "team": "IND",
@@ -746,6 +758,12 @@
       "position": "TE",
       "team": "ATL",
       "injury_status": null
+    },
+    {
+      "name": "Chimere Dike",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": "IR"
     },
     {
       "name": "Chris Bell",
@@ -1528,6 +1546,12 @@
       "injury_status": null
     },
     {
+      "name": "Evan Svoboda",
+      "position": "TE",
+      "team": "NO",
+      "injury_status": null
+    },
+    {
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
@@ -1741,6 +1765,12 @@
       "name": "Ian Wheeler",
       "position": "RB",
       "team": "LAC",
+      "injury_status": null
+    },
+    {
+      "name": "Ihmir Smith-Marsette",
+      "position": "WR",
+      "team": "BAL",
       "injury_status": null
     },
     {
@@ -2155,6 +2185,12 @@
       "name": "James Proche II",
       "position": "WR",
       "team": "TEN",
+      "injury_status": null
+    },
+    {
+      "name": "Jameson Geers",
+      "position": "TE",
+      "team": "MIA",
       "injury_status": null
     },
     {
@@ -2848,6 +2884,12 @@
       "injury_status": null
     },
     {
+      "name": "Kyrese Rowan",
+      "position": "WR",
+      "team": "NO",
+      "injury_status": null
+    },
+    {
       "name": "LaJohntay Wester",
       "position": "WR",
       "team": "NYG",
@@ -2996,6 +3038,12 @@
       "position": "WR",
       "team": "CLE",
       "injury_status": "Out"
+    },
+    {
+      "name": "Malick Meiga",
+      "position": "WR",
+      "team": "MIA",
+      "injury_status": null
     },
     {
       "name": "Malik Benson",
@@ -3841,7 +3889,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Shane Buechele",
@@ -3973,7 +4021,7 @@
       "name": "Tanner Conner",
       "position": "TE",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Tanner Hudson",
@@ -4369,6 +4417,12 @@
       "name": "Tyson Bagent",
       "position": "QB",
       "team": "CHI",
+      "injury_status": null
+    },
+    {
+      "name": "Ulysses Bentley IV",
+      "position": "RB",
+      "team": "CLE",
       "injury_status": null
     },
     {
@@ -5024,11 +5078,6 @@
       "owner": "Tiki50",
       "players": [
         {
-          "name": "AJ Barner",
-          "position": "TE",
-          "team": "SEA"
-        },
-        {
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV"
@@ -5052,11 +5101,6 @@
           "name": "TreVeyon Henderson",
           "position": "RB",
           "team": "NE"
-        },
-        {
-          "name": "Chimere Dike",
-          "position": "WR",
-          "team": "TEN"
         },
         {
           "name": "Jakobi Meyers",
