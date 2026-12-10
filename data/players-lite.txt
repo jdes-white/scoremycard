@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-09T04:08:41.781Z)
+# id|name|pos|team  (generated 2026-12-10T08:20:41.604Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -65,6 +65,7 @@
 3868|Jalen Richard|RB|LV
 3976|Mitchell Trubisky|QB|TEN
 4017|Deshaun Watson|QB|CLE
+4018|Joe Mixon|RB|SEA
 4033|David Njoku|TE|LAC
 4034|Christian McCaffrey|RB|SF
 4035|Alvin Kamara|RB|NO
@@ -404,7 +405,6 @@
 9486|Dontayvion Wicks|WR|PHI
 9487|Parker Washington|WR|JAX
 9488|Jaxon Smith-Njigba|WR|SEA
-9489|Justin Shorter|WR|PHI
 9490|Tyler Scott|WR|LAR
 9493|Puka Nacua|WR|LAR
 9494|Marvin Mims Jr.|WR|DEN
@@ -725,6 +725,7 @@
 13011|Brennan Presley|WR|LAR
 13013|Mark Redman|TE|GB
 13032|Marshall Lang|TE|MIN
+13034|Tyrone Broden|WR|SEA
 13042|Xavier Guillory|WR|CLE
 13047|Jacardia Wright|RB|SEA
 13074|Isaiah Neyor|WR|GB
@@ -877,7 +878,6 @@
 13770|J. Michael Sturdivant|WR|GB
 13779|Al-Jay Henderson|RB|NYJ
 13804|Kansei Matsuzawa|K|LV
-13806|Matt Lauter|TE|NO
 13825|Malik McClain|WR|NYJ
 13827|Tanner Arkin|TE|NE
 13830|Kyle Dixon|WR|NE
