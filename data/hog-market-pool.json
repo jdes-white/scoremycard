@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-09T15:52:09.310Z",
-  "free_agent_count": 740,
+  "generated_at": "2026-12-10T07:11:49.472Z",
+  "free_agent_count": 739,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -241,7 +241,7 @@
       "name": "Austin Hooper",
       "position": "TE",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Austin Reed",
@@ -715,7 +715,7 @@
       "name": "Charlie Smyth",
       "position": "K",
       "team": "NO",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Charlie Woerner",
@@ -757,7 +757,7 @@
       "name": "Chris Godwin Jr.",
       "position": "WR",
       "team": "TB",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Chris Manhertz",
@@ -1021,7 +1021,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "David Sills V",
@@ -1135,7 +1135,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Demond Claiborne",
@@ -1399,7 +1399,7 @@
       "name": "Elijah Moore",
       "position": "WR",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Elijah Sarratt",
@@ -1663,7 +1663,7 @@
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Ian Wheeler",
@@ -1687,7 +1687,7 @@
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Isaac Guerendo",
@@ -1879,7 +1879,7 @@
       "name": "Jadarian Price",
       "position": "RB",
       "team": "SEA",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Jaden Bradley",
@@ -2125,7 +2125,7 @@
       "name": "Jawhar Jordan",
       "position": "RB",
       "team": "HOU",
-      "injury_status": "Out"
+      "injury_status": null
     },
     {
       "name": "Jaxson Dart",
@@ -2203,7 +2203,7 @@
       "name": "Jerry Jeudy",
       "position": "WR",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jeshaun Jones",
@@ -2473,12 +2473,6 @@
       "name": "Justin Joly",
       "position": "TE",
       "team": "MIA",
-      "injury_status": null
-    },
-    {
-      "name": "Justin Shorter",
-      "position": "WR",
-      "team": "PHI",
       "injury_status": null
     },
     {
@@ -2911,7 +2905,7 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Mack Hollins",
@@ -3058,12 +3052,6 @@
       "injury_status": null
     },
     {
-      "name": "Matt Lauter",
-      "position": "TE",
-      "team": "NO",
-      "injury_status": null
-    },
-    {
       "name": "Matthew Caldwell",
       "position": "QB",
       "team": "LAR",
@@ -3139,7 +3127,7 @@
       "name": "Michael Penix Jr.",
       "position": "QB",
       "team": "ATL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Michael Pittman Jr.",
@@ -3223,7 +3211,7 @@
       "name": "Myles Price",
       "position": "WR",
       "team": "MIN",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Myles White",
@@ -3379,7 +3367,7 @@
       "name": "Omar Cooper Jr.",
       "position": "WR",
       "team": "NYJ",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Omari Evans",
@@ -3541,7 +3529,7 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ray Davis",
@@ -3553,7 +3541,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Reggie Virgil",
@@ -3799,7 +3787,7 @@
       "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Stephen Carlson",
@@ -3967,7 +3955,7 @@
       "name": "Theo Wease Jr.",
       "position": "WR",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Thomas Fidone II",
@@ -4075,7 +4063,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Trebor Peña",
@@ -4135,7 +4123,7 @@
       "name": "Tutu Atwell",
       "position": "WR",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ty Chandler",
@@ -4237,6 +4225,12 @@
       "name": "Tyrod Taylor",
       "position": "QB",
       "team": "GB",
+      "injury_status": null
+    },
+    {
+      "name": "Tyrone Broden",
+      "position": "WR",
+      "team": "SEA",
       "injury_status": null
     },
     {
@@ -4405,7 +4399,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Zaire Mitchell-Paden",
