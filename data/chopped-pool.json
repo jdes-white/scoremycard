@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-10T17:38:17.499Z",
+  "generated_at": "2026-12-11T08:49:34.481Z",
   "free_agent_count": 850,
   "free_agents": [
     {
@@ -265,7 +265,7 @@
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Barrett Burns",
@@ -475,7 +475,7 @@
       "name": "Brenton Strange",
       "position": "TE",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Brett Rypien",
@@ -733,7 +733,7 @@
       "name": "Carson Wentz",
       "position": "QB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Carter Bradley",
@@ -1123,7 +1123,7 @@
       "name": "Darnell Washington",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Darren Fells",
@@ -1471,7 +1471,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Drew Sample",
@@ -1591,7 +1591,7 @@
       "name": "Elijah Moore",
       "position": "WR",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Elijah Sarratt",
@@ -1681,7 +1681,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Fernando Mendoza",
@@ -1747,7 +1747,7 @@
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Geno Smith",
@@ -2197,7 +2197,7 @@
       "name": "Jakobi Meyers",
       "position": "WR",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jaleel McLaughlin",
@@ -2419,7 +2419,7 @@
       "name": "Jayden Daniels",
       "position": "QB",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jayden Higgins",
@@ -3175,7 +3175,7 @@
       "name": "Kyle Williams",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kylen Granson",
@@ -3523,7 +3523,7 @@
       "name": "Max Brosmer",
       "position": "QB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Max Hurleman",
@@ -4003,7 +4003,7 @@
       "name": "Quintin Morris",
       "position": "TE",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Rachaad White",
@@ -4123,7 +4123,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Roman Hemby",
@@ -4489,7 +4489,7 @@
       "name": "Tee Higgins",
       "position": "WR",
       "team": "CIN",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tejhaun Palmer",
@@ -4615,7 +4615,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tony Pollard",
@@ -4759,7 +4759,7 @@
       "name": "Tutu Atwell",
       "position": "WR",
       "team": "LAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Ty Chandler",
