@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-10T07:11:49.472Z",
-  "free_agent_count": 739,
+  "generated_at": "2026-12-11T02:06:40.606Z",
+  "free_agent_count": 740,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -49,12 +49,6 @@
       "name": "Aidan O'Connell",
       "position": "QB",
       "team": "LV",
-      "injury_status": null
-    },
-    {
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
       "injury_status": null
     },
     {
@@ -226,12 +220,6 @@
       "injury_status": null
     },
     {
-      "name": "Audric Estime",
-      "position": "RB",
-      "team": "NO",
-      "injury_status": null
-    },
-    {
       "name": "Austin Ekeler",
       "position": "RB",
       "team": "WAS",
@@ -265,7 +253,7 @@
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Barrett Burns",
@@ -628,16 +616,16 @@
       "injury_status": null
     },
     {
-      "name": "Carolina Panthers",
-      "position": "DEF",
-      "team": "CAR",
-      "injury_status": null
-    },
-    {
       "name": "Carsen Ryan",
       "position": "TE",
       "team": "CLE",
       "injury_status": null
+    },
+    {
+      "name": "Carson Beck",
+      "position": "QB",
+      "team": "ARI",
+      "injury_status": "Out"
     },
     {
       "name": "Carson Steele",
@@ -655,7 +643,7 @@
       "name": "Carson Wentz",
       "position": "QB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Carter Bradley",
@@ -997,7 +985,7 @@
       "name": "Darnell Washington",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Darren Fells",
@@ -1010,6 +998,12 @@
       "position": "TE",
       "team": "TEN",
       "injury_status": null
+    },
+    {
+      "name": "David Montgomery",
+      "position": "RB",
+      "team": "HOU",
+      "injury_status": "IR"
     },
     {
       "name": "David Moore",
@@ -1273,7 +1267,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Drew Sample",
@@ -1315,12 +1309,6 @@
       "name": "Dylan Laube",
       "position": "RB",
       "team": "LV",
-      "injury_status": null
-    },
-    {
-      "name": "Dylan Sampson",
-      "position": "RB",
-      "team": "CLE",
       "injury_status": null
     },
     {
@@ -1399,7 +1387,7 @@
       "name": "Elijah Moore",
       "position": "WR",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Elijah Sarratt",
@@ -1477,7 +1465,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Foster Moreau",
@@ -1567,6 +1555,12 @@
       "name": "Grant Finley",
       "position": "FB",
       "team": "NYG",
+      "injury_status": null
+    },
+    {
+      "name": "Green Bay Packers",
+      "position": "DEF",
+      "team": "GB",
       "injury_status": null
     },
     {
@@ -1921,6 +1915,12 @@
       "name": "Jake Browning",
       "position": "QB",
       "team": "LAC",
+      "injury_status": null
+    },
+    {
+      "name": "Jake Elliott",
+      "position": "K",
+      "team": "PHI",
       "injury_status": null
     },
     {
@@ -2749,7 +2749,7 @@
       "name": "Kyle Williams",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kylen Granson",
@@ -2974,6 +2974,12 @@
       "injury_status": null
     },
     {
+      "name": "Mark Andrews",
+      "position": "TE",
+      "team": "BAL",
+      "injury_status": null
+    },
+    {
       "name": "Mark Redman",
       "position": "TE",
       "team": "GB",
@@ -3034,12 +3040,6 @@
       "injury_status": "PUP"
     },
     {
-      "name": "Matt Gay",
-      "position": "K",
-      "team": "LV",
-      "injury_status": null
-    },
-    {
       "name": "Matt Hibner",
       "position": "TE",
       "team": "BAL",
@@ -3067,7 +3067,7 @@
       "name": "Max Brosmer",
       "position": "QB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Max Hurleman",
@@ -3499,7 +3499,7 @@
       "name": "Quintin Morris",
       "position": "TE",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Rachaad White",
@@ -3607,7 +3607,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Roman Hemby",
@@ -3838,9 +3838,21 @@
       "injury_status": "IR"
     },
     {
+      "name": "Tank Dell",
+      "position": "WR",
+      "team": "HOU",
+      "injury_status": "Questionable"
+    },
+    {
       "name": "Tanner Arkin",
       "position": "TE",
       "team": "NE",
+      "injury_status": null
+    },
+    {
+      "name": "Tanner Brown",
+      "position": "K",
+      "team": "NO",
       "injury_status": null
     },
     {
@@ -4021,7 +4033,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tory Horton",
@@ -4045,12 +4057,6 @@
       "name": "Travis Vokolek",
       "position": "TE",
       "team": "ARI",
-      "injury_status": null
-    },
-    {
-      "name": "Tre Tucker",
-      "position": "WR",
-      "team": "LV",
       "injury_status": null
     },
     {
@@ -4123,7 +4129,7 @@
       "name": "Tutu Atwell",
       "position": "WR",
       "team": "LAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Ty Chandler",
@@ -4798,9 +4804,19 @@
       "owner": "purpatron",
       "players": [
         {
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
+        },
+        {
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB"
+        },
+        {
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA"
         },
         {
           "name": "Jalen Coker",
@@ -4818,11 +4834,6 @@
           "team": "WAS"
         },
         {
-          "name": "Carson Beck",
-          "position": "QB",
-          "team": "ARI"
-        },
-        {
           "name": "Caleb Douglas",
           "position": "WR",
           "team": "MIA"
@@ -4833,24 +4844,19 @@
           "team": "SF"
         },
         {
-          "name": "Jake Elliott",
-          "position": "K",
-          "team": "PHI"
-        },
-        {
           "name": "Baker Mayfield",
           "position": "QB",
           "team": "TB"
         },
         {
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL"
-        },
-        {
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX"
+        },
+        {
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV"
         },
         {
           "name": "Trevor Lawrence",
@@ -4910,6 +4916,11 @@
           "team": "NYG"
         },
         {
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE"
+        },
+        {
           "name": "Cam Skattebo",
           "position": "RB",
           "team": "NYG"
@@ -4933,11 +4944,6 @@
           "name": "George Kittle",
           "position": "TE",
           "team": "SF"
-        },
-        {
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU"
         },
         {
           "name": "Jonathan Taylor",
@@ -5318,9 +5324,9 @@
           "team": "NYJ"
         },
         {
-          "name": "Green Bay Packers",
+          "name": "Carolina Panthers",
           "position": "DEF",
-          "team": "GB"
+          "team": "CAR"
         }
       ]
     },
@@ -5417,6 +5423,11 @@
       "owner": "HurtsLocker79",
       "players": [
         {
+          "name": "Tre Tucker",
+          "position": "WR",
+          "team": "LV"
+        },
+        {
           "name": "Corey Kiner",
           "position": "RB",
           "team": "NE"
@@ -5480,11 +5491,6 @@
           "name": "Chig Okonkwo",
           "position": "TE",
           "team": "WAS"
-        },
-        {
-          "name": "Tank Dell",
-          "position": "WR",
-          "team": "HOU"
         },
         {
           "name": "Zay Flowers",
