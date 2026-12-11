@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-11T02:06:40.606Z",
+  "generated_at": "2026-12-11T18:47:08.921Z",
   "free_agent_count": 740,
   "free_agents": [
     {
@@ -385,6 +385,12 @@
       "name": "Brandon Johnson",
       "position": "WR",
       "team": "PIT",
+      "injury_status": null
+    },
+    {
+      "name": "Brandon McManus",
+      "position": "K",
+      "team": "LAR",
       "injury_status": null
     },
     {
@@ -1519,7 +1525,7 @@
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "George Holani",
@@ -2830,12 +2836,6 @@
       "injury_status": null
     },
     {
-      "name": "Lil'Jordan Humphrey",
-      "position": "WR",
-      "team": "DEN",
-      "injury_status": null
-    },
-    {
       "name": "Los Angeles Chargers",
       "position": "DEF",
       "team": "LAC",
@@ -2887,7 +2887,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Luke Musgrave",
@@ -4033,7 +4033,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tory Horton",
@@ -4327,7 +4327,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Will Pauling",
@@ -5359,11 +5359,6 @@
           "name": "DJ Uiagalelei",
           "position": "QB",
           "team": "LAC"
-        },
-        {
-          "name": "Brandon McManus",
-          "position": "K",
-          "team": "LAR"
         },
         {
           "name": "Stefon Diggs",
