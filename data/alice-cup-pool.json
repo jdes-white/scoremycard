@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-10T07:13:44.639Z",
-  "free_agent_count": 768,
+  "generated_at": "2026-12-11T02:09:14.443Z",
+  "free_agent_count": 769,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -271,7 +271,7 @@
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Barrett Burns",
@@ -685,7 +685,7 @@
       "name": "Carson Wentz",
       "position": "QB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Carter Bradley",
@@ -1051,7 +1051,7 @@
       "name": "Darnell Washington",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Darren Fells",
@@ -1351,7 +1351,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Drew Sample",
@@ -1477,7 +1477,7 @@
       "name": "Elijah Moore",
       "position": "WR",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Elijah Sarratt",
@@ -1561,7 +1561,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Fernando Mendoza",
@@ -2887,7 +2887,7 @@
       "name": "Kyle Williams",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kylen Granson",
@@ -3199,7 +3199,7 @@
       "name": "Max Brosmer",
       "position": "QB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Max Hurleman",
@@ -3502,12 +3502,6 @@
       "injury_status": null
     },
     {
-      "name": "Omar Cooper Jr.",
-      "position": "WR",
-      "team": "NYJ",
-      "injury_status": null
-    },
-    {
       "name": "Omari Evans",
       "position": "WR",
       "team": "KC",
@@ -3655,7 +3649,7 @@
       "name": "Quintin Morris",
       "position": "TE",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Raheim Sanders",
@@ -3751,7 +3745,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Roman Hemby",
@@ -4006,6 +4000,12 @@
       "injury_status": null
     },
     {
+      "name": "Tanner Brown",
+      "position": "K",
+      "team": "NO",
+      "injury_status": null
+    },
+    {
       "name": "Tanner Conner",
       "position": "TE",
       "team": "NE",
@@ -4189,7 +4189,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tory Horton",
@@ -4270,6 +4270,12 @@
       "injury_status": "IR"
     },
     {
+      "name": "Treylon Burks",
+      "position": "WR",
+      "team": "WAS",
+      "injury_status": null
+    },
+    {
       "name": "Treyton Welch",
       "position": "TE",
       "team": "NO",
@@ -4285,7 +4291,7 @@
       "name": "Tutu Atwell",
       "position": "WR",
       "team": "LAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Ty Chandler",
@@ -4788,6 +4794,11 @@
           "team": "IND"
         },
         {
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "team": "NYJ"
+        },
+        {
           "name": "Patrick Mahomes",
           "position": "QB",
           "team": "KC"
@@ -4811,11 +4822,6 @@
           "name": "Jonathan Taylor",
           "position": "RB",
           "team": "IND"
-        },
-        {
-          "name": "Treylon Burks",
-          "position": "WR",
-          "team": "WAS"
         },
         {
           "name": "George Pickens",
