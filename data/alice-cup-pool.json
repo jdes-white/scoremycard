@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-11T02:09:14.443Z",
-  "free_agent_count": 769,
+  "generated_at": "2026-12-11T18:50:33.524Z",
+  "free_agent_count": 768,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -289,7 +289,7 @@
       "name": "Beaux Collins",
       "position": "WR",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Behren Morton",
@@ -961,7 +961,7 @@
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": "Doubtful"
     },
     {
       "name": "Dallen Bentley",
@@ -1621,7 +1621,7 @@
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Geno Smith",
@@ -2011,7 +2011,7 @@
       "name": "Jahan Dotson",
       "position": "WR",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jahdae Walker",
@@ -2962,12 +2962,6 @@
       "injury_status": null
     },
     {
-      "name": "Lil'Jordan Humphrey",
-      "position": "WR",
-      "team": "DEN",
-      "injury_status": null
-    },
-    {
       "name": "Los Angeles Chargers",
       "position": "DEF",
       "team": "LAC",
@@ -3019,7 +3013,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Luke Musgrave",
@@ -4189,7 +4183,7 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tory Horton",
@@ -4489,7 +4483,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Will Pauling",
@@ -4579,7 +4573,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Zaire Mitchell-Paden",
