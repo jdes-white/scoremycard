@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-12T02:04:54.271Z",
+  "generated_at": "2026-12-12T17:40:13.199Z",
   "free_agent_count": 849,
   "free_agents": [
     {
@@ -4267,7 +4267,7 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Seydou Traore",
