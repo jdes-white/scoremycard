@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-11T09:46:15.807Z)
+# id|name|pos|team  (generated 2026-12-12T10:09:54.751Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -156,7 +156,6 @@
 5906|Dawson Knox|TE|BUF
 5917|Mecole Hardman Jr.|WR|IND
 5927|Terry McLaurin|WR|WAS
-5938|Lil'Jordan Humphrey|WR|DEN
 5947|Jakobi Meyers|WR|JAX
 5957|Isaac Nauta|TE|GB
 5967|Tony Pollard|RB|TEN
