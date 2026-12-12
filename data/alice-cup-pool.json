@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-11T18:50:33.524Z",
+  "generated_at": "2026-12-12T10:50:02.302Z",
   "free_agent_count": 768,
   "free_agents": [
     {
@@ -31,6 +31,12 @@
       "name": "Adam Trautman",
       "position": "TE",
       "team": "DEN",
+      "injury_status": null
+    },
+    {
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "team": "NYJ",
       "injury_status": null
     },
     {
@@ -733,7 +739,7 @@
       "name": "Charlie Jones",
       "position": "WR",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Charlie Kolar",
@@ -835,7 +841,7 @@
       "name": "CJ Donaldson",
       "position": "RB",
       "team": "NO",
-      "injury_status": "Questionable"
+      "injury_status": "IR"
     },
     {
       "name": "CJ Williams",
@@ -961,7 +967,7 @@
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Dallen Bentley",
@@ -1051,7 +1057,7 @@
       "name": "Darnell Washington",
       "position": "TE",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Darren Fells",
@@ -1087,7 +1093,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "David Sills V",
@@ -1207,7 +1213,7 @@
       "name": "Derius Davis",
       "position": "WR",
       "team": "LAC",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Deshaun Watson",
@@ -1396,12 +1402,6 @@
       "injury_status": null
     },
     {
-      "name": "Dylan Sampson",
-      "position": "RB",
-      "team": "CLE",
-      "injury_status": null
-    },
-    {
       "name": "E.J. Jenkins",
       "position": "TE",
       "team": "ATL",
@@ -1489,7 +1489,7 @@
       "name": "Emanuel Wilson",
       "position": "RB",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Emari Demercado",
@@ -1795,7 +1795,7 @@
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Isaac Guerendo",
@@ -2203,7 +2203,7 @@
       "name": "Jared Wayne",
       "position": "WR",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Jared Wiley",
@@ -2317,7 +2317,7 @@
       "name": "Jerry Jeudy",
       "position": "WR",
       "team": "CLE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jeshaun Jones",
@@ -2689,7 +2689,7 @@
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kaytron Allen",
@@ -2827,7 +2827,7 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "KJ Hill",
@@ -3031,7 +3031,7 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Mack Hollins",
@@ -3043,7 +3043,7 @@
       "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Malick Meiga",
@@ -3451,7 +3451,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Nikola Kalinic",
@@ -3667,7 +3667,7 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "injury_status": "Questionable"
+      "injury_status": "Doubtful"
     },
     {
       "name": "Ray Davis",
@@ -3925,7 +3925,7 @@
       "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Spencer Rattler",
@@ -5379,14 +5379,14 @@
           "team": "BUF"
         },
         {
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
-        },
-        {
           "name": "Cam Little",
           "position": "K",
           "team": "JAX"
+        },
+        {
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE"
         },
         {
           "name": "Quinshon Judkins",
