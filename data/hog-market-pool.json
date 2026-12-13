@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-12T10:48:22.110Z",
-  "free_agent_count": 740,
+  "generated_at": "2026-12-13T03:25:12.953Z",
+  "free_agent_count": 741,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -1099,7 +1099,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "DeAndre Thompkins",
@@ -1741,7 +1741,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Israel Abanikanda",
@@ -2836,6 +2836,12 @@
       "injury_status": null
     },
     {
+      "name": "Lil'Jordan Humphrey",
+      "position": "WR",
+      "team": "DEN",
+      "injury_status": null
+    },
+    {
       "name": "Los Angeles Chargers",
       "position": "DEF",
       "team": "LAC",
@@ -2887,7 +2893,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Luke Musgrave",
@@ -3499,7 +3505,7 @@
       "name": "Quintin Morris",
       "position": "TE",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Rachaad White",
@@ -3607,7 +3613,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Roman Hemby",
@@ -3727,7 +3733,7 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Seydou Traore",
@@ -3835,7 +3841,7 @@
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Tank Dell",
@@ -4243,7 +4249,7 @@
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
       "team": "NYG",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Tyson Bagent",
