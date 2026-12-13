@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-12T10:50:02.302Z",
-  "free_agent_count": 768,
+  "generated_at": "2026-12-13T03:29:38.758Z",
+  "free_agent_count": 769,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -1165,7 +1165,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "DeAndre Thompkins",
@@ -2962,6 +2962,12 @@
       "injury_status": null
     },
     {
+      "name": "Lil'Jordan Humphrey",
+      "position": "WR",
+      "team": "DEN",
+      "injury_status": null
+    },
+    {
       "name": "Los Angeles Chargers",
       "position": "DEF",
       "team": "LAC",
@@ -3013,7 +3019,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Luke Musgrave",
@@ -3643,7 +3649,7 @@
       "name": "Quintin Morris",
       "position": "TE",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Raheim Sanders",
@@ -3739,7 +3745,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Roman Hemby",
@@ -3865,7 +3871,7 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Seydou Traore",
@@ -3979,7 +3985,7 @@
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Tank Dell",
