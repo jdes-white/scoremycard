@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-14T00:27:09.040Z",
+  "generated_at": "2026-12-14T18:23:57.867Z",
   "free_agent_count": 848,
   "free_agents": [
     {
@@ -1117,7 +1117,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Darnell Washington",
@@ -2053,7 +2053,7 @@
       "name": "Jack Bech",
       "position": "WR",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jack Doyle",
@@ -4357,7 +4357,7 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Stephen Gosnell",
@@ -4741,7 +4741,7 @@
       "name": "Tucker Kraft",
       "position": "TE",
       "team": "GB",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Tutu Atwell",
