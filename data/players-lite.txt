@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-14T08:37:44.165Z)
+# id|name|pos|team  (generated 2026-12-15T14:41:55.449Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -700,6 +700,7 @@
 12826|Ulysses Bentley IV|RB|CLE
 12829|Coleman Owen|WR|GB
 12848|Josh Kelly|WR|HOU
+12851|Rivaldo Fairweather|TE|CHI
 12863|Andrew Armstrong|WR|KC
 12865|AJ Henning|WR|MIA
 12883|Joshua Simon|TE|CAR
@@ -860,6 +861,7 @@
 13597|Matthew Caldwell|QB|LAR
 13600|Tyren Montgomery|WR|TEN
 13602|Jack Strand|QB|ATL
+13603|Gregory Desrosiers Jr.|RB|LAC
 13621|Dillon Bell|WR|CLE
 13630|Evan Svoboda|TE|NO
 13645|Michael Wortham|WR|JAX
