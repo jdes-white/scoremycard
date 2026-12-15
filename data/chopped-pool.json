@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-14T18:23:57.867Z",
-  "free_agent_count": 848,
+  "generated_at": "2026-12-15T15:13:56.143Z",
+  "free_agent_count": 850,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -337,7 +337,7 @@
       "name": "Bhayshul Tuten",
       "position": "RB",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Bijan Robinson",
@@ -859,7 +859,7 @@
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Christian Kirk",
@@ -901,7 +901,7 @@
       "name": "CJ Williams",
       "position": "WR",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Clayton Thorson",
@@ -1165,7 +1165,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "David Sills V",
@@ -1261,7 +1261,7 @@
       "name": "Deebo Samuel Sr.",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "DeeJay Dallas",
@@ -1459,7 +1459,7 @@
       "name": "Drew Allar",
       "position": "QB",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Drew Lock",
@@ -1549,7 +1549,7 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Eli Raridon",
@@ -1807,6 +1807,12 @@
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
+      "injury_status": null
+    },
+    {
+      "name": "Gregory Desrosiers Jr.",
+      "position": "RB",
+      "team": "LAC",
       "injury_status": null
     },
     {
@@ -2869,7 +2875,7 @@
       "name": "Kaden Wetjen",
       "position": "WR",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kaelon Black",
@@ -3331,7 +3337,7 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Mack Hollins",
@@ -3613,7 +3619,7 @@
       "name": "Mike Evans",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Mike Gesicki",
@@ -4075,7 +4081,7 @@
       "name": "Rico Dowdle",
       "position": "RB",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Riley Leonard",
@@ -4087,6 +4093,12 @@
       "name": "Riley Nowakowski",
       "position": "RB",
       "team": "PIT",
+      "injury_status": null
+    },
+    {
+      "name": "Rivaldo Fairweather",
+      "position": "TE",
+      "team": "CHI",
       "injury_status": null
     },
     {
@@ -4627,7 +4639,7 @@
       "name": "Travis Homer",
       "position": "RB",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Travis Hunter",
@@ -4693,7 +4705,7 @@
       "name": "Trevor Lawrence",
       "position": "QB",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Trey Benson",
