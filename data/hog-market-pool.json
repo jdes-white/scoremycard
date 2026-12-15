@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-14T09:13:21.047Z",
-  "free_agent_count": 739,
+  "generated_at": "2026-12-15T09:00:12.846Z",
+  "free_agent_count": 741,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -799,7 +799,7 @@
       "name": "CJ Williams",
       "position": "WR",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Clayton Thorson",
@@ -1027,7 +1027,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "David Sills V",
@@ -1267,7 +1267,7 @@
       "name": "Drew Allar",
       "position": "QB",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Drew Lock",
@@ -1357,7 +1357,7 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Eli Raridon",
@@ -1579,6 +1579,12 @@
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
+      "injury_status": null
+    },
+    {
+      "name": "Gregory Desrosiers Jr.",
+      "position": "RB",
+      "team": "LAC",
       "injury_status": null
     },
     {
@@ -2509,7 +2515,7 @@
       "name": "Kaden Wetjen",
       "position": "WR",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kaleb Johnson",
@@ -2905,7 +2911,7 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Mack Hollins",
@@ -3565,7 +3571,7 @@
       "name": "Rico Dowdle",
       "position": "RB",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Riley Leonard",
@@ -3583,6 +3589,12 @@
       "name": "Riley Patterson",
       "position": "K",
       "team": "BAL",
+      "injury_status": null
+    },
+    {
+      "name": "Rivaldo Fairweather",
+      "position": "TE",
+      "team": "CHI",
       "injury_status": null
     },
     {
@@ -3793,7 +3805,7 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Stephen Gosnell",
@@ -4039,7 +4051,7 @@
       "name": "Travis Homer",
       "position": "RB",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Travis Hunter",
