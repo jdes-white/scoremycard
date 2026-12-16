@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-15T09:00:12.846Z",
-  "free_agent_count": 741,
+  "generated_at": "2026-12-16T05:18:30.012Z",
+  "free_agent_count": 746,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -277,6 +277,12 @@
       "name": "Ben Roethlisberger",
       "position": "QB",
       "team": "PIT",
+      "injury_status": null
+    },
+    {
+      "name": "Ben Sauls",
+      "position": "K",
+      "team": "NYG",
       "injury_status": null
     },
     {
@@ -682,6 +688,12 @@
       "injury_status": null
     },
     {
+      "name": "Cedrick Wilson Jr.",
+      "position": "WR",
+      "team": "DET",
+      "injury_status": null
+    },
+    {
       "name": "Chad Ryland",
       "position": "K",
       "team": "ARI",
@@ -937,7 +949,7 @@
       "name": "Dan Villari",
       "position": "TE",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Dane Key",
@@ -985,7 +997,7 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Darnell Mooney",
@@ -1531,7 +1543,7 @@
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "George Holani",
@@ -1675,12 +1687,6 @@
       "name": "Ian Wheeler",
       "position": "RB",
       "team": "LAC",
-      "injury_status": null
-    },
-    {
-      "name": "Ihmir Smith-Marsette",
-      "position": "WR",
-      "team": "BAL",
       "injury_status": null
     },
     {
@@ -2113,6 +2119,12 @@
       "name": "Jashaun Corbin",
       "position": "RB",
       "team": "DAL",
+      "injury_status": null
+    },
+    {
+      "name": "Jason Brownlee",
+      "position": "WR",
+      "team": "LV",
       "injury_status": null
     },
     {
@@ -2593,7 +2605,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Kendall Milton",
@@ -3094,6 +3106,12 @@
       "injury_status": null
     },
     {
+      "name": "Messiah Swinson",
+      "position": "TE",
+      "team": "CAR",
+      "injury_status": null
+    },
+    {
       "name": "Miami Dolphins",
       "position": "DEF",
       "team": "MIA",
@@ -3529,7 +3547,7 @@
       "name": "Rashid Shaheed",
       "position": "WR",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Rashod Bateman",
@@ -3805,7 +3823,7 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Stephen Gosnell",
@@ -3974,6 +3992,12 @@
       "position": "TE",
       "team": "NYG",
       "injury_status": "Out"
+    },
+    {
+      "name": "Theo Wease Jr.",
+      "position": "WR",
+      "team": "LAC",
+      "injury_status": null
     },
     {
       "name": "Thomas Fidone II",
@@ -4393,6 +4417,12 @@
       "name": "Zach Ertz",
       "position": "TE",
       "team": "PHI",
+      "injury_status": null
+    },
+    {
+      "name": "Zach Horton",
+      "position": "TE",
+      "team": "LAR",
       "injury_status": null
     },
     {
