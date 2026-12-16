@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-15T14:41:55.449Z)
+# id|name|pos|team  (generated 2026-12-16T08:56:31.748Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -128,6 +128,7 @@
 5045|Courtland Sutton|WR|DEN
 5086|Marquez Valdes-Scantling|WR|DAL
 5095|Daniel Carlson|K|MIA
+5113|Cedrick Wilson Jr.|WR|DET
 5119|Jason Sanders|K|NYJ
 5121|Braxton Berrios|WR|NYG
 5127|Kyle Allen|QB|BUF
@@ -253,7 +254,6 @@
 7543|Travis Etienne Jr.|RB|NO
 7547|Amon-Ra St. Brown|WR|DET
 7553|Kyle Pitts Sr.|TE|ATL
-7559|Ihmir Smith-Marsette|WR|BAL
 7562|Tutu Atwell|WR|LAR
 7564|Ja'Marr Chase|WR|CIN
 7567|Kenny Gainwell|RB|TB
@@ -481,6 +481,7 @@
 11299|Zavier Scott|RB|CHI
 11304|E.J. Jenkins|TE|ATL
 11306|Xavier Gipson|WR|NYG
+11311|Jason Brownlee|WR|LV
 11320|Nikko Remigio|WR|HOU
 11370|Chris Brooks|RB|GB
 11371|Julian Hill|TE|NE
@@ -588,6 +589,7 @@
 12062|Cam Grandy|TE|CIN
 12079|Treyton Welch|TE|NO
 12113|Thomas Yassmin|TE|GB
+12154|Messiah Swinson|TE|CAR
 12171|British Brooks|RB|HOU
 12185|Spencer Shrader|K|IND
 12217|Shawn Bowman|TE|ARI
@@ -701,6 +703,7 @@
 12829|Coleman Owen|WR|GB
 12848|Josh Kelly|WR|HOU
 12851|Rivaldo Fairweather|TE|CHI
+12860|Theo Wease Jr.|WR|LAC
 12863|Andrew Armstrong|WR|KC
 12865|AJ Henning|WR|MIA
 12883|Joshua Simon|TE|CAR
@@ -729,10 +732,12 @@
 13034|Tyrone Broden|WR|SEA
 13042|Xavier Guillory|WR|CLE
 13047|Jacardia Wright|RB|SEA
+13066|Ben Sauls|K|NYG
 13074|Isaiah Neyor|WR|GB
 13075|Myles Price|WR|MIN
 13079|Jahdae Walker|WR|CHI
 13101|Gage Larvadain|WR|BAL
+13110|Zach Horton|TE|LAR
 13116|Tre Watson|TE|MIA
 13121|Ben Yurosek|TE|MIN
 13122|Carter Runyon|TE|LV
