@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-17T12:02:43.875Z",
+  "generated_at": "2026-12-17T19:27:56.474Z",
   "free_agent_count": 775,
   "free_agents": [
     {
@@ -2719,7 +2719,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kendall Milton",
@@ -3616,6 +3616,12 @@
       "injury_status": null
     },
     {
+      "name": "Pierre Strong Jr.",
+      "position": "RB",
+      "team": "PIT",
+      "injury_status": null
+    },
+    {
       "name": "Princeton Fant",
       "position": "TE",
       "team": "DAL",
@@ -4024,12 +4030,6 @@
       "injury_status": null
     },
     {
-      "name": "Tanner Brown",
-      "position": "K",
-      "team": "NO",
-      "injury_status": null
-    },
-    {
       "name": "Tanner Conner",
       "position": "TE",
       "team": "NE",
@@ -4237,6 +4237,12 @@
       "name": "Travis Vokolek",
       "position": "TE",
       "team": "ARI",
+      "injury_status": null
+    },
+    {
+      "name": "Tre Tucker",
+      "position": "WR",
+      "team": "LV",
       "injury_status": null
     },
     {
@@ -4472,12 +4478,6 @@
       "position": "WR",
       "team": "TEN",
       "injury_status": "IR"
-    },
-    {
-      "name": "Washington Commanders",
-      "position": "DEF",
-      "team": "WAS",
-      "injury_status": null
     },
     {
       "name": "Wendell Smallwood",
@@ -4882,11 +4882,6 @@
       "owner": "purpatron",
       "players": [
         {
-          "name": "Tre Tucker",
-          "position": "WR",
-          "team": "LV"
-        },
-        {
           "name": "Pat Bryant",
           "position": "WR",
           "team": "DEN"
@@ -4950,6 +4945,11 @@
           "name": "Cincinnati Bengals",
           "position": "DEF",
           "team": "CIN"
+        },
+        {
+          "name": "Washington Commanders",
+          "position": "DEF",
+          "team": "WAS"
         }
       ]
     },
