@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-16T08:56:31.748Z)
+# id|name|pos|team  (generated 2026-12-17T00:57:42.344Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -100,7 +100,6 @@
 4602|Robert Tonyan|TE|PIT
 4663|Austin Ekeler|RB|WAS
 4683|Aaron Bailey|QB|BAL
-4718|Dare Ogunbowale|RB|HOU
 4744|Barrett Burns|TE|BAL
 4866|Saquon Barkley|RB|PHI
 4881|Lamar Jackson|QB|BAL
@@ -249,7 +248,6 @@
 7531|Feleipe Franks|TE|CAR
 7535|Hunter Long|TE|ARI
 7536|Quintin Morris|TE|JAX
-7537|Jaret Patterson|RB|DEN
 7538|Zach Wilson|QB|NO
 7543|Travis Etienne Jr.|RB|NO
 7547|Amon-Ra St. Brown|WR|DET
@@ -304,7 +302,6 @@
 8111|Cade Otton|TE|TB
 8112|Drake London|WR|ATL
 8114|Erik Ezukanma|WR|PHI
-8116|Pierre Strong Jr.|RB|GB
 8117|Jalen Tolbert|WR|MIA
 8119|Jahan Dotson|WR|ATL
 8121|Romeo Doubs|WR|NE
@@ -459,7 +456,6 @@
 10955|Chad Ryland|K|ARI
 10983|Sean Clifford|QB|CIN
 11034|Jalen Brooks|WR|ARI
-11056|Jared Wayne|WR|MIA
 11058|Blake Grupe|K|LAR
 11068|Mitch Tinsley|WR|CIN
 11082|Ben Sims|TE|SEA
@@ -470,6 +466,7 @@
 11186|Carlos Washington Jr.|RB|MIA
 11199|Emari Demercado|RB|HOU
 11201|Blake Whiteheart|TE|CLE
+11210|Malik Heath|WR|WAS
 11237|Jacob Saylors|RB|DET
 11245|Patrick Murtagh|TE|NO
 11256|Tyson Bagent|QB|CHI
@@ -593,13 +590,14 @@
 12171|British Brooks|RB|HOU
 12185|Spencer Shrader|K|IND
 12217|Shawn Bowman|TE|ARI
-12267|Qadir Ismail|WR|CHI
+12267|Qadir Ismail|TE|CHI
 12356|Jabari Small|RB|DET
 12357|David Martin-Robinson|TE|TEN
 12374|Brenden Bates|TE|JAX
 12389|Hayden Rucci|TE|PHI
 12412|Terrell Jennings|RB|NE
 12455|Brashard Smith|RB|KC
+12457|Jaydon Blue|RB|NO
 12460|Antwane Wells Jr.|WR|ATL
 12467|Jordan James|RB|SF
 12469|Dylan Sampson|RB|CLE
@@ -786,6 +784,7 @@
 13307|Marlin Klein|TE|HOU
 13308|Bauer Sharp|TE|TB
 13311|Chris Bell|WR|MIA
+13312|Josh Kattus|TE|MIN
 13313|Emmanuel Henderson Jr.|WR|SEA
 13314|Luke Altmyer|QB|DET
 13315|Dean Connors|RB|LAR
@@ -816,6 +815,7 @@
 13350|Joe Fagnano|QB|BAL
 13353|Chris Brazzell II|WR|CAR
 13356|Trebor Peña|WR|JAX
+13357|Lance Mason|TE|NE
 13380|Brenen Thompson|WR|LAC
 13392|Jeff Caldwell|WR|KC
 13394|Josh Cameron|WR|JAX
@@ -866,7 +866,7 @@
 13597|Matthew Caldwell|QB|LAR
 13600|Tyren Montgomery|WR|TEN
 13602|Jack Strand|QB|ATL
-13603|Gregory Desrosiers Jr.|RB|LAC
+13603|Gregory Desrosiers|RB|LAC
 13621|Dillon Bell|WR|CLE
 13630|Evan Svoboda|TE|NO
 13645|Michael Wortham|WR|JAX
@@ -885,7 +885,7 @@
 13779|Al-Jay Henderson|RB|NYJ
 13804|Kansei Matsuzawa|K|LV
 13825|Malik McClain|WR|NYJ
-13827|Tanner Arkin|TE|NE
+13827|Tanner Arkin|TE|GB
 13830|Kyle Dixon|WR|NE
 13833|Dominic Zvada|K|NYG
 13861|Daniel Sobkowicz|WR|HOU
@@ -895,6 +895,7 @@
 13904|Jacob De Jesus|WR|SEA
 13905|Omari Evans|WR|KC
 13913|Patrick Gurd|TE|LV
+13923|Joshua Pitsenberger|RB|HOU
 13949|Damon Bankston|RB|MIN
 13957|Kenny Fletcher Jr.|TE|GB
 13963|Nick DeGennaro|WR|WAS
@@ -903,7 +904,6 @@
 13981|Kolbe Katsis|WR|DEN
 14020|Dean Patterson IV|WR|TB
 14026|DJ Herman|RB|MIA
-14058|Malick Meiga|WR|MIA
 14071|Grant Finley|FB|NYG
 ARI|Arizona Cardinals|DEF|ARI
 ATL|Atlanta Falcons|DEF|ATL
