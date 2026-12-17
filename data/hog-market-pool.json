@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-17T03:41:47.580Z",
+  "generated_at": "2026-12-17T11:59:07.232Z",
   "free_agent_count": 746,
   "free_agents": [
     {
@@ -223,6 +223,12 @@
       "name": "Atlanta Falcons",
       "position": "DEF",
       "team": "ATL",
+      "injury_status": null
+    },
+    {
+      "name": "Audric Estime",
+      "position": "RB",
+      "team": "NO",
       "injury_status": null
     },
     {
@@ -787,6 +793,12 @@
       "name": "Chris Moore",
       "position": "WR",
       "team": "BAL",
+      "injury_status": null
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
       "injury_status": null
     },
     {
@@ -2128,12 +2140,6 @@
       "injury_status": null
     },
     {
-      "name": "Jason Sanders",
-      "position": "K",
-      "team": "NYJ",
-      "injury_status": null
-    },
-    {
       "name": "Jawhar Jordan",
       "position": "RB",
       "team": "HOU",
@@ -2608,12 +2614,6 @@
       "injury_status": null
     },
     {
-      "name": "Kedon Slovis",
-      "position": "QB",
-      "team": "ARI",
-      "injury_status": null
-    },
-    {
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
@@ -3074,6 +3074,12 @@
       "position": "WR",
       "team": "NO",
       "injury_status": "PUP"
+    },
+    {
+      "name": "Matt Gay",
+      "position": "K",
+      "team": "LV",
+      "injury_status": null
     },
     {
       "name": "Matt Hibner",
@@ -3542,12 +3548,6 @@
       "position": "RB",
       "team": "WAS",
       "injury_status": "Questionable"
-    },
-    {
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "team": "CLE",
-      "injury_status": null
     },
     {
       "name": "Rasheen Ali",
@@ -4748,14 +4748,14 @@
       "owner": "InjuryProned",
       "players": [
         {
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX"
-        },
-        {
           "name": "Sam LaPorta",
           "position": "TE",
           "team": "DET"
+        },
+        {
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE"
         },
         {
           "name": "Ollie Gordon II",
@@ -4840,11 +4840,6 @@
       "owner": "purpatron",
       "players": [
         {
-          "name": "Audric Estime",
-          "position": "RB",
-          "team": "NO"
-        },
-        {
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB"
@@ -4853,6 +4848,11 @@
           "name": "Jalen Coker",
           "position": "WR",
           "team": "CAR"
+        },
+        {
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI"
         },
         {
           "name": "Harold Fannin Jr.",
@@ -4880,14 +4880,14 @@
           "team": "TB"
         },
         {
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ"
+        },
+        {
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX"
-        },
-        {
-          "name": "Matt Gay",
-          "position": "K",
-          "team": "LV"
         },
         {
           "name": "Trevor Lawrence",
