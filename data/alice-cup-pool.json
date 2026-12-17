@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-17T03:51:04.451Z",
+  "generated_at": "2026-12-17T12:02:43.875Z",
   "free_agent_count": 775,
   "free_agents": [
     {
@@ -2716,12 +2716,6 @@
       "injury_status": null
     },
     {
-      "name": "Keenan Allen",
-      "position": "WR",
-      "team": "SF",
-      "injury_status": null
-    },
-    {
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
@@ -3067,6 +3061,12 @@
       "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
+      "injury_status": null
+    },
+    {
+      "name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG",
       "injury_status": null
     },
     {
@@ -4743,9 +4743,9 @@
           "team": "JAX"
         },
         {
-          "name": "Malachi Fields",
+          "name": "Keenan Allen",
           "position": "WR",
-          "team": "NYG"
+          "team": "SF"
         },
         {
           "name": "Derrick Henry",
