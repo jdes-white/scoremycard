@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-16T23:37:55.174Z",
+  "generated_at": "2026-12-17T03:51:04.451Z",
   "free_agent_count": 775,
   "free_agents": [
     {
@@ -388,12 +388,6 @@
       "injury_status": null
     },
     {
-      "name": "Braelon Allen",
-      "position": "RB",
-      "team": "NYJ",
-      "injury_status": null
-    },
-    {
       "name": "Brandin Cooks",
       "position": "WR",
       "team": "SF",
@@ -409,12 +403,6 @@
       "name": "Brandon Allen",
       "position": "QB",
       "team": "NE",
-      "injury_status": null
-    },
-    {
-      "name": "Brandon Aubrey",
-      "position": "K",
-      "team": "DAL",
       "injury_status": null
     },
     {
@@ -787,7 +775,7 @@
       "name": "Chris Boswell",
       "position": "K",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Chris Brazzell II",
@@ -817,6 +805,12 @@
       "name": "Chris Moore",
       "position": "WR",
       "team": "BAL",
+      "injury_status": null
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
       "injury_status": null
     },
     {
@@ -3691,7 +3685,7 @@
       "name": "Rashid Shaheed",
       "position": "WR",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Rashod Bateman",
@@ -4298,6 +4292,12 @@
       "position": "RB",
       "team": "ATL",
       "injury_status": "IR"
+    },
+    {
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
+      "injury_status": null
     },
     {
       "name": "Treylon Burks",
@@ -4959,9 +4959,14 @@
       "owner": "farrows",
       "players": [
         {
-          "name": "Chris Rodriguez Jr.",
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL"
+        },
+        {
+          "name": "Braelon Allen",
           "position": "RB",
-          "team": "JAX"
+          "team": "NYJ"
         },
         {
           "name": "Malik Nabers",
@@ -4987,11 +4992,6 @@
           "name": "Caleb Douglas",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "name": "Trey Smack",
-          "position": "K",
-          "team": "GB"
         },
         {
           "name": "DJ Moore",
