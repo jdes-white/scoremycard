@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-17T17:39:29.127Z",
-  "free_agent_count": 745,
+  "generated_at": "2026-12-17T21:34:18.591Z",
+  "free_agent_count": 746,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -211,7 +211,7 @@
       "name": "Ashton Dulin",
       "position": "WR",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Athan Kaliakmanis",
@@ -391,7 +391,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Brandon Allen",
@@ -1015,7 +1015,7 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Darnell Mooney",
@@ -2623,7 +2623,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kendall Milton",
@@ -3490,6 +3490,12 @@
       "injury_status": null
     },
     {
+      "name": "Pierre Strong Jr.",
+      "position": "RB",
+      "team": "PIT",
+      "injury_status": null
+    },
+    {
       "name": "Princeton Fant",
       "position": "TE",
       "team": "DAL",
@@ -3547,7 +3553,7 @@
       "name": "Rachaad White",
       "position": "RB",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Rasheen Ali",
@@ -3763,7 +3769,7 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Seydou Traore",
@@ -4435,7 +4441,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Zaire Mitchell-Paden",
