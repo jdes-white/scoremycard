@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-17T23:59:36.770Z",
+  "generated_at": "2026-12-18T04:20:53.482Z",
   "free_agent_count": 775,
   "free_agents": [
     {
@@ -391,7 +391,7 @@
       "name": "Brandin Cooks",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Brandon Aiyuk",
@@ -1660,6 +1660,12 @@
       "injury_status": null
     },
     {
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "team": "MIA",
+      "injury_status": "Questionable"
+    },
+    {
       "name": "Gregory Desrosiers",
       "position": "RB",
       "team": "LAC",
@@ -1951,7 +1957,7 @@
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Jacob De Jesus",
@@ -2011,7 +2017,7 @@
       "name": "Jake Browning",
       "position": "QB",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Jake Elliott",
@@ -2845,7 +2851,7 @@
       "name": "Kurtis Rourke",
       "position": "QB",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kyle Allen",
@@ -4210,12 +4216,6 @@
       "injury_status": null
     },
     {
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "team": "CAR",
-      "injury_status": null
-    },
-    {
       "name": "Tory Horton",
       "position": "WR",
       "team": "SEA",
@@ -4255,7 +4255,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Trebor Peña",
@@ -4922,14 +4922,14 @@
           "team": "TB"
         },
         {
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
+        },
+        {
           "name": "Evan McPherson",
           "position": "K",
           "team": "CIN"
-        },
-        {
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "team": "MIA"
         },
         {
           "name": "Sean Tucker",
