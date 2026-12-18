@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-17T22:52:18.595Z)
+# id|name|pos|team  (generated 2026-12-18T22:52:19.312Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -135,6 +135,7 @@
 5154|Trent Sherfield|WR|BUF
 5189|Eddy Pineiro|K|SF
 5223|Caleb Scott|WR|TEN
+5230|Michael Badgley|K|PIT
 5282|Duplicate Player|WR|CHI
 5288|Donnie Ernsberger|TE|TEN
 5374|Justin Watson|WR|KC
@@ -488,7 +489,6 @@
 11421|Ryan Miller|WR|NE
 11433|Nate Adkins|TE|DEN
 11435|Emanuel Wilson|RB|SEA
-11439|Jaleel McLaughlin|RB|LAC
 11474|Dylan Drummond|WR|ATL
 11506|Jalen Cropper|WR|NO
 11508|Princeton Fant|TE|DAL
