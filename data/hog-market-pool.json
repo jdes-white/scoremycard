@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-18T15:33:34.462Z",
-  "free_agent_count": 746,
+  "generated_at": "2026-12-18T21:22:08.650Z",
+  "free_agent_count": 745,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -109,7 +109,7 @@
       "name": "Alvin Kamara",
       "position": "RB",
       "team": "NO",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Amar Johnson",
@@ -283,7 +283,7 @@
       "name": "Beaux Collins",
       "position": "WR",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Behren Morton",
@@ -391,7 +391,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Brandon Allen",
@@ -739,7 +739,7 @@
       "name": "Charlie Smyth",
       "position": "K",
       "team": "NO",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Charlie Woerner",
@@ -1237,7 +1237,7 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Dillon Bell",
@@ -1321,7 +1321,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Drew Sample",
@@ -1519,7 +1519,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Foster Moreau",
@@ -1990,12 +1990,6 @@
       "injury_status": "IR"
     },
     {
-      "name": "Jaleel McLaughlin",
-      "position": "RB",
-      "team": "LAC",
-      "injury_status": null
-    },
-    {
       "name": "Jalen Brooks",
       "position": "WR",
       "team": "ARI",
@@ -2185,7 +2179,7 @@
       "name": "Jaydn Ott",
       "position": "RB",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jaydon Blue",
@@ -3043,7 +3037,7 @@
       "name": "Marlin Klein",
       "position": "TE",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Marquez Valdes-Scantling",
@@ -3277,7 +3271,7 @@
       "name": "Myles Price",
       "position": "WR",
       "team": "MIN",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Myles White",
@@ -3889,7 +3883,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tanner Arkin",
@@ -4357,7 +4351,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Will Pauling",
@@ -4441,7 +4435,7 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Zaire Mitchell-Paden",
