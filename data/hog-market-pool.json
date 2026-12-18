@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-17T21:34:18.591Z",
+  "generated_at": "2026-12-18T02:55:40.906Z",
   "free_agent_count": 746,
   "free_agents": [
     {
@@ -109,7 +109,7 @@
       "name": "Alvin Kamara",
       "position": "RB",
       "team": "NO",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Amar Johnson",
@@ -385,7 +385,7 @@
       "name": "Brandin Cooks",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Brandon Aiyuk",
@@ -748,6 +748,12 @@
       "injury_status": null
     },
     {
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "team": "WAS",
+      "injury_status": null
+    },
+    {
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
@@ -907,12 +913,18 @@
       "name": "Connor Heyward",
       "position": "RB",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
+      "injury_status": null
+    },
+    {
+      "name": "Corey Kiner",
+      "position": "RB",
+      "team": "NE",
       "injury_status": null
     },
     {
@@ -1135,7 +1147,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "DeAndre Thompkins",
@@ -1171,7 +1183,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Demond Claiborne",
@@ -1717,7 +1729,7 @@
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Isaac Guerendo",
@@ -1891,7 +1903,7 @@
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Jacob De Jesus",
@@ -1951,7 +1963,7 @@
       "name": "Jake Browning",
       "position": "QB",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Jake Elliott",
@@ -2755,7 +2767,7 @@
       "name": "Kurtis Rourke",
       "position": "QB",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kyle Allen",
@@ -3304,12 +3316,6 @@
       "injury_status": null
     },
     {
-      "name": "New York Jets",
-      "position": "DEF",
-      "team": "NYJ",
-      "injury_status": null
-    },
-    {
       "name": "Nicholas Singleton",
       "position": "RB",
       "team": "TEN",
@@ -3583,7 +3589,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Reggie Virgil",
@@ -4066,12 +4072,6 @@
       "injury_status": null
     },
     {
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "team": "CAR",
-      "injury_status": null
-    },
-    {
       "name": "Tory Horton",
       "position": "WR",
       "team": "SEA",
@@ -4105,7 +4105,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Trebor Peña",
@@ -5459,11 +5459,6 @@
           "team": "LV"
         },
         {
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE"
-        },
-        {
           "name": "Shedeur Sanders",
           "position": "QB",
           "team": "CLE"
@@ -5509,6 +5504,11 @@
           "team": "NO"
         },
         {
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
+        },
+        {
           "name": "Evan McPherson",
           "position": "K",
           "team": "CIN"
@@ -5519,14 +5519,14 @@
           "team": "BUF"
         },
         {
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS"
-        },
-        {
           "name": "Zay Flowers",
           "position": "WR",
           "team": "BAL"
+        },
+        {
+          "name": "New York Jets",
+          "position": "DEF",
+          "team": "NYJ"
         },
         {
           "name": "Philadelphia Eagles",
