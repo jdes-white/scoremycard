@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-18T03:43:37.554Z",
+  "generated_at": "2026-12-18T11:54:33.942Z",
   "free_agent_count": 855,
   "free_agents": [
     {
@@ -1261,7 +1261,7 @@
       "name": "Deebo Samuel Sr.",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "DeeJay Dallas",
@@ -3637,7 +3637,7 @@
       "name": "Mike Evans",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Mike Gesicki",
