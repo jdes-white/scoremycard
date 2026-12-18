@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-18T11:54:33.942Z",
-  "free_agent_count": 855,
+  "generated_at": "2026-12-18T17:17:56.738Z",
+  "free_agent_count": 854,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -583,7 +583,7 @@
       "name": "Bucky Irving",
       "position": "RB",
       "team": "TB",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "C.J. Stroud",
@@ -2191,12 +2191,6 @@
       "name": "Jakobi Meyers",
       "position": "WR",
       "team": "JAX",
-      "injury_status": null
-    },
-    {
-      "name": "Jaleel McLaughlin",
-      "position": "RB",
-      "team": "LAC",
       "injury_status": null
     },
     {
@@ -4729,7 +4723,7 @@
       "name": "Trevor Lawrence",
       "position": "QB",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Trey Benson",
