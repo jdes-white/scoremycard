@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-19T14:46:27.221Z",
-  "free_agent_count": 747,
+  "generated_at": "2026-12-19T18:56:42.510Z",
+  "free_agent_count": 745,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -277,12 +277,6 @@
       "name": "Bauer Sharp",
       "position": "TE",
       "team": "TB",
-      "injury_status": null
-    },
-    {
-      "name": "Beaux Collins",
-      "position": "WR",
-      "team": "ATL",
       "injury_status": null
     },
     {
@@ -3013,7 +3007,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Marcus Mariota",
@@ -3625,12 +3619,6 @@
       "name": "Riley Nowakowski",
       "position": "RB",
       "team": "PIT",
-      "injury_status": null
-    },
-    {
-      "name": "Riley Patterson",
-      "position": "K",
-      "team": "BAL",
       "injury_status": null
     },
     {
@@ -4363,7 +4351,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Will Pauling",
