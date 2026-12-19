@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-19T16:26:43.180Z",
-  "free_agent_count": 854,
+  "generated_at": "2026-12-19T20:49:37.315Z",
+  "free_agent_count": 853,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -277,12 +277,6 @@
       "name": "Bauer Sharp",
       "position": "TE",
       "team": "TB",
-      "injury_status": null
-    },
-    {
-      "name": "Beaux Collins",
-      "position": "WR",
-      "team": "ATL",
       "injury_status": null
     },
     {
@@ -955,7 +949,7 @@
       "name": "Cole Payton",
       "position": "QB",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Cole Turner",
@@ -1243,7 +1237,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "DeAndre Thompkins",
@@ -2209,7 +2203,7 @@
       "name": "Jalen Cropper",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jalen Hurts",
@@ -2419,7 +2413,7 @@
       "name": "Jaydn Ott",
       "position": "RB",
       "team": "KC",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jaydon Blue",
@@ -3409,7 +3403,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Marcus Mariota",
@@ -3745,7 +3739,7 @@
       "name": "Nick Mullens",
       "position": "QB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Nick Muse",
@@ -4063,7 +4057,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Reggie Virgil",
@@ -4075,7 +4069,7 @@
       "name": "Rhamondre Stevenson",
       "position": "RB",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Ricky Pearsall",
@@ -4975,7 +4969,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Will Pauling",
@@ -5053,7 +5047,7 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Zach Ertz",
