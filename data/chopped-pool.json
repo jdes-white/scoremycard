@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-18T21:31:13.828Z",
+  "generated_at": "2026-12-19T03:39:40.418Z",
   "free_agent_count": 854,
   "free_agents": [
     {
@@ -529,7 +529,7 @@
       "name": "Brock Bowers",
       "position": "TE",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Brock Lampe",
@@ -973,7 +973,7 @@
       "name": "Colson Yankoff",
       "position": "TE",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Colston Loveland",
@@ -985,7 +985,7 @@
       "name": "Connor Heyward",
       "position": "RB",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Cooper Kupp",
@@ -1831,7 +1831,7 @@
       "name": "Harold Fannin Jr.",
       "position": "TE",
       "team": "CLE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Harrison Bryant",
@@ -2239,7 +2239,7 @@
       "name": "Jalen Nailor",
       "position": "WR",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jalen Reagor",
@@ -2611,7 +2611,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jonathan Taylor",
@@ -4495,7 +4495,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ted Hurst III",
@@ -5011,7 +5011,7 @@
       "name": "Xavier Gipson",
       "position": "WR",
       "team": "NYG",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Xavier Guillory",
@@ -5125,7 +5125,7 @@
       "name": "Zonovan Knight",
       "position": "RB",
       "team": "ARI",
-      "injury_status": "Questionable"
+      "injury_status": null
     }
   ],
   "rosters": [
