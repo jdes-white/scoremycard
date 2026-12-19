@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-18T22:52:19.312Z)
+# id|name|pos|team  (generated 2026-12-19T22:15:58.335Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -290,7 +290,6 @@
 7865|Brandon Smith|WR|PIT
 7868|Mason Stokke|FB|CAR
 7891|Brock Wright|TE|DET
-7922|Riley Patterson|K|BAL
 7933|Alex Kessman|K|CAR
 7946|Jack Stoll|TE|LAR
 8002|Shane Buechele|QB|IND
@@ -462,6 +461,7 @@
 11068|Mitch Tinsley|WR|CIN
 11082|Ben Sims|TE|SEA
 11113|Joel Wilson|TE|TEN
+11145|Tanner Brown|K|NO
 11157|Brycen Tremayne|WR|CAR
 11168|Xavier Smith|WR|LAR
 11186|Carlos Washington Jr.|RB|MIA
@@ -707,7 +707,6 @@
 12883|Joshua Simon|TE|CAR
 12884|Quincy Skinner Jr.|WR|GB
 12888|Dalen Cambre|WR|NYG
-12889|Beaux Collins|WR|ATL
 12897|Nate Carter|RB|KC
 12901|Patrick Herbert|TE|LAC
 12907|Quentin Skinner|WR|PHI
