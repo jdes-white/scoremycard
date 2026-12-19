@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-19T18:56:42.510Z",
-  "free_agent_count": 745,
+  "generated_at": "2026-12-19T23:37:18.302Z",
+  "free_agent_count": 746,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -475,7 +475,7 @@
       "name": "Brian Robinson Jr.",
       "position": "RB",
       "team": "ATL",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Brian Thomas Jr.",
@@ -883,7 +883,7 @@
       "name": "Cole Payton",
       "position": "QB",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Cole Turner",
@@ -1141,7 +1141,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "DeAndre Thompkins",
@@ -1231,7 +1231,7 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Dillon Bell",
@@ -1345,7 +1345,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Dylan Drummond",
@@ -1513,7 +1513,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Foster Moreau",
@@ -1663,7 +1663,7 @@
       "name": "Hayden Large",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Hayden Rucci",
@@ -1984,6 +1984,12 @@
       "injury_status": "IR"
     },
     {
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
+      "injury_status": null
+    },
+    {
       "name": "Jalen Brooks",
       "position": "WR",
       "team": "ARI",
@@ -1993,7 +1999,7 @@
       "name": "Jalen Cropper",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jalen Hurts",
@@ -2173,7 +2179,7 @@
       "name": "Jaydn Ott",
       "position": "RB",
       "team": "KC",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jaydon Blue",
@@ -3007,7 +3013,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Marcus Mariota",
@@ -3331,7 +3337,7 @@
       "name": "Nick Mullens",
       "position": "QB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Nick Muse",
@@ -3583,7 +3589,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Reggie Virgil",
@@ -4231,7 +4237,7 @@
       "name": "Tyler Loop",
       "position": "K",
       "team": "BAL",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Tyler Scott",
