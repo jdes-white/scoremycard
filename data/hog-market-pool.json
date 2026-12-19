@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-18T21:22:08.650Z",
-  "free_agent_count": 745,
+  "generated_at": "2026-12-19T02:52:06.241Z",
+  "free_agent_count": 747,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -907,13 +907,13 @@
       "name": "Colson Yankoff",
       "position": "TE",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Connor Heyward",
       "position": "RB",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Cooper Kupp",
@@ -1033,7 +1033,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Darnell Washington",
@@ -1621,7 +1621,7 @@
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Gregory Desrosiers",
@@ -2029,7 +2029,7 @@
       "name": "Jalen Nailor",
       "position": "WR",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jalen Reagor",
@@ -2347,7 +2347,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jonathon Brooks",
@@ -3160,6 +3160,12 @@
       "injury_status": null
     },
     {
+      "name": "Michael Badgley",
+      "position": "K",
+      "team": "PIT",
+      "injury_status": null
+    },
+    {
       "name": "Michael Bandy",
       "position": "WR",
       "team": "DEN",
@@ -3892,6 +3898,12 @@
       "injury_status": null
     },
     {
+      "name": "Tanner Brown",
+      "position": "K",
+      "team": "NO",
+      "injury_status": null
+    },
+    {
       "name": "Tanner Conner",
       "position": "TE",
       "team": "NE",
@@ -3943,7 +3955,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ted Hurst III",
@@ -4339,7 +4351,7 @@
       "name": "Will Kacmarek",
       "position": "TE",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Will Levis",
@@ -4381,7 +4393,7 @@
       "name": "Xavier Gipson",
       "position": "WR",
       "team": "NYG",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Xavier Guillory",
@@ -4471,7 +4483,7 @@
       "name": "Zonovan Knight",
       "position": "RB",
       "team": "ARI",
-      "injury_status": "Questionable"
+      "injury_status": null
     }
   ],
   "rosters": [
