@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-19T20:49:37.315Z",
-  "free_agent_count": 853,
+  "generated_at": "2026-12-19T23:41:52.401Z",
+  "free_agent_count": 854,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -493,7 +493,7 @@
       "name": "Brian Robinson Jr.",
       "position": "RB",
       "team": "ATL",
-      "injury_status": "IR"
+      "injury_status": null
     },
     {
       "name": "Brian Thomas Jr.",
@@ -1351,7 +1351,7 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Dillon Bell",
@@ -1495,7 +1495,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Dylan Drummond",
@@ -1675,7 +1675,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Fernando Mendoza",
@@ -1849,7 +1849,7 @@
       "name": "Hayden Large",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Hayden Rucci",
@@ -2185,6 +2185,12 @@
       "name": "Jakobi Meyers",
       "position": "WR",
       "team": "JAX",
+      "injury_status": null
+    },
+    {
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
       "injury_status": null
     },
     {
@@ -3403,7 +3409,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Marcus Mariota",
