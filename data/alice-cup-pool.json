@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-19T02:59:51.729Z",
+  "generated_at": "2026-12-19T08:57:14.783Z",
   "free_agent_count": 776,
   "free_agents": [
     {
@@ -3682,12 +3682,6 @@
       "injury_status": null
     },
     {
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "team": "CLE",
-      "injury_status": null
-    },
-    {
       "name": "Rasheen Ali",
       "position": "RB",
       "team": "BAL",
@@ -3733,6 +3727,12 @@
       "name": "Ricky White III",
       "position": "WR",
       "team": "SEA",
+      "injury_status": null
+    },
+    {
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "team": "PIT",
       "injury_status": null
     },
     {
@@ -5432,6 +5432,11 @@
           "team": "CLE"
         },
         {
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE"
+        },
+        {
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE"
@@ -5450,11 +5455,6 @@
           "name": "De'Zhaun Stribling",
           "position": "WR",
           "team": "SF"
-        },
-        {
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT"
         },
         {
           "name": "Breece Hall",
