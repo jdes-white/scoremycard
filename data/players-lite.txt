@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-19T22:15:58.335Z)
+# id|name|pos|team  (generated 2026-12-20T22:31:24.422Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -489,6 +489,7 @@
 11421|Ryan Miller|WR|NE
 11433|Nate Adkins|TE|DEN
 11435|Emanuel Wilson|RB|SEA
+11439|Jaleel McLaughlin|RB|LAC
 11474|Dylan Drummond|WR|ATL
 11506|Jalen Cropper|WR|NO
 11508|Princeton Fant|TE|DAL
@@ -733,7 +734,6 @@
 13074|Isaiah Neyor|WR|GB
 13075|Myles Price|WR|MIN
 13079|Jahdae Walker|WR|CHI
-13101|Gage Larvadain|WR|BAL
 13110|Zach Horton|TE|LAR
 13116|Tre Watson|TE|MIA
 13121|Ben Yurosek|TE|MIN
