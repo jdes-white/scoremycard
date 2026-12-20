@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-20T11:31:19.132Z",
+  "generated_at": "2026-12-20T16:43:47.462Z",
   "free_agent_count": 854,
   "free_agents": [
     {
@@ -37,7 +37,7 @@
       "name": "Adam Randall",
       "position": "RB",
       "team": "BAL",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Adam Trautman",
@@ -193,7 +193,7 @@
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Antwane Wells Jr.",
@@ -379,7 +379,7 @@
       "name": "Brady Cook",
       "position": "QB",
       "team": "MIA",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Brady Russell",
@@ -547,7 +547,7 @@
       "name": "Bryce Lance",
       "position": "WR",
       "team": "NO",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Bryce Oliver",
@@ -1291,7 +1291,7 @@
       "name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Derius Davis",
@@ -2923,7 +2923,7 @@
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kaytron Allen",
@@ -3655,7 +3655,7 @@
       "name": "Mitch Tinsley",
       "position": "WR",
       "team": "CIN",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Mitchell Evans",
@@ -4489,7 +4489,7 @@
       "name": "Taylen Green",
       "position": "QB",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Teagan Quitoriano",
