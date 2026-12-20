@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-19T23:41:52.401Z",
+  "generated_at": "2026-12-20T03:23:59.398Z",
   "free_agent_count": 854,
   "free_agents": [
     {
@@ -745,7 +745,7 @@
       "name": "Case Keenum",
       "position": "QB",
       "team": "CHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Casey Washington",
@@ -1345,7 +1345,7 @@
       "name": "DeVonta Smith",
       "position": "WR",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Devontez Walker",
@@ -1849,7 +1849,7 @@
       "name": "Hayden Large",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Hayden Rucci",
@@ -2539,7 +2539,7 @@
       "name": "Joe Milton",
       "position": "QB",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Joe Mixon",
@@ -4201,7 +4201,7 @@
       "name": "Salvon Ahmed",
       "position": "RB",
       "team": "CHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Sam Darnold",
@@ -4255,7 +4255,7 @@
       "name": "Saquon Barkley",
       "position": "RB",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Savion Williams",
@@ -4351,7 +4351,7 @@
       "name": "Skyler Bell",
       "position": "WR",
       "team": "BUF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Skyler Howard",
@@ -4993,7 +4993,7 @@
       "name": "Will Shipley",
       "position": "RB",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Woody Marks",
@@ -5053,7 +5053,7 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Zach Ertz",
