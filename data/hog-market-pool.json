@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-21T13:40:35.129Z",
+  "generated_at": "2026-12-21T22:17:04.200Z",
   "free_agent_count": 745,
   "free_agents": [
     {
@@ -2575,7 +2575,7 @@
       "name": "Kameron Johnson",
       "position": "WR",
       "team": "TB",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kansei Matsuzawa",
@@ -3490,7 +3490,7 @@
       "injury_status": null
     },
     {
-      "name": "Pierre Strong Jr.",
+      "name": "Pierre Strong",
       "position": "RB",
       "team": "PIT",
       "injury_status": null
@@ -4141,7 +4141,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Doubtful"
     },
     {
       "name": "Treyton Welch",
