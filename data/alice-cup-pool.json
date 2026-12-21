@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-21T00:01:15.110Z",
+  "generated_at": "2026-12-21T09:52:44.716Z",
   "free_agent_count": 774,
   "free_agents": [
     {
@@ -3157,7 +3157,7 @@
       "name": "Mason Rudolph",
       "position": "QB",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Mason Stokke",
