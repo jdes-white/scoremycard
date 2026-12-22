@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-22T13:22:54.222Z",
-  "free_agent_count": 854,
+  "generated_at": "2026-12-22T20:39:22.988Z",
+  "free_agent_count": 853,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -1114,6 +1114,12 @@
       "injury_status": "Out"
     },
     {
+      "name": "Darius Slayton",
+      "position": "WR",
+      "team": "MIN",
+      "injury_status": null
+    },
+    {
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
@@ -1627,12 +1633,6 @@
       "name": "Eric Ebron",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
-    },
-    {
-      "name": "Eric Gray",
-      "position": "RB",
-      "team": "IND",
       "injury_status": null
     },
     {
@@ -2569,12 +2569,6 @@
       "name": "John Bates",
       "position": "TE",
       "team": "WAS",
-      "injury_status": null
-    },
-    {
-      "name": "John FitzPatrick",
-      "position": "TE",
-      "team": "KC",
       "injury_status": null
     },
     {
@@ -4051,7 +4045,7 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "injury_status": null
+      "injury_status": "NA"
     },
     {
       "name": "Ray Davis",
