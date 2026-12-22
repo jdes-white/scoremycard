@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-21T22:20:38.935Z",
-  "free_agent_count": 853,
+  "generated_at": "2026-12-22T05:17:53.308Z",
+  "free_agent_count": 854,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -676,6 +676,12 @@
       "injury_status": "Out"
     },
     {
+      "name": "Cameron Dorner",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": null
+    },
+    {
       "name": "Cameron Latu",
       "position": "TE",
       "team": "NE",
@@ -1279,7 +1285,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Demond Claiborne",
@@ -1555,7 +1561,7 @@
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Elic Ayomanor",
@@ -1717,7 +1723,7 @@
       "name": "Garrett Nussmeier",
       "position": "QB",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Garrett Scantling",
@@ -4057,7 +4063,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Reggie Virgil",
@@ -4429,7 +4435,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tanner Arkin",
@@ -4615,7 +4621,7 @@
       "name": "Tommy DeVito",
       "position": "QB",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tommy Stevens",
@@ -5017,7 +5023,7 @@
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Xavier Legette",
