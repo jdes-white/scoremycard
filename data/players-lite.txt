@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-22T01:34:13.007Z)
+# id|name|pos|team  (generated 2026-12-22T23:52:49.309Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -177,6 +177,7 @@
 6130|Devin Singletary|RB|NYG
 6136|Jarrett Stidham|QB|DEN
 6147|Clayton Thorson|QB|NYG
+6149|Darius Slayton|WR|MIN
 6154|David Sills V|WR|TB
 6167|Jordan Scarlett|RB|MIA
 6175|Kerrith Whyte|RB|GB
@@ -373,7 +374,6 @@
 8423|Brittain Brown|RB|CHI
 8484|Ko Kieft|TE|TB
 8489|Drew Ogletree|TE|IND
-8500|John FitzPatrick|TE|KC
 8523|Nick Muse|TE|ATL
 8527|Dareke Young|WR|LV
 8583|Stone Smartt|TE|NO
@@ -436,7 +436,6 @@
 10220|Will Mallory|TE|IND
 10221|Ronnie Bell|WR|ARI
 10222|Jayden Reed|WR|GB
-10223|Eric Gray|RB|IND
 10224|Brayden Willis|TE|SF
 10225|Jonathan Mingo|WR|DAL
 10226|Andrei Iosivas|WR|CIN
