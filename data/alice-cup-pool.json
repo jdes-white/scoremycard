@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-22T09:40:30.731Z",
-  "free_agent_count": 776,
+  "generated_at": "2026-12-22T18:28:22.236Z",
+  "free_agent_count": 775,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -1036,6 +1036,12 @@
       "injury_status": "Out"
     },
     {
+      "name": "Darius Slayton",
+      "position": "WR",
+      "team": "MIN",
+      "injury_status": null
+    },
+    {
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
@@ -1495,12 +1501,6 @@
       "name": "Eric Ebron",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
-    },
-    {
-      "name": "Eric Gray",
-      "position": "RB",
-      "team": "IND",
       "injury_status": null
     },
     {
@@ -2371,12 +2371,6 @@
       "name": "John Bates",
       "position": "TE",
       "team": "WAS",
-      "injury_status": null
-    },
-    {
-      "name": "John FitzPatrick",
-      "position": "TE",
-      "team": "KC",
       "injury_status": null
     },
     {
@@ -3697,7 +3691,7 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "injury_status": null
+      "injury_status": "NA"
     },
     {
       "name": "Ray Davis",
