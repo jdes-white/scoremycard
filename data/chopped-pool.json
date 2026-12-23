@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-22T20:39:22.988Z",
-  "free_agent_count": 853,
+  "generated_at": "2026-12-23T00:57:55.446Z",
+  "free_agent_count": 854,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -25,7 +25,7 @@
       "name": "Aaron Jones Sr.",
       "position": "RB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Adam Prentice",
@@ -193,7 +193,7 @@
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Antwane Wells Jr.",
@@ -403,7 +403,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Brandon Allen",
@@ -883,7 +883,7 @@
       "name": "Christian Watson",
       "position": "WR",
       "team": "GB",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "CJ Daniels",
@@ -937,7 +937,7 @@
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Colby Parkinson",
@@ -1705,6 +1705,12 @@
       "name": "Franko House",
       "position": "TE",
       "team": "CHI",
+      "injury_status": null
+    },
+    {
+      "name": "Gage Larvadain",
+      "position": "WR",
+      "team": "BAL",
       "injury_status": null
     },
     {
@@ -4237,7 +4243,7 @@
       "name": "Samaje Perine",
       "position": "RB",
       "team": "CIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Samori Toure",
@@ -4369,7 +4375,7 @@
       "name": "Stefon Diggs",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Stephen Carlson",
@@ -4405,7 +4411,7 @@
       "name": "T.J. Hockenson",
       "position": "TE",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tahj Brooks",
@@ -4489,7 +4495,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Ted Hurst III",
