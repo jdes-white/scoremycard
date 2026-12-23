@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-22T23:52:49.309Z)
+# id|name|pos|team  (generated 2026-12-23T23:44:56.425Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -36,7 +36,6 @@
 2471|Michael Burton|FB|CLE
 2505|Darren Waller|TE|CAR
 2747|Jason Myers|K|SEA
-2750|DeAndre Carter|WR|DET
 2944|Matt LaCosse|TE|NE
 3048|Chris Manhertz|TE|NYG
 3050|Myles White|WR|NYJ
@@ -97,6 +96,7 @@
 4454|Kendrick Bourne|WR|ARI
 4464|Nick Mullens|QB|SEA
 4490|Wyatt Houston|TE|CAR
+4574|Cooper Rush|QB|PIT
 4602|Robert Tonyan|TE|PIT
 4663|Austin Ekeler|RB|WAS
 4683|Aaron Bailey|QB|BAL
@@ -125,7 +125,6 @@
 5012|Mark Andrews|TE|BAL
 5022|Dallas Goedert|TE|PHI
 5045|Courtland Sutton|WR|DEN
-5086|Marquez Valdes-Scantling|WR|DAL
 5095|Daniel Carlson|K|MIA
 5113|Cedrick Wilson Jr.|WR|DET
 5119|Jason Sanders|K|NYJ
@@ -357,7 +356,6 @@
 8210|Chig Okonkwo|TE|WAS
 8214|Cole Turner|TE|MIA
 8219|Jelani Woods|TE|NYJ
-8220|Sincere McCormick|RB|SF
 8223|Velus Jones Jr.|WR|SEA
 8225|Daniel Bellinger|TE|TEN
 8227|Teagan Quitoriano|TE|ARI
@@ -374,6 +372,7 @@
 8423|Brittain Brown|RB|CHI
 8484|Ko Kieft|TE|TB
 8489|Drew Ogletree|TE|IND
+8500|John FitzPatrick|TE|KC
 8523|Nick Muse|TE|ATL
 8527|Dareke Young|WR|LV
 8583|Stone Smartt|TE|NO
@@ -579,10 +578,9 @@
 11931|Austin Reed|QB|BAL
 11942|Colson Yankoff|TE|WAS
 11959|Bryce Oliver|WR|HOU
-11964|Dayton Wade|WR|MIN
 11994|Kameron Johnson|WR|TB
 12036|Ian Wheeler|RB|LAC
-12045|Jack Westover|TE|WAS
+12045|Jack Westover|TE|NE
 12048|George Holani|RB|SEA
 12062|Cam Grandy|TE|CIN
 12079|Treyton Welch|TE|NO
@@ -698,7 +696,6 @@
 12797|Ahmani Marshall|RB|CAR
 12803|Luke Grimm|WR|LAC
 12817|Jake Briningstool|TE|KC
-12826|Ulysses Bentley IV|RB|CLE
 12829|Coleman Owen|WR|GB
 12848|Josh Kelly|WR|HOU
 12851|Rivaldo Fairweather|TE|CHI
@@ -734,6 +731,7 @@
 13074|Isaiah Neyor|WR|GB
 13075|Myles Price|WR|MIN
 13079|Jahdae Walker|WR|CHI
+13101|Gage Larvadain|WR|BAL
 13110|Zach Horton|TE|LAR
 13116|Tre Watson|TE|MIA
 13121|Ben Yurosek|TE|MIN
@@ -767,7 +765,7 @@
 13287|Jeremiyah Love|RB|ARI
 13288|Nicholas Singleton|RB|TEN
 13289|Drew Allar|QB|PIT
-13292|Lake McRee|TE|PIT
+13292|Lake McRee|TE|ARI
 13293|Ja'Kobi Lane|WR|BAL
 13294|Makai Lemon|WR|PHI
 13295|Behren Morton|QB|NE
@@ -843,6 +841,7 @@
 13425|Jalon Daniels|QB|TB
 13428|Joey Aguilar|QB|ARI
 13429|Seydou Traore|TE|MIA
+13430|RJ Maryland|TE|PIT
 13431|Miles Kitselman|TE|DET
 13432|Khalil Dinkins|TE|SF
 13433|Riley Nowakowski|RB|PIT
@@ -904,6 +903,7 @@
 13981|Kolbe Katsis|WR|DEN
 14020|Dean Patterson IV|WR|TB
 14026|DJ Herman|RB|MIA
+14041|Anderson Castle|RB|TB
 14071|Grant Finley|FB|NYG
 ARI|Arizona Cardinals|DEF|ARI
 ATL|Atlanta Falcons|DEF|ATL
