@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-23T09:29:31.925Z",
-  "free_agent_count": 854,
+  "generated_at": "2026-12-23T18:35:38.102Z",
+  "free_agent_count": 851,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -133,6 +133,12 @@
       "name": "Ameer Abdullah",
       "position": "RB",
       "team": "JAX",
+      "injury_status": null
+    },
+    {
+      "name": "Anderson Castle",
+      "position": "RB",
+      "team": "TB",
       "injury_status": null
     },
     {
@@ -577,7 +583,7 @@
       "name": "Bucky Irving",
       "position": "RB",
       "team": "TB",
-      "injury_status": "Questionable"
+      "injury_status": "Doubtful"
     },
     {
       "name": "C.J. Stroud",
@@ -1210,12 +1216,6 @@
       "injury_status": null
     },
     {
-      "name": "Dayton Wade",
-      "position": "WR",
-      "team": "MIN",
-      "injury_status": null
-    },
-    {
       "name": "De'Von Achane",
       "position": "RB",
       "team": "MIA",
@@ -1244,12 +1244,6 @@
       "position": "WR",
       "team": "TB",
       "injury_status": null
-    },
-    {
-      "name": "DeAndre Carter",
-      "position": "WR",
-      "team": "DET",
-      "injury_status": "Questionable"
     },
     {
       "name": "DeAndre Thompkins",
@@ -2173,7 +2167,7 @@
       "name": "Jake Ferguson",
       "position": "TE",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": "IR"
     },
     {
       "name": "Jake Haener",
@@ -2911,7 +2905,7 @@
       "name": "Kameron Johnson",
       "position": "WR",
       "team": "TB",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "KaVontae Turpin",
@@ -3434,12 +3428,6 @@
       "position": "TE",
       "team": "HOU",
       "injury_status": "Questionable"
-    },
-    {
-      "name": "Marquez Valdes-Scantling",
-      "position": "WR",
-      "team": "DAL",
-      "injury_status": null
     },
     {
       "name": "Marshall Lang",
@@ -4063,7 +4051,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": "Doubtful"
     },
     {
       "name": "Reggie Virgil",
@@ -4117,6 +4105,12 @@
       "name": "RJ Harvey",
       "position": "RB",
       "team": "DEN",
+      "injury_status": null
+    },
+    {
+      "name": "RJ Maryland",
+      "position": "TE",
+      "team": "PIT",
       "injury_status": null
     },
     {
@@ -4327,12 +4321,6 @@
       "name": "Simi Fehoko",
       "position": "WR",
       "team": "ARI",
-      "injury_status": null
-    },
-    {
-      "name": "Sincere McCormick",
-      "position": "RB",
-      "team": "SF",
       "injury_status": null
     },
     {
@@ -4909,12 +4897,6 @@
       "name": "Tyson Bagent",
       "position": "QB",
       "team": "CHI",
-      "injury_status": null
-    },
-    {
-      "name": "Ulysses Bentley IV",
-      "position": "RB",
-      "team": "CLE",
       "injury_status": null
     },
     {
