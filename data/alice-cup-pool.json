@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-22T18:28:22.236Z",
-  "free_agent_count": 775,
+  "generated_at": "2026-12-23T00:52:21.231Z",
+  "free_agent_count": 776,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -187,7 +187,7 @@
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Antwane Wells Jr.",
@@ -391,7 +391,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Brandon Allen",
@@ -871,7 +871,7 @@
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Colby Parkinson",
@@ -1573,6 +1573,12 @@
       "name": "Franko House",
       "position": "TE",
       "team": "CHI",
+      "injury_status": null
+    },
+    {
+      "name": "Gage Larvadain",
+      "position": "WR",
+      "team": "BAL",
       "injury_status": null
     },
     {
@@ -4087,7 +4093,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Ted Hurst III",
