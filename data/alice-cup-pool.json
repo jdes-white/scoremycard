@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-24T09:37:15.435Z",
+  "generated_at": "2026-12-24T18:01:48.480Z",
   "free_agent_count": 775,
   "free_agents": [
     {
@@ -2113,7 +2113,7 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": "Doubtful"
     },
     {
       "name": "Jalen Richard",
@@ -4315,7 +4315,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Treyton Welch",
