@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-24T00:59:46.750Z",
+  "generated_at": "2026-12-24T09:37:15.435Z",
   "free_agent_count": 775,
   "free_agents": [
     {
@@ -472,6 +472,12 @@
       "injury_status": null
     },
     {
+      "name": "Brenton Strange",
+      "position": "TE",
+      "team": "JAX",
+      "injury_status": null
+    },
+    {
       "name": "Brett Rypien",
       "position": "QB",
       "team": "LV",
@@ -589,6 +595,12 @@
       "name": "Caden Prieskorn",
       "position": "TE",
       "team": "CIN",
+      "injury_status": null
+    },
+    {
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
       "injury_status": null
     },
     {
@@ -1453,12 +1465,6 @@
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "injury_status": null
-    },
-    {
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "team": "TEN",
       "injury_status": null
     },
     {
@@ -2617,12 +2623,6 @@
       "name": "K.J. Osborn",
       "position": "WR",
       "team": "TEN",
-      "injury_status": null
-    },
-    {
-      "name": "Ka'imi Fairbairn",
-      "position": "K",
-      "team": "HOU",
       "injury_status": null
     },
     {
@@ -4681,6 +4681,11 @@
           "team": "DAL"
         },
         {
+          "name": "Ka'imi Fairbairn",
+          "position": "K",
+          "team": "HOU"
+        },
+        {
           "name": "Justice Hill",
           "position": "RB",
           "team": "BAL"
@@ -4709,11 +4714,6 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR"
-        },
-        {
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX"
         },
         {
           "name": "Zay Flowers",
@@ -4984,14 +4984,14 @@
           "team": "MIA"
         },
         {
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN"
+        },
+        {
           "name": "Jordyn Tyson",
           "position": "WR",
           "team": "NO"
-        },
-        {
-          "name": "Caleb Douglas",
-          "position": "WR",
-          "team": "MIA"
         },
         {
           "name": "DJ Moore",
