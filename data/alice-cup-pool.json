@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-23T18:22:41.448Z",
-  "free_agent_count": 773,
+  "generated_at": "2026-12-24T00:59:46.750Z",
+  "free_agent_count": 775,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -175,7 +175,7 @@
       "name": "Anthony Gould",
       "position": "WR",
       "team": "IND",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Anthony Smith",
@@ -631,7 +631,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Cameron Dicker",
@@ -697,7 +697,7 @@
       "name": "Carson Wentz",
       "position": "QB",
       "team": "MIN",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Carter Bradley",
@@ -829,7 +829,7 @@
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Christian Kirk",
@@ -937,6 +937,12 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
+      "injury_status": null
+    },
+    {
+      "name": "Cooper Rush",
+      "position": "QB",
+      "team": "PIT",
       "injury_status": null
     },
     {
@@ -1051,7 +1057,7 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Darius Slayton",
@@ -1105,7 +1111,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "David Sills V",
@@ -1201,7 +1207,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Demond Claiborne",
@@ -1357,7 +1363,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Drew Sample",
@@ -1447,7 +1453,7 @@
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Elic Ayomanor",
@@ -1495,6 +1501,12 @@
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
       "team": "SEA",
+      "injury_status": null
+    },
+    {
+      "name": "Emmett Johnson",
+      "position": "RB",
+      "team": "KC",
       "injury_status": null
     },
     {
@@ -1672,6 +1684,12 @@
       "injury_status": null
     },
     {
+      "name": "Gunnar Helm",
+      "position": "TE",
+      "team": "TEN",
+      "injury_status": null
+    },
+    {
       "name": "Gunner Olszewski",
       "position": "WR",
       "team": "NYG",
@@ -1765,7 +1783,7 @@
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Isaac Guerendo",
@@ -1897,7 +1915,7 @@
       "name": "Jack Bech",
       "position": "WR",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jack Doyle",
@@ -1926,7 +1944,7 @@
     {
       "name": "Jack Westover",
       "position": "TE",
-      "team": "WAS",
+      "team": "NE",
       "injury_status": null
     },
     {
@@ -2275,7 +2293,7 @@
       "name": "Jeremy Ruckert",
       "position": "TE",
       "team": "NYJ",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jerome Ford",
@@ -2329,7 +2347,7 @@
       "name": "Joe Milton",
       "position": "QB",
       "team": "PHI",
-      "injury_status": "Doubtful"
+      "injury_status": "IR"
     },
     {
       "name": "Joe Mixon",
@@ -2365,6 +2383,12 @@
       "name": "John Bates",
       "position": "TE",
       "team": "WAS",
+      "injury_status": null
+    },
+    {
+      "name": "John FitzPatrick",
+      "position": "TE",
+      "team": "KC",
       "injury_status": null
     },
     {
@@ -2467,7 +2491,7 @@
       "name": "Josh Cuevas",
       "position": "TE",
       "team": "BAL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Josh Johnson",
@@ -2572,12 +2596,6 @@
       "injury_status": null
     },
     {
-      "name": "Justin Herbert",
-      "position": "QB",
-      "team": "LAC",
-      "injury_status": null
-    },
-    {
       "name": "Justin Joly",
       "position": "TE",
       "team": "MIA",
@@ -2593,12 +2611,6 @@
       "name": "Justin Watson",
       "position": "WR",
       "team": "KC",
-      "injury_status": null
-    },
-    {
-      "name": "Juwan Johnson",
-      "position": "TE",
-      "team": "NO",
       "injury_status": null
     },
     {
@@ -2809,7 +2821,7 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "injury_status": "Doubtful"
+      "injury_status": "Questionable"
     },
     {
       "name": "KJ Hill",
@@ -2863,7 +2875,7 @@
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Kyle Trask",
@@ -2904,7 +2916,7 @@
     {
       "name": "Lake McRee",
       "position": "TE",
-      "team": "PIT",
+      "team": "ARI",
       "injury_status": null
     },
     {
@@ -3049,7 +3061,7 @@
       "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Malachi Fields",
@@ -3115,7 +3127,7 @@
       "name": "Marlin Klein",
       "position": "TE",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Marshall Lang",
@@ -3265,7 +3277,7 @@
       "name": "Michael Mayer",
       "position": "TE",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Michael Penix Jr.",
@@ -3505,7 +3517,7 @@
       "name": "Olamide Zaccheaus",
       "position": "WR",
       "team": "ATL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Omari Evans",
@@ -3535,7 +3547,7 @@
       "name": "Pat Freiermuth",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Patrick Gurd",
@@ -3649,7 +3661,7 @@
       "name": "Quinn Ewers",
       "position": "QB",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Quintin Morris",
@@ -4201,7 +4213,7 @@
       "name": "Tommy DeVito",
       "position": "QB",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tommy Stevens",
@@ -4225,7 +4237,7 @@
       "name": "Travis Hunter",
       "position": "DB",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Travis Vokolek",
@@ -4525,7 +4537,7 @@
       "name": "Will Shipley",
       "position": "RB",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Wyatt Houston",
@@ -5255,19 +5267,9 @@
           "team": "MIN"
         },
         {
-          "name": "Gunnar Helm",
-          "position": "TE",
-          "team": "TEN"
-        },
-        {
           "name": "Omarion Hampton",
           "position": "RB",
           "team": "LAC"
-        },
-        {
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "team": "KC"
         },
         {
           "name": "Jonah Coleman",
@@ -5285,9 +5287,19 @@
           "team": "NYJ"
         },
         {
+          "name": "Justin Herbert",
+          "position": "QB",
+          "team": "LAC"
+        },
+        {
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN"
+        },
+        {
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "team": "NO"
         },
         {
           "name": "Kenneth Walker III",
