@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-24T00:58:46.840Z",
+  "generated_at": "2026-12-24T09:34:34.924Z",
   "free_agent_count": 746,
   "free_agents": [
     {
@@ -262,12 +262,6 @@
       "injury_status": null
     },
     {
-      "name": "Baltimore Ravens",
-      "position": "DEF",
-      "team": "BAL",
-      "injury_status": null
-    },
-    {
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
@@ -451,12 +445,6 @@
       "name": "Brennan Presley",
       "position": "WR",
       "team": "LAR",
-      "injury_status": null
-    },
-    {
-      "name": "Brenton Strange",
-      "position": "TE",
-      "team": "JAX",
       "injury_status": null
     },
     {
@@ -655,12 +643,6 @@
       "name": "Carsen Ryan",
       "position": "TE",
       "team": "CLE",
-      "injury_status": null
-    },
-    {
-      "name": "Carson Beck",
-      "position": "QB",
-      "team": "ARI",
       "injury_status": null
     },
     {
@@ -1336,6 +1318,12 @@
       "injury_status": null
     },
     {
+      "name": "Drew Stevens",
+      "position": "K",
+      "team": "WAS",
+      "injury_status": "IR"
+    },
+    {
       "name": "Duplicate Player",
       "position": "WR",
       "team": "CHI",
@@ -1960,6 +1948,12 @@
       "injury_status": null
     },
     {
+      "name": "Jake Ferguson",
+      "position": "TE",
+      "team": "DAL",
+      "injury_status": "IR"
+    },
+    {
       "name": "Jake Haener",
       "position": "QB",
       "team": "NYG",
@@ -2270,6 +2264,12 @@
       "position": "WR",
       "team": "KC",
       "injury_status": "NA"
+    },
+    {
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
+      "injury_status": "IR"
     },
     {
       "name": "Joe Mixon",
@@ -2794,6 +2794,12 @@
       "injury_status": null
     },
     {
+      "name": "Kyler Murray",
+      "position": "QB",
+      "team": "MIN",
+      "injury_status": null
+    },
+    {
       "name": "Kyrese Rowan",
       "position": "WR",
       "team": "NO",
@@ -2875,12 +2881,6 @@
       "name": "Lil'Jordan Humphrey",
       "position": "WR",
       "team": "DEN",
-      "injury_status": null
-    },
-    {
-      "name": "Los Angeles Chargers",
-      "position": "DEF",
-      "team": "LAC",
       "injury_status": null
     },
     {
@@ -3004,12 +3004,6 @@
       "injury_status": "IR"
     },
     {
-      "name": "Malik Willis",
-      "position": "QB",
-      "team": "MIA",
-      "injury_status": null
-    },
-    {
       "name": "Marcus Mariota",
       "position": "QB",
       "team": "WAS",
@@ -3058,6 +3052,12 @@
       "injury_status": null
     },
     {
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "team": "PIT",
+      "injury_status": "Out"
+    },
+    {
       "name": "Mason Stokke",
       "position": "FB",
       "team": "CAR",
@@ -3074,12 +3074,6 @@
       "position": "WR",
       "team": "NO",
       "injury_status": "PUP"
-    },
-    {
-      "name": "Matt Gay",
-      "position": "K",
-      "team": "LV",
-      "injury_status": null
     },
     {
       "name": "Matt Hibner",
@@ -3598,12 +3592,6 @@
       "injury_status": null
     },
     {
-      "name": "Rico Dowdle",
-      "position": "RB",
-      "team": "PIT",
-      "injury_status": null
-    },
-    {
       "name": "Riley Leonard",
       "position": "QB",
       "team": "IND",
@@ -3740,6 +3728,12 @@
       "position": "WR",
       "team": "IND",
       "injury_status": null
+    },
+    {
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "team": "PHI",
+      "injury_status": "IR"
     },
     {
       "name": "Savion Williams",
@@ -4144,6 +4138,12 @@
       "injury_status": "IR"
     },
     {
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
+      "injury_status": null
+    },
+    {
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
@@ -4318,6 +4318,12 @@
       "injury_status": "IR"
     },
     {
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "team": "WAS",
+      "injury_status": null
+    },
+    {
       "name": "Wendell Smallwood",
       "position": "RB",
       "team": "WAS",
@@ -4333,12 +4339,6 @@
       "name": "Wil Lutz",
       "position": "K",
       "team": "DEN",
-      "injury_status": null
-    },
-    {
-      "name": "Will Howard",
-      "position": "QB",
-      "team": "PIT",
       "injury_status": null
     },
     {
@@ -4937,11 +4937,6 @@
           "team": "DAL"
         },
         {
-          "name": "Joe Milton",
-          "position": "QB",
-          "team": "PHI"
-        },
-        {
           "name": "Jayden Daniels",
           "position": "QB",
           "team": "WAS"
@@ -4962,14 +4957,14 @@
           "team": "NYG"
         },
         {
+          "name": "Will Howard",
+          "position": "QB",
+          "team": "PIT"
+        },
+        {
           "name": "Eli Raridon",
           "position": "TE",
           "team": "NE"
-        },
-        {
-          "name": "Trey Smack",
-          "position": "K",
-          "team": "GB"
         },
         {
           "name": "Davante Adams",
@@ -5005,6 +5000,11 @@
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND"
+        },
+        {
+          "name": "Los Angeles Chargers",
+          "position": "DEF",
+          "team": "LAC"
         },
         {
           "name": "San Francisco 49ers",
@@ -5059,11 +5059,6 @@
           "team": "CIN"
         },
         {
-          "name": "Jake Ferguson",
-          "position": "TE",
-          "team": "DAL"
-        },
-        {
           "name": "George Pickens",
           "position": "WR",
           "team": "DAL"
@@ -5082,6 +5077,11 @@
           "name": "Brian Robinson Jr.",
           "position": "RB",
           "team": "ATL"
+        },
+        {
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX"
         },
         {
           "name": "Josh Downs",
@@ -5146,11 +5146,6 @@
           "team": "DAL"
         },
         {
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "team": "PHI"
-        },
-        {
           "name": "T.J. Hockenson",
           "position": "TE",
           "team": "MIN"
@@ -5159,6 +5154,11 @@
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN"
+        },
+        {
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT"
         },
         {
           "name": "Romeo Doubs",
@@ -5208,6 +5208,11 @@
           "team": "IND"
         },
         {
+          "name": "Carson Beck",
+          "position": "QB",
+          "team": "ARI"
+        },
+        {
           "name": "Chris Boswell",
           "position": "K",
           "team": "PIT"
@@ -5216,11 +5221,6 @@
           "name": "Kalif Raymond",
           "position": "WR",
           "team": "CHI"
-        },
-        {
-          "name": "Mason Rudolph",
-          "position": "QB",
-          "team": "PIT"
         },
         {
           "name": "DK Metcalf",
@@ -5320,11 +5320,6 @@
           "team": "JAX"
         },
         {
-          "name": "Drew Stevens",
-          "position": "K",
-          "team": "WAS"
-        },
-        {
           "name": "Darren Waller",
           "position": "TE",
           "team": "CAR"
@@ -5338,6 +5333,11 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB"
+        },
+        {
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV"
         },
         {
           "name": "Javonte Williams",
@@ -5360,9 +5360,9 @@
           "team": "NYJ"
         },
         {
-          "name": "Washington Commanders",
+          "name": "Baltimore Ravens",
           "position": "DEF",
-          "team": "WAS"
+          "team": "BAL"
         }
       ]
     },
@@ -5484,11 +5484,6 @@
           "team": "CIN"
         },
         {
-          "name": "Kyler Murray",
-          "position": "QB",
-          "team": "MIN"
-        },
-        {
           "name": "Justice Hill",
           "position": "RB",
           "team": "BAL"
@@ -5517,6 +5512,11 @@
           "name": "Khalil Shakir",
           "position": "WR",
           "team": "BUF"
+        },
+        {
+          "name": "Malik Willis",
+          "position": "QB",
+          "team": "MIA"
         },
         {
           "name": "Zay Flowers",
