@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-24T18:01:48.480Z",
-  "free_agent_count": 775,
+  "generated_at": "2026-12-25T00:57:10.190Z",
+  "free_agent_count": 776,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -175,7 +175,7 @@
       "name": "Anthony Gould",
       "position": "WR",
       "team": "IND",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Anthony Smith",
@@ -193,7 +193,7 @@
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Antwane Wells Jr.",
@@ -805,7 +805,7 @@
       "name": "Chris Boswell",
       "position": "K",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Chris Brazzell II",
@@ -829,7 +829,7 @@
       "name": "Chris Manhertz",
       "position": "TE",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Chris Moore",
@@ -841,7 +841,7 @@
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Christian Kirk",
@@ -1123,7 +1123,7 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "David Sills V",
@@ -1219,7 +1219,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Demond Claiborne",
@@ -1657,7 +1657,7 @@
       "name": "Grant Calcaterra",
       "position": "TE",
       "team": "PHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Grant Finley",
@@ -1711,12 +1711,6 @@
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
-      "injury_status": null
-    },
-    {
-      "name": "Harrison Wallace III",
-      "position": "WR",
-      "team": "ARI",
       "injury_status": null
     },
     {
@@ -2719,7 +2713,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kendall Milton",
@@ -3517,7 +3511,7 @@
       "name": "Olamide Zaccheaus",
       "position": "WR",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Omari Evans",
@@ -4027,7 +4021,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Tanner Arkin",
@@ -4480,6 +4474,12 @@
       "injury_status": "IR"
     },
     {
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "team": "WAS",
+      "injury_status": null
+    },
+    {
       "name": "Wendell Smallwood",
       "position": "RB",
       "team": "WAS",
@@ -4586,6 +4586,12 @@
       "position": "WR",
       "team": "KC",
       "injury_status": null
+    },
+    {
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "injury_status": "Out"
     },
     {
       "name": "Zach Ertz",
@@ -4892,6 +4898,11 @@
           "team": "CHI"
         },
         {
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI"
+        },
+        {
           "name": "Stefon Diggs",
           "position": "WR",
           "team": "WAS"
@@ -4937,19 +4948,9 @@
           "team": "TB"
         },
         {
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "team": "SEA"
-        },
-        {
           "name": "Cincinnati Bengals",
           "position": "DEF",
           "team": "CIN"
-        },
-        {
-          "name": "Washington Commanders",
-          "position": "DEF",
-          "team": "WAS"
         }
       ]
     },
