@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-25T00:57:10.190Z",
+  "generated_at": "2026-12-25T09:40:20.347Z",
   "free_agent_count": 776,
   "free_agents": [
     {
@@ -848,6 +848,12 @@
       "position": "WR",
       "team": "SF",
       "injury_status": "IR"
+    },
+    {
+      "name": "Cincinnati Bengals",
+      "position": "DEF",
+      "team": "CIN",
+      "injury_status": null
     },
     {
       "name": "CJ Daniels",
@@ -3406,12 +3412,6 @@
       "injury_status": null
     },
     {
-      "name": "New York Jets",
-      "position": "DEF",
-      "team": "NYJ",
-      "injury_status": null
-    },
-    {
       "name": "Nicholas Singleton",
       "position": "RB",
       "team": "TEN",
@@ -4948,9 +4948,9 @@
           "team": "TB"
         },
         {
-          "name": "Cincinnati Bengals",
+          "name": "New York Jets",
           "position": "DEF",
-          "team": "CIN"
+          "team": "NYJ"
         }
       ]
     },
