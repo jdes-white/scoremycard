@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-25T09:49:07.638Z",
+  "generated_at": "2026-12-25T18:14:45.717Z",
   "free_agent_count": 853,
   "free_agents": [
     {
@@ -757,7 +757,7 @@
       "name": "Case Keenum",
       "position": "QB",
       "team": "CHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Casey Washington",
@@ -2893,7 +2893,7 @@
       "name": "Kaleb Johnson",
       "position": "RB",
       "team": "GB",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kalel Mullings",
@@ -4207,7 +4207,7 @@
       "name": "Salvon Ahmed",
       "position": "RB",
       "team": "CHI",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Sam Darnold",
