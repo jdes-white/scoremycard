@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-25T03:38:10.766Z",
-  "free_agent_count": 746,
+  "generated_at": "2026-12-25T12:44:24.698Z",
+  "free_agent_count": 747,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -2408,6 +2408,12 @@
       "position": "TE",
       "team": "BAL",
       "injury_status": "Questionable"
+    },
+    {
+      "name": "Josh Downs",
+      "position": "WR",
+      "team": "KC",
+      "injury_status": null
     },
     {
       "name": "Josh Johnson",
@@ -5082,11 +5088,6 @@
           "name": "Brenton Strange",
           "position": "TE",
           "team": "JAX"
-        },
-        {
-          "name": "Josh Downs",
-          "position": "WR",
-          "team": "KC"
         },
         {
           "name": "Zach Charbonnet",
