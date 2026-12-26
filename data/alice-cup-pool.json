@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-26T00:44:02.046Z",
-  "free_agent_count": 777,
+  "generated_at": "2026-12-26T09:13:49.756Z",
+  "free_agent_count": 778,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -3943,6 +3943,12 @@
       "name": "Simi Fehoko",
       "position": "WR",
       "team": "ARI",
+      "injury_status": null
+    },
+    {
+      "name": "Sincere McCormick",
+      "position": "RB",
+      "team": "SEA",
       "injury_status": null
     },
     {
