@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-26T09:13:49.756Z",
+  "generated_at": "2026-12-26T17:05:47.317Z",
   "free_agent_count": 778,
   "free_agents": [
     {
@@ -415,12 +415,6 @@
       "name": "Brandon Allen",
       "position": "QB",
       "team": "NE",
-      "injury_status": null
-    },
-    {
-      "name": "Brandon Aubrey",
-      "position": "K",
-      "team": "DAL",
       "injury_status": null
     },
     {
@@ -1388,6 +1382,12 @@
       "position": "TE",
       "team": "CIN",
       "injury_status": null
+    },
+    {
+      "name": "Drew Stevens",
+      "position": "K",
+      "team": "WAS",
+      "injury_status": "IR"
     },
     {
       "name": "Duplicate Player",
@@ -5496,6 +5496,11 @@
       "owner": "likeballsnstuff",
       "players": [
         {
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL"
+        },
+        {
           "name": "Ladd McConkey",
           "position": "WR",
           "team": "LAC"
@@ -5504,11 +5509,6 @@
           "name": "Ashton Jeanty",
           "position": "RB",
           "team": "LV"
-        },
-        {
-          "name": "Drew Stevens",
-          "position": "K",
-          "team": "WAS"
         },
         {
           "name": "Travis Kelce",
