@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-26T00:42:52.063Z",
-  "free_agent_count": 747,
+  "generated_at": "2026-12-26T09:11:14.297Z",
+  "free_agent_count": 749,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -2626,6 +2626,12 @@
       "injury_status": null
     },
     {
+      "name": "Kedon Slovis",
+      "position": "QB",
+      "team": "ARI",
+      "injury_status": "Out"
+    },
+    {
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
@@ -3802,6 +3808,12 @@
       "injury_status": null
     },
     {
+      "name": "Sincere McCormick",
+      "position": "RB",
+      "team": "SEA",
+      "injury_status": null
+    },
+    {
       "name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
@@ -4854,11 +4866,6 @@
           "name": "Jalen Coker",
           "position": "WR",
           "team": "CAR"
-        },
-        {
-          "name": "Kedon Slovis",
-          "position": "QB",
-          "team": "ARI"
         },
         {
           "name": "Harold Fannin Jr.",
