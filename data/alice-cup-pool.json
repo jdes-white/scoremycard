@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-26T17:05:47.317Z",
+  "generated_at": "2026-12-26T21:12:14.548Z",
   "free_agent_count": 778,
   "free_agents": [
     {
@@ -637,7 +637,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Cameron Dicker",
@@ -799,7 +799,7 @@
       "name": "Chris Boswell",
       "position": "K",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Chris Brazzell II",
@@ -901,7 +901,7 @@
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Colby Parkinson",
@@ -3547,7 +3547,7 @@
       "name": "Pat Freiermuth",
       "position": "TE",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Patrick Gurd",
@@ -3919,7 +3919,7 @@
       "name": "Shane Buechele",
       "position": "QB",
       "team": "IND",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Shaq Roland",
@@ -4393,7 +4393,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "injury_status": "IR"
+      "injury_status": "Questionable"
     },
     {
       "name": "Tyler Huntley",
