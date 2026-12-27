@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-27T03:04:22.130Z",
-  "free_agent_count": 749,
+  "generated_at": "2026-12-27T12:14:57.302Z",
+  "free_agent_count": 748,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -31,6 +31,12 @@
       "name": "Adam Trautman",
       "position": "TE",
       "team": "DEN",
+      "injury_status": null
+    },
+    {
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "team": "NYJ",
       "injury_status": null
     },
     {
@@ -229,12 +235,6 @@
       "name": "Atlanta Falcons",
       "position": "DEF",
       "team": "ATL",
-      "injury_status": null
-    },
-    {
-      "name": "Audric Estime",
-      "position": "RB",
-      "team": "NO",
       "injury_status": null
     },
     {
@@ -1186,12 +1186,6 @@
       "injury_status": null
     },
     {
-      "name": "Detroit Lions",
-      "position": "DEF",
-      "team": "DET",
-      "injury_status": null
-    },
-    {
       "name": "Devaughn Vele",
       "position": "WR",
       "team": "NO",
@@ -1399,12 +1393,6 @@
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "injury_status": null
-    },
-    {
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "team": "TEN",
       "injury_status": null
     },
     {
@@ -2396,6 +2384,12 @@
       "position": "WR",
       "team": "LAR",
       "injury_status": "IR"
+    },
+    {
+      "name": "Jordyn Tyson",
+      "position": "WR",
+      "team": "NO",
+      "injury_status": null
     },
     {
       "name": "Joseph Manjack IV",
@@ -5037,6 +5031,11 @@
           "team": "NO"
         },
         {
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
+        },
+        {
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB"
@@ -5049,11 +5048,6 @@
         {
           "name": "Tyler Shough",
           "position": "QB",
-          "team": "NO"
-        },
-        {
-          "name": "Jordyn Tyson",
-          "position": "WR",
           "team": "NO"
         },
         {
@@ -5105,6 +5099,11 @@
           "name": "Buffalo Bills",
           "position": "DEF",
           "team": "BUF"
+        },
+        {
+          "name": "Detroit Lions",
+          "position": "DEF",
+          "team": "DET"
         }
       ]
     },
@@ -5124,14 +5123,14 @@
           "team": "NYJ"
         },
         {
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
-        },
-        {
           "name": "Cam Little",
           "position": "K",
           "team": "JAX"
+        },
+        {
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN"
         },
         {
           "name": "Quinshon Judkins",
