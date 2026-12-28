@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-28T00:22:14.122Z",
+  "generated_at": "2026-12-28T10:30:25.142Z",
   "free_agent_count": 748,
   "free_agents": [
     {
@@ -469,7 +469,7 @@
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Britain Covey",
@@ -2947,7 +2947,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Mac Jones",
