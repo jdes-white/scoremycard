@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-28T10:35:00.852Z",
-  "free_agent_count": 778,
+  "generated_at": "2026-12-28T21:47:22.193Z",
+  "free_agent_count": 779,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -907,7 +907,7 @@
       "name": "Colby Parkinson",
       "position": "TE",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Cole Kmet",
@@ -2224,6 +2224,12 @@
       "injury_status": null
     },
     {
+      "name": "Jauan Jennings",
+      "position": "WR",
+      "team": "WAS",
+      "injury_status": null
+    },
+    {
       "name": "Jawhar Jordan",
       "position": "RB",
       "team": "HOU",
@@ -3109,7 +3115,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Marcus Mariota",
