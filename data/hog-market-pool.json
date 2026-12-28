@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-28T10:30:25.142Z",
-  "free_agent_count": 748,
+  "generated_at": "2026-12-28T21:45:07.830Z",
+  "free_agent_count": 749,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -2125,6 +2125,12 @@
       "name": "Jason Myers",
       "position": "K",
       "team": "SEA",
+      "injury_status": null
+    },
+    {
+      "name": "Jauan Jennings",
+      "position": "WR",
+      "team": "WAS",
       "injury_status": null
     },
     {
