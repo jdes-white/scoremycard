@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-27T19:15:47.905Z",
+  "generated_at": "2026-12-28T00:22:14.122Z",
   "free_agent_count": 748,
   "free_agents": [
     {
@@ -1273,7 +1273,7 @@
       "name": "Dont'e Thornton Jr.",
       "position": "WR",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Dontae Fleming",
@@ -1531,7 +1531,7 @@
       "name": "Garrett Nussmeier",
       "position": "QB",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Garrett Scantling",
@@ -1621,7 +1621,7 @@
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Hassan Haskins",
@@ -1675,7 +1675,7 @@
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Ian Wheeler",
@@ -2761,7 +2761,7 @@
       "name": "Kurtis Rourke",
       "position": "QB",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kyle Allen",
@@ -3211,7 +3211,7 @@
       "name": "Mike Washington Jr.",
       "position": "RB",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Miles Kitselman",
@@ -4093,7 +4093,7 @@
       "name": "Travis Hunter",
       "position": "DB",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Travis Vokolek",
@@ -4237,7 +4237,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tyler Higbee",
