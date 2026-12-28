@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-27T19:17:15.181Z",
+  "generated_at": "2026-12-28T00:24:19.251Z",
   "free_agent_count": 778,
   "free_agents": [
     {
@@ -1339,7 +1339,7 @@
       "name": "Dont'e Thornton Jr.",
       "position": "WR",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Dontae Fleming",
@@ -1615,7 +1615,7 @@
       "name": "Garrett Nussmeier",
       "position": "QB",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Garrett Scantling",
@@ -1633,7 +1633,7 @@
       "name": "Geno Smith",
       "position": "QB",
       "team": "NYJ",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "George Holani",
@@ -1717,7 +1717,7 @@
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Hassan Haskins",
@@ -1771,7 +1771,7 @@
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Ian Wheeler",
@@ -2851,7 +2851,7 @@
       "name": "Kurtis Rourke",
       "position": "QB",
       "team": "SF",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Kyle Allen",
@@ -3325,7 +3325,7 @@
       "name": "Mike Washington Jr.",
       "position": "RB",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Miles Kitselman",
@@ -4243,7 +4243,7 @@
       "name": "Travis Hunter",
       "position": "DB",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Travis Vokolek",
@@ -4393,7 +4393,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tyler Huntley",
