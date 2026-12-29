@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-27T22:57:02.335Z)
+# id|name|pos|team  (generated 2026-12-29T02:30:03.210Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -230,6 +230,7 @@
 7039|Cody White|WR|MIN
 7042|Tyler Bass|K|BUF
 7048|Benny LeMay|RB|CLE
+7049|Jauan Jennings|WR|WAS
 7050|Josiah Deguara|TE|SF
 7066|K.J. Osborn|WR|TEN
 7075|Charlie Woerner|TE|ATL
@@ -292,6 +293,7 @@
 7891|Brock Wright|TE|DET
 7922|Riley Patterson|K|WAS
 7933|Alex Kessman|K|CAR
+7943|Zach Davidson|TE|BUF
 7946|Jack Stoll|TE|LAR
 8002|Shane Buechele|QB|IND
 8013|Tim Jones|WR|JAX
@@ -887,6 +889,7 @@
 13827|Tanner Arkin|TE|GB
 13830|Kyle Dixon|WR|NE
 13833|Dominic Zvada|K|NYG
+13850|Octavian Smith Jr.|WR|BAL
 13861|Daniel Sobkowicz|WR|HOU
 13870|Quentin Moore|TE|WAS
 13879|Jameson Geers|TE|MIA
