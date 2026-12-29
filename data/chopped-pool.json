@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-28T21:55:25.752Z",
-  "free_agent_count": 855,
+  "generated_at": "2026-12-29T05:43:03.306Z",
+  "free_agent_count": 857,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -1927,7 +1927,7 @@
       "name": "Isaac TeSlaa",
       "position": "WR",
       "team": "DET",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Isaac Whitney",
@@ -1975,7 +1975,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Israel Abanikanda",
@@ -1999,7 +1999,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "J.K. Dobbins",
@@ -3421,7 +3421,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Marcus Mariota",
@@ -3824,6 +3824,12 @@
       "position": "RB",
       "team": "HOU",
       "injury_status": "Out"
+    },
+    {
+      "name": "Octavian Smith Jr.",
+      "position": "WR",
+      "team": "BAL",
+      "injury_status": null
     },
     {
       "name": "Odell Beckham Jr.",
@@ -4255,7 +4261,7 @@
       "name": "Samaje Perine",
       "position": "RB",
       "team": "CIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Samori Toure",
@@ -4579,7 +4585,7 @@
       "name": "Thomas Fidone II",
       "position": "TE",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Thomas Gordon",
@@ -5060,6 +5066,12 @@
       "position": "RB",
       "team": "SEA",
       "injury_status": "Out"
+    },
+    {
+      "name": "Zach Davidson",
+      "position": "TE",
+      "team": "BUF",
+      "injury_status": null
     },
     {
       "name": "Zach Ertz",
