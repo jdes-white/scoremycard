@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-29T14:27:05.457Z",
-  "free_agent_count": 857,
+  "generated_at": "2026-12-29T21:41:46.651Z",
+  "free_agent_count": 854,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -700,12 +700,6 @@
       "injury_status": null
     },
     {
-      "name": "Carlos Washington Jr.",
-      "position": "RB",
-      "team": "MIA",
-      "injury_status": "Out"
-    },
-    {
       "name": "Carnell Tate",
       "position": "WR",
       "team": "TEN",
@@ -1165,7 +1159,7 @@
       "name": "David Martin-Robinson",
       "position": "TE",
       "team": "TEN",
-      "injury_status": null
+      "injury_status": "IR"
     },
     {
       "name": "David Montgomery",
@@ -1999,7 +1993,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "J.K. Dobbins",
@@ -2101,12 +2095,6 @@
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
-      "injury_status": null
-    },
-    {
-      "name": "Jacob De Jesus",
-      "position": "WR",
-      "team": "SEA",
       "injury_status": null
     },
     {
@@ -2854,12 +2842,6 @@
       "injury_status": null
     },
     {
-      "name": "Justin Joly",
-      "position": "TE",
-      "team": "MIA",
-      "injury_status": null
-    },
-    {
       "name": "Justin Watson",
       "position": "WR",
       "team": "KC",
@@ -3421,7 +3403,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Marcus Mariota",
@@ -5059,7 +5041,7 @@
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Zach Charbonnet",
