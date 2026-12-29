@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-28T21:47:22.193Z",
-  "free_agent_count": 779,
+  "generated_at": "2026-12-29T05:13:53.077Z",
+  "free_agent_count": 781,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -1327,7 +1327,7 @@
       "name": "Dominic Zvada",
       "position": "K",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Donnie Ernsberger",
@@ -1807,7 +1807,7 @@
       "name": "Isaac TeSlaa",
       "position": "WR",
       "team": "DET",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Isaac Whitney",
@@ -1867,7 +1867,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "J.K. Dobbins",
@@ -3115,7 +3115,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Marcus Mariota",
@@ -3512,6 +3512,12 @@
       "position": "RB",
       "team": "HOU",
       "injury_status": "Out"
+    },
+    {
+      "name": "Octavian Smith Jr.",
+      "position": "WR",
+      "team": "BAL",
+      "injury_status": null
     },
     {
       "name": "Odell Beckham Jr.",
@@ -4171,7 +4177,7 @@
       "name": "Thomas Fidone II",
       "position": "TE",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Thomas Gordon",
@@ -4610,6 +4616,12 @@
       "position": "RB",
       "team": "SEA",
       "injury_status": "Out"
+    },
+    {
+      "name": "Zach Davidson",
+      "position": "TE",
+      "team": "BUF",
+      "injury_status": null
     },
     {
       "name": "Zach Ertz",
