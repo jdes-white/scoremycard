@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-29T02:30:03.210Z)
+# id|name|pos|team  (generated 2026-12-30T00:47:35.495Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -460,13 +460,13 @@
 10983|Sean Clifford|QB|CIN
 11034|Jalen Brooks|WR|ARI
 11058|Blake Grupe|K|LAR
+11065|Adrian Martinez|QB|PHI
 11068|Mitch Tinsley|WR|CIN
 11082|Ben Sims|TE|SEA
 11113|Joel Wilson|TE|TEN
 11145|Tanner Brown|K|NO
 11157|Brycen Tremayne|WR|CAR
 11168|Xavier Smith|WR|LAR
-11186|Carlos Washington Jr.|RB|MIA
 11199|Emari Demercado|RB|HOU
 11201|Blake Whiteheart|TE|CLE
 11210|Malik Heath|WR|WAS
@@ -708,6 +708,7 @@
 12883|Joshua Simon|TE|CAR
 12884|Quincy Skinner Jr.|WR|GB
 12888|Dalen Cambre|WR|NYG
+12889|Beaux Collins|WR|PHI
 12897|Nate Carter|RB|KC
 12901|Patrick Herbert|TE|LAC
 12907|Quentin Skinner|WR|PHI
@@ -721,6 +722,7 @@
 12961|Ryan Fitzgerald|K|CAR
 12969|Lan Larison|RB|NE
 12971|Ke'Shawn Williams|WR|ARI
+12975|JJ Galbreath|TE|PIT
 12983|Brock Lampe|FB|BUF
 12984|CJ Dippre|TE|TB
 13010|Jordan Waters|RB|LAR
@@ -819,7 +821,7 @@
 13380|Brenen Thompson|WR|LAC
 13392|Jeff Caldwell|WR|KC
 13394|Josh Cameron|WR|JAX
-13400|Justin Joly|TE|MIA
+13400|Justin Joly|TE|TEN
 13401|Michael Trigg|TE|DAL
 13402|Skyler Bell|WR|BUF
 13403|Jam Miller|RB|ATL
@@ -894,7 +896,6 @@
 13870|Quentin Moore|TE|WAS
 13879|Jameson Geers|TE|MIA
 13890|Michael Briscoe|WR|MIN
-13904|Jacob De Jesus|WR|SEA
 13905|Omari Evans|WR|KC
 13913|Patrick Gurd|TE|LV
 13923|Joshua Pitsenberger|RB|HOU
