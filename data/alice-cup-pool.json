@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-30T13:21:43.583Z",
-  "free_agent_count": 783,
+  "generated_at": "2026-12-30T20:58:01.232Z",
+  "free_agent_count": 780,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -415,7 +415,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Brandon Allen",
@@ -673,6 +673,12 @@
       "name": "Cameron Ross",
       "position": "WR",
       "team": "KC",
+      "injury_status": null
+    },
+    {
+      "name": "Carlos Washington Jr.",
+      "position": "RB",
+      "team": "MIA",
       "injury_status": null
     },
     {
@@ -1792,12 +1798,6 @@
       "injury_status": "Questionable"
     },
     {
-      "name": "Ian Wheeler",
-      "position": "RB",
-      "team": "LAC",
-      "injury_status": null
-    },
-    {
       "name": "Indianapolis Colts",
       "position": "DEF",
       "team": "IND",
@@ -2320,12 +2320,6 @@
       "injury_status": null
     },
     {
-      "name": "Jerome Ford",
-      "position": "RB",
-      "team": "ARI",
-      "injury_status": null
-    },
-    {
       "name": "Jerry Jeudy",
       "position": "WR",
       "team": "CLE",
@@ -2449,7 +2443,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Jonathon Brooks",
@@ -3112,12 +3106,6 @@
       "injury_status": "IR"
     },
     {
-      "name": "Malik Heath",
-      "position": "WR",
-      "team": "WAS",
-      "injury_status": null
-    },
-    {
       "name": "Malik McClain",
       "position": "WR",
       "team": "NYJ",
@@ -3265,12 +3253,6 @@
       "name": "Micah Simon",
       "position": "WR",
       "team": "CAR",
-      "injury_status": null
-    },
-    {
-      "name": "Michael Badgley",
-      "position": "K",
-      "team": "PIT",
       "injury_status": null
     },
     {
@@ -3895,7 +3877,7 @@
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Samori Toure",
