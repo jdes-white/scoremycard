@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-29T21:41:46.651Z",
-  "free_agent_count": 854,
+  "generated_at": "2026-12-30T04:43:11.756Z",
+  "free_agent_count": 858,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -55,6 +55,12 @@
       "name": "Adrian Killins",
       "position": "RB",
       "team": "DEN",
+      "injury_status": null
+    },
+    {
+      "name": "Adrian Martinez",
+      "position": "QB",
+      "team": "PHI",
       "injury_status": null
     },
     {
@@ -283,6 +289,12 @@
       "name": "Bauer Sharp",
       "position": "TE",
       "team": "TB",
+      "injury_status": null
+    },
+    {
+      "name": "Beaux Collins",
+      "position": "WR",
+      "team": "PHI",
       "injury_status": null
     },
     {
@@ -865,7 +877,7 @@
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Christian Kirk",
@@ -2518,6 +2530,12 @@
       "injury_status": null
     },
     {
+      "name": "JJ Galbreath",
+      "position": "TE",
+      "team": "PIT",
+      "injury_status": null
+    },
+    {
       "name": "Joe Fagnano",
       "position": "QB",
       "team": "BAL",
@@ -2839,6 +2857,12 @@
       "name": "Justin Jefferson",
       "position": "WR",
       "team": "MIN",
+      "injury_status": null
+    },
+    {
+      "name": "Justin Joly",
+      "position": "TE",
+      "team": "TEN",
       "injury_status": null
     },
     {
@@ -3577,7 +3601,7 @@
       "name": "Michael Mayer",
       "position": "TE",
       "team": "LV",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Michael Penix Jr.",
@@ -4375,7 +4399,7 @@
       "name": "Stefon Diggs",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Stephen Carlson",
