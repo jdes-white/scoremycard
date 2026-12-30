@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-30T13:34:36.988Z",
-  "free_agent_count": 859,
+  "generated_at": "2026-12-30T21:00:33.927Z",
+  "free_agent_count": 857,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -421,7 +421,7 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Brandon Allen",
@@ -709,6 +709,12 @@
       "name": "Cameron Ross",
       "position": "WR",
       "team": "KC",
+      "injury_status": null
+    },
+    {
+      "name": "Carlos Washington Jr.",
+      "position": "RB",
+      "team": "MIA",
       "injury_status": null
     },
     {
@@ -1912,12 +1918,6 @@
       "injury_status": "Questionable"
     },
     {
-      "name": "Ian Wheeler",
-      "position": "RB",
-      "team": "LAC",
-      "injury_status": null
-    },
-    {
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
@@ -2506,12 +2506,6 @@
       "injury_status": null
     },
     {
-      "name": "Jerome Ford",
-      "position": "RB",
-      "team": "ARI",
-      "injury_status": null
-    },
-    {
       "name": "Jerry Jeudy",
       "position": "WR",
       "team": "CLE",
@@ -2635,7 +2629,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Jonathan Taylor",
@@ -3406,12 +3400,6 @@
       "injury_status": "IR"
     },
     {
-      "name": "Malik Heath",
-      "position": "WR",
-      "team": "WAS",
-      "injury_status": null
-    },
-    {
       "name": "Malik McClain",
       "position": "WR",
       "team": "NYJ",
@@ -4099,7 +4087,7 @@
       "name": "Rhamondre Stevenson",
       "position": "RB",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Ricky Pearsall",
@@ -4267,13 +4255,13 @@
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Samaje Perine",
       "position": "RB",
       "team": "CIN",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Samori Toure",
