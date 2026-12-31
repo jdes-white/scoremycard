@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-30T20:57:11.788Z",
-  "free_agent_count": 751,
+  "generated_at": "2026-12-31T01:27:20.374Z",
+  "free_agent_count": 752,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -271,7 +271,7 @@
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Doubtful"
+      "injury_status": "Questionable"
     },
     {
       "name": "Barrett Burns",
@@ -811,7 +811,7 @@
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Christian Kirk",
@@ -1051,7 +1051,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Darnell Washington",
@@ -1117,7 +1117,7 @@
       "name": "Dawson Knox",
       "position": "TE",
       "team": "BUF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Dax Raymond",
@@ -1171,7 +1171,7 @@
       "name": "DeeJay Dallas",
       "position": "RB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Deion Burks",
@@ -1885,6 +1885,12 @@
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
+      "injury_status": null
+    },
+    {
+      "name": "Jacob De Jesus",
+      "position": "WR",
+      "team": "SEA",
       "injury_status": null
     },
     {
@@ -3283,7 +3289,7 @@
       "name": "Nate Boerkircher",
       "position": "TE",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Nate Carter",
@@ -3661,7 +3667,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Roman Hemby",
@@ -3823,7 +3829,7 @@
       "name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Skylar Thompson",
@@ -3871,7 +3877,7 @@
       "name": "Stetson Bennett IV",
       "position": "QB",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Sus"
     },
     {
       "name": "Stone Smartt",
@@ -4249,7 +4255,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tyler Higbee",
