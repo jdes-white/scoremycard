@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-30T20:58:01.232Z",
-  "free_agent_count": 780,
+  "generated_at": "2026-12-31T01:29:28.182Z",
+  "free_agent_count": 781,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -241,7 +241,7 @@
       "name": "Audric Estime",
       "position": "RB",
       "team": "NO",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Austin Ekeler",
@@ -283,7 +283,7 @@
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Doubtful"
+      "injury_status": "Questionable"
     },
     {
       "name": "Barrett Burns",
@@ -811,7 +811,7 @@
       "name": "Chris Boswell",
       "position": "K",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Chris Brazzell II",
@@ -853,7 +853,7 @@
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Christian Kirk",
@@ -1099,7 +1099,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Darnell Washington",
@@ -1171,7 +1171,7 @@
       "name": "Dawson Knox",
       "position": "TE",
       "team": "BUF",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Dax Raymond",
@@ -1219,7 +1219,7 @@
       "name": "DeeJay Dallas",
       "position": "RB",
       "team": "MIN",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Deion Burks",
@@ -1987,6 +1987,12 @@
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
+      "injury_status": null
+    },
+    {
+      "name": "Jacob De Jesus",
+      "position": "WR",
+      "team": "SEA",
       "injury_status": null
     },
     {
@@ -2899,7 +2905,7 @@
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Kyle Trask",
@@ -3397,7 +3403,7 @@
       "name": "Nate Boerkircher",
       "position": "TE",
       "team": "JAX",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Nate Carter",
@@ -3787,7 +3793,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Roman Hemby",
@@ -4009,7 +4015,7 @@
       "name": "Stetson Bennett IV",
       "position": "QB",
       "team": "LAR",
-      "injury_status": null
+      "injury_status": "Sus"
     },
     {
       "name": "Stone Smartt",
@@ -4225,7 +4231,7 @@
       "name": "Tommy DeVito",
       "position": "QB",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tommy Stevens",
@@ -4399,7 +4405,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Tyler Huntley",
@@ -4423,7 +4429,7 @@
       "name": "Tyler Shough",
       "position": "QB",
       "team": "NO",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Tyquan Thornton",
