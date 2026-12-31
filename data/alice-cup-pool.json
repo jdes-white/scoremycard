@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-31T09:57:14.409Z",
-  "free_agent_count": 781,
+  "generated_at": "2026-12-31T19:13:20.545Z",
+  "free_agent_count": 778,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -415,18 +415,12 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Brandon Allen",
       "position": "QB",
       "team": "NE",
-      "injury_status": null
-    },
-    {
-      "name": "Brandon Johnson",
-      "position": "WR",
-      "team": "PIT",
       "injury_status": null
     },
     {
@@ -1536,7 +1530,7 @@
     {
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "injury_status": null
     },
     {
@@ -3340,12 +3334,6 @@
       "injury_status": null
     },
     {
-      "name": "Mitch Tinsley",
-      "position": "WR",
-      "team": "CIN",
-      "injury_status": null
-    },
-    {
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
@@ -4282,12 +4270,6 @@
       "injury_status": "Questionable"
     },
     {
-      "name": "Trebor Peña",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null
-    },
-    {
       "name": "Trent Sherfield",
       "position": "WR",
       "team": "BUF",
@@ -4333,7 +4315,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Treyton Welch",
@@ -4387,6 +4369,12 @@
       "name": "Tylan Wallace",
       "position": "WR",
       "team": "CLE",
+      "injury_status": null
+    },
+    {
+      "name": "Tyler Allgeier",
+      "position": "RB",
+      "team": "ARI",
       "injury_status": null
     },
     {
@@ -4609,12 +4597,6 @@
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "injury_status": "Questionable"
-    },
-    {
-      "name": "Zach Charbonnet",
-      "position": "RB",
-      "team": "SEA",
       "injury_status": "Questionable"
     },
     {
@@ -5266,9 +5248,9 @@
           "team": "CAR"
         },
         {
-          "name": "Tyler Allgeier",
+          "name": "Zach Charbonnet",
           "position": "RB",
-          "team": "ARI"
+          "team": "SEA"
         },
         {
           "name": "Seattle Seahawks",
