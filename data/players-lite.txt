@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-30T00:47:35.495Z)
+# id|name|pos|team  (generated 2026-12-31T00:29:43.366Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -134,7 +134,6 @@
 5154|Trent Sherfield|WR|BUF
 5189|Eddy Pineiro|K|SF
 5223|Caleb Scott|WR|TEN
-5230|Michael Badgley|K|PIT
 5282|Duplicate Player|WR|CHI
 5288|Donnie Ernsberger|TE|TEN
 5374|Justin Watson|WR|KC
@@ -190,6 +189,7 @@
 6453|D.J. Montgomery|WR|IND
 6465|Thomas Ives|WR|CHI
 6528|Joey Slye|K|TEN
+6529|Chris Myarick|TE|LV
 6540|DeAndre Thompkins|WR|GB
 6588|Tom Kennedy|WR|DET
 6650|Chase McLaughlin|K|TB
@@ -325,7 +325,6 @@
 8138|James Cook III|RB|BUF
 8139|Zamir White|RB|NO
 8142|Alec Pierce|WR|IND
-8143|Jerome Ford|RB|ARI
 8144|Chris Olave|WR|NO
 8145|Jeremy Ruckert|TE|NYJ
 8146|Garrett Wilson|WR|NYJ
@@ -467,9 +466,9 @@
 11145|Tanner Brown|K|NO
 11157|Brycen Tremayne|WR|CAR
 11168|Xavier Smith|WR|LAR
+11186|Carlos Washington Jr.|RB|MIA
 11199|Emari Demercado|RB|HOU
 11201|Blake Whiteheart|TE|CLE
-11210|Malik Heath|WR|WAS
 11237|Jacob Saylors|RB|DET
 11245|Patrick Murtagh|TE|NO
 11256|Tyson Bagent|QB|CHI
@@ -582,7 +581,6 @@
 11942|Colson Yankoff|TE|WAS
 11959|Bryce Oliver|WR|HOU
 11994|Kameron Johnson|WR|TB
-12036|Ian Wheeler|RB|LAC
 12045|Jack Westover|TE|NE
 12048|George Holani|RB|SEA
 12062|Cam Grandy|TE|CIN
