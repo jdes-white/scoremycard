@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-31T01:29:28.182Z",
+  "generated_at": "2026-12-31T09:57:14.409Z",
   "free_agent_count": 781,
   "free_agents": [
     {
@@ -571,12 +571,6 @@
       "name": "Bub Means",
       "position": "WR",
       "team": "ARI",
-      "injury_status": null
-    },
-    {
-      "name": "Buffalo Bills",
-      "position": "DEF",
-      "team": "BUF",
       "injury_status": null
     },
     {
@@ -1256,6 +1250,12 @@
       "position": "QB",
       "team": "CLE",
       "injury_status": "IR"
+    },
+    {
+      "name": "Detroit Lions",
+      "position": "DEF",
+      "team": "DET",
+      "injury_status": null
     },
     {
       "name": "Devaughn Vele",
@@ -5574,9 +5574,9 @@
           "team": "HOU"
         },
         {
-          "name": "Detroit Lions",
+          "name": "Buffalo Bills",
           "position": "DEF",
-          "team": "DET"
+          "team": "BUF"
         }
       ]
     }
