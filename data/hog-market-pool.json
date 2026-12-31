@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-31T09:55:35.566Z",
-  "free_agent_count": 752,
+  "generated_at": "2026-12-31T19:09:30.813Z",
+  "free_agent_count": 749,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -397,18 +397,12 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Brandon Allen",
       "position": "QB",
       "team": "NE",
-      "injury_status": null
-    },
-    {
-      "name": "Brandon Johnson",
-      "position": "WR",
-      "team": "PIT",
       "injury_status": null
     },
     {
@@ -1452,7 +1446,7 @@
     {
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "injury_status": null
     },
     {
@@ -3226,12 +3220,6 @@
       "injury_status": null
     },
     {
-      "name": "Mitch Tinsley",
-      "position": "WR",
-      "team": "CIN",
-      "injury_status": null
-    },
-    {
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
@@ -4132,12 +4120,6 @@
       "injury_status": "Questionable"
     },
     {
-      "name": "Trebor Peña",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null
-    },
-    {
       "name": "Trent Sherfield",
       "position": "WR",
       "team": "BUF",
@@ -4177,7 +4159,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Treyton Welch",
