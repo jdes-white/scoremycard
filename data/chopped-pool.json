@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2026-12-31T13:49:06.958Z",
-  "free_agent_count": 858,
+  "generated_at": "2026-12-31T21:10:01.295Z",
+  "free_agent_count": 856,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -421,18 +421,12 @@
       "name": "Brandon Aiyuk",
       "position": "WR",
       "team": "WAS",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Brandon Allen",
       "position": "QB",
       "team": "NE",
-      "injury_status": null
-    },
-    {
-      "name": "Brandon Johnson",
-      "position": "WR",
-      "team": "PIT",
       "injury_status": null
     },
     {
@@ -1030,6 +1024,12 @@
       "injury_status": null
     },
     {
+      "name": "Corey Rucker",
+      "position": "WR",
+      "team": "PHI",
+      "injury_status": null
+    },
+    {
       "name": "Courtland Sutton",
       "position": "WR",
       "team": "DEN",
@@ -1321,7 +1321,7 @@
       "name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Derius Davis",
@@ -1644,7 +1644,7 @@
     {
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "injury_status": null
     },
     {
@@ -2635,7 +2635,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Jonathan Taylor",
@@ -3355,7 +3355,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Luther Burden III",
@@ -3661,12 +3661,6 @@
       "name": "Miles Kitselman",
       "position": "TE",
       "team": "DET",
-      "injury_status": null
-    },
-    {
-      "name": "Mitch Tinsley",
-      "position": "WR",
-      "team": "CIN",
       "injury_status": null
     },
     {
@@ -4720,12 +4714,6 @@
       "injury_status": "Questionable"
     },
     {
-      "name": "Trebor Peña",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null
-    },
-    {
       "name": "Trent Sherfield",
       "position": "WR",
       "team": "BUF",
@@ -4777,7 +4765,7 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Treyton Welch",
@@ -5017,7 +5005,7 @@
       "name": "Woody Marks",
       "position": "RB",
       "team": "HOU",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Wyatt Houston",
@@ -5065,7 +5053,7 @@
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Zach Charbonnet",
