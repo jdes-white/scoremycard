@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2026-12-31T00:29:43.366Z)
+# id|name|pos|team  (generated 2027-01-01T00:46:48.054Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -381,7 +381,6 @@
 8676|Rashid Shaheed|WR|SEA
 8698|Jake Tonges|TE|SF
 8755|Kaden Davis|WR|CHI
-8756|Brandon Johnson|WR|PIT
 8799|Zaire Mitchell-Paden|TE|CLE
 8800|Malik Davis|RB|DAL
 8849|Tanner Conner|TE|NE
@@ -401,6 +400,7 @@
 9480|Brenton Strange|TE|JAX
 9481|Luke Musgrave|TE|GB
 9482|Michael Mayer|TE|LV
+9483|Zack Kuntz|TE|DAL
 9484|Tucker Kraft|TE|GB
 9486|Dontayvion Wicks|WR|PHI
 9487|Parker Washington|WR|JAX
@@ -711,6 +711,7 @@
 12901|Patrick Herbert|TE|LAC
 12907|Quentin Skinner|WR|PHI
 12908|Chandler Brayboy|WR|NE
+12909|Eli Pancol|WR|DAL
 12925|Jamaal Pritchett|WR|NYJ
 12928|Amar Johnson|RB|LAC
 12933|Caden Prieskorn|TE|CIN
@@ -785,7 +786,7 @@
 13308|Bauer Sharp|TE|TB
 13311|Chris Bell|WR|MIA
 13312|Josh Kattus|TE|MIN
-13313|Emmanuel Henderson Jr.|WR|SEA
+13313|Emmanuel Henderson Jr.|WR|PHI
 13314|Luke Altmyer|QB|DET
 13315|Dean Connors|RB|LAR
 13316|Eric Rivers Jr.|WR|TB
@@ -814,7 +815,6 @@
 13349|Eli Stowers|TE|PHI
 13350|Joe Fagnano|QB|BAL
 13353|Chris Brazzell II|WR|CAR
-13356|Trebor Peña|WR|JAX
 13357|Lance Mason|TE|NE
 13380|Brenen Thompson|WR|LAC
 13392|Jeff Caldwell|WR|KC
@@ -894,6 +894,8 @@
 13870|Quentin Moore|TE|WAS
 13879|Jameson Geers|TE|MIA
 13890|Michael Briscoe|WR|MIN
+13898|Corey Rucker|WR|PHI
+13904|Jacob De Jesus|WR|SEA
 13905|Omari Evans|WR|KC
 13913|Patrick Gurd|TE|LV
 13923|Joshua Pitsenberger|RB|HOU
