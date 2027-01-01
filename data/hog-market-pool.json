@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2027-01-01T10:24:21.130Z",
-  "free_agent_count": 753,
+  "generated_at": "2027-01-01T19:09:34.887Z",
+  "free_agent_count": 752,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -361,7 +361,7 @@
       "name": "Blake Whiteheart",
       "position": "TE",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Bo Melton",
@@ -656,12 +656,6 @@
       "position": "TE",
       "team": "IND",
       "injury_status": "IR"
-    },
-    {
-      "name": "Carson Wentz",
-      "position": "QB",
-      "team": "MIN",
-      "injury_status": null
     },
     {
       "name": "Carter Bradley",
@@ -1111,7 +1105,7 @@
       "name": "Dawson Knox",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Dax Raymond",
@@ -1651,7 +1645,7 @@
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Hassan Haskins",
@@ -2659,7 +2653,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kendall Milton",
@@ -3751,7 +3745,7 @@
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Samori Toure",
