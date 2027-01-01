@@ -1,6 +1,6 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2027-01-01T01:43:19.284Z",
+  "generated_at": "2027-01-01T10:24:21.130Z",
   "free_agent_count": 753,
   "free_agents": [
     {
@@ -1786,6 +1786,12 @@
       "injury_status": null
     },
     {
+      "name": "J.J. McCarthy",
+      "position": "QB",
+      "team": "NYG",
+      "injury_status": "Out"
+    },
+    {
       "name": "J.K. Dobbins",
       "position": "RB",
       "team": "JAX",
@@ -2083,12 +2089,6 @@
       "name": "Jamari Thrash",
       "position": "WR",
       "team": "TEN",
-      "injury_status": null
-    },
-    {
-      "name": "Jameis Winston",
-      "position": "QB",
-      "team": "NYG",
       "injury_status": null
     },
     {
@@ -4708,11 +4708,6 @@
           "team": "CHI"
         },
         {
-          "name": "J.J. McCarthy",
-          "position": "QB",
-          "team": "NYG"
-        },
-        {
           "name": "Blake Corum",
           "position": "RB",
           "team": "LAR"
@@ -4741,6 +4736,11 @@
           "name": "Keenan Allen",
           "position": "WR",
           "team": "SF"
+        },
+        {
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG"
         },
         {
           "name": "Dallas Goedert",
