@@ -1,7 +1,7 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2027-01-01T14:25:13.779Z",
-  "free_agent_count": 859,
+  "generated_at": "2027-01-01T21:32:51.562Z",
+  "free_agent_count": 860,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -277,7 +277,7 @@
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Barrett Burns",
@@ -373,7 +373,7 @@
       "name": "Blake Whiteheart",
       "position": "TE",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Bo Melton",
@@ -715,7 +715,7 @@
       "name": "Carnell Tate",
       "position": "WR",
       "team": "TEN",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Carsen Ryan",
@@ -744,7 +744,7 @@
     {
       "name": "Carson Wentz",
       "position": "QB",
-      "team": "MIN",
+      "team": "NYG",
       "injury_status": null
     },
     {
@@ -961,7 +961,7 @@
       "name": "Colby Parkinson",
       "position": "TE",
       "team": "LAR",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Cole Kmet",
@@ -1231,7 +1231,7 @@
       "name": "Dawson Knox",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Dax Raymond",
@@ -1291,7 +1291,7 @@
       "name": "DeeJay Dallas",
       "position": "RB",
       "team": "MIN",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Deion Burks",
@@ -1321,7 +1321,7 @@
       "name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Derius Davis",
@@ -1375,7 +1375,7 @@
       "name": "DeVonta Smith",
       "position": "WR",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Devontez Walker",
@@ -1411,7 +1411,7 @@
       "name": "DJ Moore",
       "position": "WR",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "DJ Uiagalelei",
@@ -1447,7 +1447,7 @@
       "name": "Dont'e Thornton Jr.",
       "position": "WR",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Dontae Fleming",
@@ -1471,7 +1471,7 @@
       "name": "Drake London",
       "position": "WR",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Drake Maye",
@@ -1921,7 +1921,7 @@
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Irvin Charles",
@@ -2263,7 +2263,7 @@
       "name": "Jalen Nailor",
       "position": "WR",
       "team": "LV",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jalen Reagor",
@@ -3001,7 +3001,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kendall Milton",
@@ -3193,7 +3193,7 @@
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Kyle Trask",
@@ -3661,7 +3661,7 @@
       "name": "Mike Washington Jr.",
       "position": "RB",
       "team": "LV",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Miles Kitselman",
@@ -3913,7 +3913,7 @@
       "name": "Pat Freiermuth",
       "position": "TE",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Patrick Gurd",
@@ -4171,7 +4171,7 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Roman Hemby",
@@ -4267,7 +4267,7 @@
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Samaje Perine",
@@ -4726,6 +4726,12 @@
       "injury_status": "Questionable"
     },
     {
+      "name": "Trebor Peña",
+      "position": "WR",
+      "team": "KC",
+      "injury_status": null
+    },
+    {
       "name": "Trent Sherfield",
       "position": "WR",
       "team": "BUF",
@@ -4765,7 +4771,7 @@
       "name": "Trey McBride",
       "position": "TE",
       "team": "ARI",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Trey Sermon",
