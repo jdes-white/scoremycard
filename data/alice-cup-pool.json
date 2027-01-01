@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2026-12-31T19:13:20.545Z",
-  "free_agent_count": 778,
+  "generated_at": "2027-01-01T01:44:09.936Z",
+  "free_agent_count": 782,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -505,7 +505,7 @@
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Britain Covey",
@@ -970,6 +970,12 @@
       "injury_status": null
     },
     {
+      "name": "Corey Rucker",
+      "position": "WR",
+      "team": "PHI",
+      "injury_status": null
+    },
+    {
       "name": "Craig Reynolds",
       "position": "RB",
       "team": "TB",
@@ -1087,7 +1093,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Darnell Washington",
@@ -1471,6 +1477,12 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
+      "injury_status": null
+    },
+    {
+      "name": "Eli Pancol",
+      "position": "WR",
+      "team": "DAL",
       "injury_status": null
     },
     {
@@ -2125,7 +2137,7 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jalen Richard",
@@ -2443,7 +2455,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Jonathon Brooks",
@@ -2515,7 +2527,7 @@
       "name": "Josh Cameron",
       "position": "WR",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Josh Cuevas",
@@ -2623,6 +2635,12 @@
       "name": "Justin Fields",
       "position": "QB",
       "team": "KC",
+      "injury_status": null
+    },
+    {
+      "name": "Justin Herbert",
+      "position": "QB",
+      "team": "LAC",
       "injury_status": null
     },
     {
@@ -2911,7 +2929,7 @@
       "name": "Kyle Williams",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Kylen Granson",
@@ -3067,7 +3085,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Mac Jones",
@@ -3334,6 +3352,12 @@
       "injury_status": null
     },
     {
+      "name": "Mitch Tinsley",
+      "position": "WR",
+      "team": "CIN",
+      "injury_status": null
+    },
+    {
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
@@ -3391,7 +3415,7 @@
       "name": "Nate Boerkircher",
       "position": "TE",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Nate Carter",
@@ -3469,7 +3493,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Nikola Kalinic",
@@ -3973,12 +3997,6 @@
       "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
-      "injury_status": null
-    },
-    {
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
       "injury_status": null
     },
     {
@@ -4597,7 +4615,7 @@
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Zach Davidson",
@@ -4633,6 +4651,12 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
+      "injury_status": null
+    },
+    {
+      "name": "Zack Kuntz",
+      "position": "TE",
+      "team": "DAL",
       "injury_status": null
     },
     {
@@ -5265,6 +5289,11 @@
       "owner": "mjdiggity",
       "players": [
         {
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO"
+        },
+        {
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
@@ -5293,11 +5322,6 @@
           "name": "Jason Sanders",
           "position": "K",
           "team": "NYJ"
-        },
-        {
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC"
         },
         {
           "name": "Tee Higgins",
