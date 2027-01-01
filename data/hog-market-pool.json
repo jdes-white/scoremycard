@@ -1,7 +1,7 @@
 {
   "league_id": "1311306094580080640",
-  "generated_at": "2026-12-31T19:09:30.813Z",
-  "free_agent_count": 749,
+  "generated_at": "2027-01-01T01:43:19.284Z",
+  "free_agent_count": 753,
   "free_agents": [
     {
       "name": "A.J. Dillon",
@@ -466,16 +466,10 @@
       "injury_status": null
     },
     {
-      "name": "Brevyn Spann-Ford",
-      "position": "TE",
-      "team": "DAL",
-      "injury_status": null
-    },
-    {
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Britain Covey",
@@ -934,6 +928,12 @@
       "injury_status": null
     },
     {
+      "name": "Corey Rucker",
+      "position": "WR",
+      "team": "PHI",
+      "injury_status": null
+    },
+    {
       "name": "Courtland Sutton",
       "position": "WR",
       "team": "DEN",
@@ -1045,7 +1045,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Darnell Washington",
@@ -1195,6 +1195,12 @@
       "name": "Derius Davis",
       "position": "WR",
       "team": "LAC",
+      "injury_status": null
+    },
+    {
+      "name": "Detroit Lions",
+      "position": "DEF",
+      "team": "DET",
       "injury_status": null
     },
     {
@@ -1399,6 +1405,12 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
+      "injury_status": null
+    },
+    {
+      "name": "Eli Pancol",
+      "position": "WR",
+      "team": "DAL",
       "injury_status": null
     },
     {
@@ -2023,7 +2035,7 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Jalen Richard",
@@ -2347,7 +2359,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Jonathon Brooks",
@@ -2809,7 +2821,7 @@
       "name": "Kyle Williams",
       "position": "WR",
       "team": "NE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Kylen Granson",
@@ -2959,7 +2971,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "Mac Jones",
@@ -3220,6 +3232,12 @@
       "injury_status": null
     },
     {
+      "name": "Mitch Tinsley",
+      "position": "WR",
+      "team": "CIN",
+      "injury_status": null
+    },
+    {
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
@@ -3277,7 +3295,7 @@
       "name": "Nate Boerkircher",
       "position": "TE",
       "team": "JAX",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Nate Carter",
@@ -3355,7 +3373,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Nikola Kalinic",
@@ -4462,6 +4480,12 @@
       "injury_status": null
     },
     {
+      "name": "Zack Kuntz",
+      "position": "TE",
+      "team": "DAL",
+      "injury_status": null
+    },
+    {
       "name": "Zaire Mitchell-Paden",
       "position": "TE",
       "team": "CLE",
@@ -5037,6 +5061,11 @@
           "team": "NO"
         },
         {
+          "name": "Brevyn Spann-Ford",
+          "position": "TE",
+          "team": "DAL"
+        },
+        {
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB"
@@ -5100,11 +5129,6 @@
           "name": "Buffalo Bills",
           "position": "DEF",
           "team": "BUF"
-        },
-        {
-          "name": "Detroit Lions",
-          "position": "DEF",
-          "team": "DET"
         }
       ]
     },
