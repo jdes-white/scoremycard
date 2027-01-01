@@ -1,7 +1,7 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2027-01-01T10:27:19.781Z",
-  "free_agent_count": 782,
+  "generated_at": "2027-01-01T19:13:06.730Z",
+  "free_agent_count": 781,
   "free_agents": [
     {
       "name": "A.J. Brown",
@@ -373,7 +373,7 @@
       "name": "Blake Whiteheart",
       "position": "TE",
       "team": "CLE",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Bo Melton",
@@ -698,12 +698,6 @@
       "position": "TE",
       "team": "IND",
       "injury_status": "IR"
-    },
-    {
-      "name": "Carson Wentz",
-      "position": "QB",
-      "team": "MIN",
-      "injury_status": null
     },
     {
       "name": "Carter Bradley",
@@ -1165,7 +1159,7 @@
       "name": "Dawson Knox",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Dax Raymond",
@@ -1747,7 +1741,7 @@
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
-      "injury_status": null
+      "injury_status": "Out"
     },
     {
       "name": "Hassan Haskins",
@@ -2761,7 +2755,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Kendall Milton",
@@ -2917,7 +2911,7 @@
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Kyle Trask",
@@ -3895,7 +3889,7 @@
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Samori Toure",
