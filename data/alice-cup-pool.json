@@ -1,6 +1,6 @@
 {
   "league_id": "1387685374553251840",
-  "generated_at": "2027-01-02T01:45:13.934Z",
+  "generated_at": "2027-01-02T09:44:19.972Z",
   "free_agent_count": 783,
   "free_agents": [
     {
@@ -236,12 +236,6 @@
       "position": "DEF",
       "team": "ATL",
       "injury_status": null
-    },
-    {
-      "name": "Audric Estime",
-      "position": "RB",
-      "team": "NO",
-      "injury_status": "Questionable"
     },
     {
       "name": "Austin Ekeler",
@@ -4354,6 +4348,12 @@
       "injury_status": null
     },
     {
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "team": "GB",
+      "injury_status": "IR"
+    },
+    {
       "name": "Tutu Atwell",
       "position": "WR",
       "team": "LAR",
@@ -5531,6 +5531,11 @@
           "team": "DAL"
         },
         {
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
+        },
+        {
           "name": "Ladd McConkey",
           "position": "WR",
           "team": "LAC"
@@ -5574,11 +5579,6 @@
           "name": "Jameson Williams",
           "position": "WR",
           "team": "DET"
-        },
-        {
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB"
         },
         {
           "name": "C.J. Stroud",
