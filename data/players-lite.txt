@@ -1,4 +1,4 @@
-# id|name|pos|team  (generated 2027-01-01T00:46:48.054Z)
+# id|name|pos|team  (generated 2027-01-02T00:47:23.503Z)
 19|Joe Flacco|QB|CIN
 138|Ben Roethlisberger|QB|PIT
 260|Josh Johnson|QB|ARI
@@ -40,7 +40,7 @@
 3048|Chris Manhertz|TE|NYG
 3050|Myles White|WR|NYJ
 3155|Laquon Treadwell|WR|IND
-3161|Carson Wentz|QB|MIN
+3161|Carson Wentz|QB|NYG
 3163|Jared Goff|QB|DET
 3198|Derrick Henry|RB|BAL
 3200|Sterling Shepard|WR|NYJ
@@ -815,6 +815,7 @@
 13349|Eli Stowers|TE|PHI
 13350|Joe Fagnano|QB|BAL
 13353|Chris Brazzell II|WR|CAR
+13356|Trebor Peña|WR|KC
 13357|Lance Mason|TE|NE
 13380|Brenen Thompson|WR|LAC
 13392|Jeff Caldwell|WR|KC
