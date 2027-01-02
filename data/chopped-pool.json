@@ -1,6 +1,6 @@
 {
   "league_id": "1390614263638265856",
-  "generated_at": "2027-01-01T21:32:51.562Z",
+  "generated_at": "2027-01-02T04:38:17.164Z",
   "free_agent_count": 860,
   "free_agents": [
     {
@@ -895,7 +895,7 @@
       "name": "Christian McCaffrey",
       "position": "RB",
       "team": "SF",
-      "injury_status": "Doubtful"
+      "injury_status": "Out"
     },
     {
       "name": "Christian Watson",
@@ -1153,7 +1153,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Darnell Washington",
@@ -1171,7 +1171,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Davante Adams",
@@ -1285,7 +1285,7 @@
       "name": "Deebo Samuel Sr.",
       "position": "WR",
       "team": "SF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "DeeJay Dallas",
@@ -2017,7 +2017,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "injury_status": "Out"
+      "injury_status": "IR"
     },
     {
       "name": "J.K. Dobbins",
@@ -2251,7 +2251,7 @@
       "name": "Jalen Milroe",
       "position": "QB",
       "team": "SEA",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     {
       "name": "Jalen Morton",
@@ -2989,7 +2989,7 @@
       "name": "Kedon Slovis",
       "position": "QB",
       "team": "ARI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Keenan Allen",
@@ -3205,7 +3205,7 @@
       "name": "Kyle Williams",
       "position": "WR",
       "team": "NE",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Kylen Granson",
@@ -3649,7 +3649,7 @@
       "name": "Mike Evans",
       "position": "WR",
       "team": "SF",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Mike Gesicki",
@@ -3805,7 +3805,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "injury_status": "Questionable"
+      "injury_status": "IR"
     },
     {
       "name": "Nikola Kalinic",
@@ -4867,7 +4867,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Tyler Higbee",
@@ -5017,7 +5017,7 @@
       "name": "Will Shipley",
       "position": "RB",
       "team": "PHI",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     {
       "name": "Woody Marks",
@@ -5077,7 +5077,7 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "team": "SEA",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     {
       "name": "Zach Davidson",
